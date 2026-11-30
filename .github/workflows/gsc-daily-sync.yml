@@ -1,8 +1,7 @@
 name: GSC Daily Sync
 
+# 2026-11-30 Ray 要求停掉定时，只保留手动触发。
 on:
-  schedule:
-    - cron: '0 9 * * *'
   workflow_dispatch:
 
 jobs:
