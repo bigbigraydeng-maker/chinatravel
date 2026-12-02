@@ -1,7 +1,6 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import { buildCtsPageMetadata } from '@/lib/seo-metadata';
-import HubHero from '@/components/seo/HubHero';
 import TourGrid from '@/components/seo/TourGrid';
 import SectionTitle from '@/components/SectionTitle';
 import CTASection from '@/components/CTASection';
@@ -25,6 +24,8 @@ const CAMPAIGN_TOUR_SLUGS = [
 const TITLE = 'Small-Group China Tours from Auckland';
 const DESCRIPTION =
   'Expert-led small-group China tours from New Zealand. See current prices and departure dates for five CTS Tours itineraries.';
+const HERO_IMAGE =
+  'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/tours/silk-road-wall/silk-road-wall.jpg';
 
 function selectCampaignTours(tours: Tour[]): Tour[] {
   const found: Tour[] = [];
@@ -35,12 +36,21 @@ function selectCampaignTours(tours: Tour[]): Tour[] {
   return found;
 }
 
+/** Lowest price among the tours, read from the catalog's "NZD $x,xxx" text. */
+function lowestPrice(tours: Tour[]): string | null {
+  const amounts = tours
+    .map((t) => Number((t.price.match(/[\d,]+/)?.[0] ?? '').replace(/,/g, '')))
+    .filter((n) => Number.isFinite(n) && n > 0);
+  if (amounts.length === 0) return null;
+  return `NZ$${Math.min(...amounts).toLocaleString('en-NZ')}`;
+}
+
 export async function generateMetadata(): Promise<Metadata> {
   return buildCtsPageMetadata({
     title: TITLE,
     description: DESCRIPTION,
     path: '/china-eastern',
-    ogImagePath: 'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/great-wall-mist.jpg',
+    ogImagePath: HERO_IMAGE,
     ogImageAlt: 'Small-group China tours from Auckland with CTS Tours',
     ogType: 'website',
     robots: { index: false, follow: true },
@@ -51,41 +61,74 @@ export const revalidate = 15;
 
 export default async function ChinaEasternLandingPage() {
   const campaignTours = selectCampaignTours(await getPublishedChinaTours());
+  const startingPrice = lowestPrice(campaignTours);
 
   return (
     <>
-      <HubHero
-        title={TITLE}
-        subtitle="Expert-led small groups. Prices and departure dates below are the same as on each tour page."
-        backgroundImage="https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/great-wall-mist.jpg"
-      />
-
-      <section className="bg-white border-b border-warm-100">
-        <div className="container mx-auto px-4 py-6 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8">
-          <Image
-            src="/images/brand/cts-logo-640.webp"
-            alt="CTS Tours"
-            width={160}
-            height={48}
-            className="h-12 w-auto"
-            unoptimized
-          />
-          <span className="text-2xl font-serif text-gray-400" aria-hidden="true">×</span>
-          <Image
-            src="/images/brand/china-eastern-logo.png"
-            alt="China Eastern Airlines"
-            width={296}
-            height={61}
-            className="h-12 w-auto"
-            unoptimized
-          />
+      <section className="relative isolate flex min-h-[560px] items-end overflow-hidden text-white md:min-h-[620px]">
+        <Image
+          src={HERO_IMAGE}
+          alt="Ancient Silk Road fortress and wall at dusk"
+          fill
+          priority
+          sizes="100vw"
+          className="-z-20 object-cover object-[60%_40%]"
+        />
+        <div
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-black/80 via-black/45 to-black/5 md:via-black/35"
+          aria-hidden
+        />
+        <div className="container mx-auto px-4 pb-14 pt-24 md:pb-20">
+          <div className="mb-8 inline-flex items-center gap-4 rounded-xl bg-white px-4 py-3 shadow-lg">
+            <Image
+              src="/images/brand/cts-logo-640.webp"
+              alt="CTS Tours"
+              width={160}
+              height={48}
+              className="h-9 w-auto"
+              unoptimized
+            />
+            <span className="text-xl font-serif text-gray-400" aria-hidden="true">
+              ×
+            </span>
+            <Image
+              src="/images/brand/china-eastern-logo.png"
+              alt="China Eastern Airlines"
+              width={296}
+              height={61}
+              className="h-9 w-auto"
+              unoptimized
+            />
+          </div>
+          <h1 className="max-w-2xl text-4xl font-serif font-bold leading-tight md:text-6xl">
+            Discover China, the small‑group way
+          </h1>
+          <p className="mt-5 max-w-xl text-lg font-light text-white/90 md:text-xl">
+            Five expert-led journeys from Auckland
+            {startingPrice ? `, from ${startingPrice} per person` : ''}. Prices and dates below match
+            each tour page.
+          </p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a
+              href="#tours"
+              className="inline-block rounded-xl bg-primary px-7 py-4 text-center font-bold text-white transition-colors hover:bg-primary/90"
+            >
+              See the five tours
+            </a>
+            <a
+              href="/contact"
+              className="inline-block rounded-xl border border-white/70 px-7 py-4 text-center font-bold text-white transition-colors hover:bg-white/10"
+            >
+              Talk to our Auckland team
+            </a>
+          </div>
         </div>
       </section>
 
       <TrustBar />
 
       <div className="bg-white">
-        <div className="container mx-auto px-4 py-16">
+        <div id="tours" className="container mx-auto scroll-mt-20 px-4 py-16">
           <SectionTitle
             title="Choose your China journey"
             subtitle="Pick a tour to see the full itinerary, dates and price."
