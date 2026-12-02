@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Image from 'next/image';
 import { buildCtsPageMetadata } from '@/lib/seo-metadata';
 import HubHero from '@/components/seo/HubHero';
 import TourGrid from '@/components/seo/TourGrid';
@@ -58,6 +59,28 @@ export default async function ChinaEasternLandingPage() {
         subtitle="Expert-led small groups. Prices and departure dates below are the same as on each tour page."
         backgroundImage="https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/great-wall-mist.jpg"
       />
+
+      <section className="bg-white border-b border-warm-100">
+        <div className="container mx-auto px-4 py-6 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8">
+          <Image
+            src="/images/brand/cts-logo-640.webp"
+            alt="CTS Tours"
+            width={160}
+            height={48}
+            className="h-12 w-auto"
+            unoptimized
+          />
+          <span className="text-2xl font-serif text-gray-400" aria-hidden="true">×</span>
+          <Image
+            src="/images/brand/china-eastern-logo.png"
+            alt="China Eastern Airlines"
+            width={296}
+            height={61}
+            className="h-12 w-auto"
+            unoptimized
+          />
+        </div>
+      </section>
 
       <TrustBar />
 
