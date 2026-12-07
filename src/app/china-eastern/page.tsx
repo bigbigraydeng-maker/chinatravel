@@ -11,8 +11,9 @@ import type { Tour } from '@/lib/data/tours';
 
 /**
  * Ad landing page for the YouTube campaign. It shows five tours straight from the
- * published catalog, so prices and dates always match the tour pages. It makes no
- * airline claims: those wait for written confirmation from the airline.
+ * published catalog, so prices and dates always match the tour pages. The page carries
+ * the China Eastern logo (owner's decision, airline's written confirmation of logo use is
+ * still pending) and names the airline only where a tour page itself does.
  */
 const CAMPAIGN_TOUR_SLUGS = [
   'landscapes',
@@ -46,6 +47,7 @@ function toSignupTour(tour: Tour): SignupTour {
     departures: tour.departureDates ?? [],
     departurePricing: tour.departurePricing ?? {},
     flightsChinaEastern: CHINA_EASTERN_ON_TOUR_PAGE.has(tour.slug),
+    singleSupplement: tour.singleSupplement,
   };
 }
 
