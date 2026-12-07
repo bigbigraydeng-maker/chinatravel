@@ -5,6 +5,7 @@ import TourGrid from '@/components/seo/TourGrid';
 import SectionTitle from '@/components/SectionTitle';
 import CTASection from '@/components/CTASection';
 import TrustBar from '@/components/TrustBar';
+import ChinaEasternSignup, { type SignupTour } from './_components/ChinaEasternSignup';
 import { getPublishedChinaTours } from '@/lib/data/published-tour-catalog';
 import type { Tour } from '@/lib/data/tours';
 
@@ -26,6 +27,27 @@ const DESCRIPTION =
   'Expert-led small-group China tours from New Zealand. See current prices and departure dates for five CTS Tours itineraries.';
 const HERO_IMAGE =
   'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/tours/silk-road-wall/silk-road-wall.jpg';
+
+/**
+ * Tours whose own tour page names China Eastern as the airline (checked 2026-12-07: Natural China flight MU746,
+ * Legacy of China "China Eastern Airlines flight to Beijing"). The other three tour pages do not name an airline,
+ * so no airline is claimed for them here until the airline confirms in writing.
+ */
+const CHINA_EASTERN_ON_TOUR_PAGE = new Set(['landscapes', 'imperial-heritage']);
+
+function toSignupTour(tour: Tour): SignupTour {
+  return {
+    slug: tour.slug,
+    name: tour.name,
+    destination: tour.destination,
+    tier: tour.tier,
+    duration: tour.duration,
+    price: tour.price,
+    departures: tour.departureDates ?? [],
+    departurePricing: tour.departurePricing ?? {},
+    flightsChinaEastern: CHINA_EASTERN_ON_TOUR_PAGE.has(tour.slug),
+  };
+}
 
 function selectCampaignTours(tours: Tour[]): Tour[] {
   const found: Tour[] = [];
@@ -110,8 +132,14 @@ export default async function ChinaEasternLandingPage() {
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
-              href="#tours"
+              href="#signup"
               className="inline-block rounded-xl bg-primary px-7 py-4 text-center font-bold text-white transition-colors hover:bg-primary/90"
+            >
+              Register for a tour
+            </a>
+            <a
+              href="#tours"
+              className="inline-block rounded-xl border border-white/70 px-7 py-4 text-center font-bold text-white transition-colors hover:bg-white/10"
             >
               See the five tours
             </a>
@@ -134,6 +162,16 @@ export default async function ChinaEasternLandingPage() {
             subtitle="Pick a tour to see the full itinerary, dates and price."
           />
           <TourGrid tours={campaignTours} columns={2} />
+        </div>
+      </div>
+
+      <div className="bg-warm-50">
+        <div id="signup" className="container mx-auto scroll-mt-20 px-4 py-16">
+          <SectionTitle
+            title="Register for your tour"
+            subtitle="Choose a tour, check the departures and prices, then leave your details. Our Auckland team will call or email you."
+          />
+          <ChinaEasternSignup tours={campaignTours.map(toSignupTour)} />
         </div>
       </div>
 
