@@ -23,8 +23,9 @@ import { farmlandsOffers, farmlandsSummary, shortPrice, type FarmlandsOffer } fr
 const TITLE = 'Farmlands Card × CTS Tours: Small-Group China Tours';
 const DESCRIPTION =
   'Time off the farm? See China. Expert-led small-group tours from Auckland with CTS Tours, featured for Farmlands Cardholders.';
-const HERO_IMAGE =
-  'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/tours/great-wall-mist/great-wall-mist.jpg';
+/** Verified Guilin frame from the CTS library (see public/images/tours/IMAGE-PROVENANCE.md). */
+const HERO_IMAGE = '/images/tours/yangshuo-karst-aerial.jpg';
+const HERO_ALT = 'Karst peaks and farmland along the Li River at Yangshuo, near Guilin';
 const MAX_DEPARTURES_SHOWN = 6;
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -33,7 +34,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: DESCRIPTION,
     path: '/farmlands',
     ogImagePath: HERO_IMAGE,
-    ogImageAlt: 'The Great Wall of China in morning mist',
+    ogImageAlt: HERO_ALT,
     ogType: 'website',
     robots: { index: false, follow: true },
   });
@@ -116,11 +117,11 @@ export default async function FarmlandsLandingPage() {
       <section className="relative isolate flex min-h-[560px] items-end overflow-hidden text-white md:min-h-[620px]">
         <Image
           src={HERO_IMAGE}
-          alt="The Great Wall of China in morning mist"
+          alt={HERO_ALT}
           fill
           priority
           sizes="100vw"
-          className="-z-20 object-cover object-center"
+          className="-z-20 object-cover object-[50%_40%]"
         />
         <div
           className="absolute inset-0 -z-10 bg-gradient-to-r from-black/80 via-black/50 to-black/10"
