@@ -26,6 +26,8 @@ const DESCRIPTION =
 const HERO_IMAGE =
   'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/tours/great-wall-mist/great-wall-mist.jpg';
 const MAX_DEPARTURES_SHOWN = 6;
+/** Shown when the catalog has no price of its own for every departure from June 2027. */
+const PRICE_ON_ENQUIRY = 'Price on enquiry';
 
 export async function generateMetadata(): Promise<Metadata> {
   return buildCtsPageMetadata({
@@ -67,17 +69,21 @@ function FeaturedTour({ offer }: { offer: FarmlandsOffer }) {
         </p>
         <h3 className="mt-2 font-serif text-2xl font-bold text-gray-900 md:text-3xl">{tour.name}</h3>
         <p className="mt-3 text-gray-600">{farmlandsSummary(tour.shortDescription)}</p>
-        <p className="mt-5 text-gray-900">
-          <span className="text-sm text-gray-600">From </span>
-          <span className="text-3xl font-bold text-primary">{shortPrice(offer.fromPrice)}</span>
-          <span className="text-sm text-gray-600"> per person, twin share</span>
-        </p>
+        {offer.fromPrice ? (
+          <p className="mt-5 text-gray-900">
+            <span className="text-sm text-gray-600">From </span>
+            <span className="text-3xl font-bold text-primary">{shortPrice(offer.fromPrice)}</span>
+            <span className="text-sm text-gray-600"> per person, twin share</span>
+          </p>
+        ) : (
+          <p className="mt-5 text-lg font-bold text-primary">{PRICE_ON_ENQUIRY}</p>
+        )}
         <h4 className="mt-6 text-sm font-semibold text-gray-900">Departures</h4>
         <ul className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2">
           {shown.map((d) => (
             <li key={d.label} className="flex items-center justify-between rounded-lg bg-warm-50 px-4 py-2.5 text-sm">
               <span className="font-medium text-gray-900">{d.label}</span>
-              <span className="text-gray-700">{shortPrice(d.price)}</span>
+              <span className="text-gray-700">{d.price ? shortPrice(d.price) : 'Price on enquiry'}</span>
             </li>
           ))}
         </ul>
@@ -108,7 +114,7 @@ export default async function FarmlandsLandingPage() {
     destination: o.tour.destination,
     tier: o.tour.tier,
     duration: o.tour.duration,
-    fromPrice: shortPrice(o.fromPrice),
+    fromPrice: o.fromPrice ? shortPrice(o.fromPrice) : null,
   }));
 
   return (
@@ -195,7 +201,7 @@ export default async function FarmlandsLandingPage() {
                   title={offer.tour.name}
                   description={farmlandsSummary(offer.tour.shortDescription)}
                   duration={offer.tour.duration}
-                  price={`From ${shortPrice(offer.fromPrice)}`}
+                  price={offer.fromPrice ? `From ${shortPrice(offer.fromPrice)}` : PRICE_ON_ENQUIRY}
                   image_url={offer.tour.heroImage}
                   slug={offer.tour.slug}
                   tier={offer.tour.tier}

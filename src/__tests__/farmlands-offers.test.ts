@@ -50,7 +50,38 @@ describe('Farmlands offers', () => {
     expect(offer?.fromPrice).toBe('NZD $4,380');
   });
 
-  it('keeps the tour page fallback price for a later departure with no own price', () => {
+  it('claims no price when a later departure has no catalog price of its own', () => {
+    // Natural China: the headline NZD $7,999 belongs to 30 May; the June+ departures have no price in the
+    // catalog (the owner's table even lists them at a different price), so none may be shown.
+    const naturalChina = tour({
+      slug: 'landscapes',
+      tier: 'signature',
+      price: 'NZD $7,999',
+      departureDates: ['30 May 2027', '13 June 2027', '8 August 2027'],
+      departurePricing: {},
+    });
+    const offer = farmlandsOffer(naturalChina, TODAY);
+    expect(offer?.fromPrice).toBeNull();
+    expect(offer?.departures).toEqual([
+      { label: '13 June 2027', price: null },
+      { label: '8 August 2027', price: null },
+    ]);
+  });
+
+  it('claims no price when only some later departures are priced', () => {
+    const silkRoad = tour({
+      slug: 'silk-road',
+      tier: 'signature',
+      price: 'NZD $7,999',
+      departureDates: ['13 May 2027', '1 July 2027', '21 October 2027'],
+      departurePricing: { '21 October 2027': 'NZD $8,499' },
+    });
+    const offer = farmlandsOffer(silkRoad, TODAY);
+    expect(offer?.fromPrice).toBeNull();
+    expect(offer?.departures.find((d) => d.label === '21 October 2027')?.price).toBe('NZD $8,499');
+  });
+
+  it('uses the per-departure price when every later departure has one', () => {
     const silkRoad = tour({
       slug: 'silk-road',
       tier: 'signature',
