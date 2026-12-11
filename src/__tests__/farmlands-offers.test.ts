@@ -91,5 +91,6 @@ describe('Farmlands offers', () => {
   it('shortens catalog price text for display', () => {
     expect(shortPrice('NZD $4,380')).toBe('NZ$4,380');
     expect(shortPrice('NZD $2,699 per person')).toBe('NZ$2,699');
+    expect(shortPrice('From NZD $4,999')).toBe('NZ$4,999');
   });
 });
