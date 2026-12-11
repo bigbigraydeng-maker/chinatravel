@@ -16,15 +16,20 @@ export const FARMLANDS_FEATURED_SLUGS = ['essentials', 'beijing-xian'] as const;
 
 export interface FarmlandsDeparture {
   label: string;
-  price: string;
+  /** The catalog's own price for this departure; null when the catalog gives none for it. */
+  price: string | null;
 }
 
 export interface FarmlandsOffer {
   tour: Tour;
   /** Departures on or after the cutoff, earliest first, each with the price the tour page shows for it. */
   departures: FarmlandsDeparture[];
-  /** Lowest price among those departures, exactly as the catalog writes it (e.g. 'NZD $4,380'). */
-  fromPrice: string;
+  /**
+   * Lowest price among those departures, exactly as the catalog writes it (e.g. 'NZD $4,380').
+   * Null unless every one of them has its own catalog price: the tour's headline price belongs to its
+   * earliest departure (often March or May), so it must not be claimed for the later ones.
+   */
+  fromPrice: string | null;
 }
 
 /** The tour's departures from the cutoff onwards, or null when it has none (it then must not appear). */
@@ -33,18 +38,13 @@ export function farmlandsOffer(tour: Tour, today: string = aucklandToday()): Far
   const eligible = departures(tour, cutoff);
   if (eligible.length === 0) return null;
 
-  let from = eligible[0].price;
-  for (const d of eligible) {
-    const n = priceNumber(d.price);
-    const current = priceNumber(from);
-    if (n !== null && (current === null || n < current)) from = d.price;
-  }
+  const priced = eligible.map(({ label }) => ({ label, price: tour.departurePricing?.[label] ?? null }));
+  const prices = priced.map((d) => d.price);
+  const from = prices.every((p): p is string => p !== null)
+    ? prices.reduce((a, b) => ((priceNumber(b) ?? Infinity) < (priceNumber(a) ?? Infinity) ? b : a))
+    : null;
 
-  return {
-    tour,
-    departures: eligible.map(({ label, price }) => ({ label, price })),
-    fromPrice: from,
-  };
+  return { tour, departures: priced, fromPrice: from };
 }
 
 /** Splits catalog tours into the two featured tours and every other group tour with eligible departures. */

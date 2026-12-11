@@ -10,7 +10,8 @@ export interface FarmlandsEnquiryTour {
   destination: string;
   tier: string;
   duration: string;
-  fromPrice: string;
+  /** Null when the catalog has no confirmed price for the tour's later departures. */
+  fromPrice: string | null;
 }
 
 const ENQUIRY_SOURCE = 'Campaign LP: Farmlands Card Start Sharp 2027';
@@ -39,7 +40,7 @@ export default function FarmlandsEnquiry({ tours }: { tours: FarmlandsEnquiryTou
       >
         {tours.map((t) => (
           <option key={t.slug} value={t.slug}>
-            {t.name} · {t.duration} · from {t.fromPrice}
+            {t.name} · {t.duration}{t.fromPrice ? ` · from ${t.fromPrice}` : ''}
           </option>
         ))}
       </select>
