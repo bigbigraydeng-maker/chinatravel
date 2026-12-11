@@ -25,11 +25,11 @@ export interface FarmlandsOffer {
   /** Departures on or after the cutoff, earliest first, each with the price the tour page shows for it. */
   departures: FarmlandsDeparture[];
   /**
-   * Lowest price among those departures, exactly as the catalog writes it (e.g. 'NZD $4,380').
-   * Null unless every one of them has its own catalog price: the tour's headline price belongs to its
-   * earliest departure (often March or May), so it must not be claimed for the later ones.
+   * Lowest price the website shows for those departures, exactly as the catalog writes it (e.g. 'NZD $4,380').
+   * A departure without its own price is shown on the tour page at the tour's headline price, so that price
+   * counts for it (owner, 2026-12-11: all prices follow the website).
    */
-  fromPrice: string | null;
+  fromPrice: string;
 }
 
 /** The tour's departures from the cutoff onwards, or null when it has none (it then must not appear). */
@@ -39,10 +39,8 @@ export function farmlandsOffer(tour: Tour, today: string = aucklandToday()): Far
   if (eligible.length === 0) return null;
 
   const priced = eligible.map(({ label }) => ({ label, price: tour.departurePricing?.[label] ?? null }));
-  const prices = priced.map((d) => d.price);
-  const from = prices.every((p): p is string => p !== null)
-    ? prices.reduce((a, b) => ((priceNumber(b) ?? Infinity) < (priceNumber(a) ?? Infinity) ? b : a))
-    : null;
+  const sitePrices = eligible.map((d) => d.price);
+  const from = sitePrices.reduce((a, b) => ((priceNumber(b) ?? Infinity) < (priceNumber(a) ?? Infinity) ? b : a));
 
   return { tour, departures: priced, fromPrice: from };
 }

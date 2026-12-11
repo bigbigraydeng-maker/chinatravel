@@ -50,9 +50,9 @@ describe('Farmlands offers', () => {
     expect(offer?.fromPrice).toBe('NZD $4,380');
   });
 
-  it('claims no price when a later departure has no catalog price of its own', () => {
-    // Natural China: the headline NZD $7,999 belongs to 30 May; the June+ departures have no price in the
-    // catalog (the owner's table even lists them at a different price), so none may be shown.
+  it('uses the website headline price for a tour whose later departures have no own price', () => {
+    // Owner 2026-12-11: all prices follow the website. Natural China's tour page shows NZD $7,999 with no
+    // per-departure prices, so that is its "from" price here; the rows show no price of their own.
     const naturalChina = tour({
       slug: 'landscapes',
       tier: 'signature',
@@ -61,14 +61,14 @@ describe('Farmlands offers', () => {
       departurePricing: {},
     });
     const offer = farmlandsOffer(naturalChina, TODAY);
-    expect(offer?.fromPrice).toBeNull();
+    expect(offer?.fromPrice).toBe('NZD $7,999');
     expect(offer?.departures).toEqual([
       { label: '13 June 2027', price: null },
       { label: '8 August 2027', price: null },
     ]);
   });
 
-  it('claims no price when only some later departures are priced', () => {
+  it('takes the lowest website price when only some later departures have their own price', () => {
     const silkRoad = tour({
       slug: 'silk-road',
       tier: 'signature',
@@ -77,8 +77,11 @@ describe('Farmlands offers', () => {
       departurePricing: { '21 October 2027': 'NZD $8,499' },
     });
     const offer = farmlandsOffer(silkRoad, TODAY);
-    expect(offer?.fromPrice).toBeNull();
-    expect(offer?.departures.find((d) => d.label === '21 October 2027')?.price).toBe('NZD $8,499');
+    expect(offer?.fromPrice).toBe('NZD $7,999');
+    expect(offer?.departures).toEqual([
+      { label: '1 July 2027', price: null },
+      { label: '21 October 2027', price: 'NZD $8,499' },
+    ]);
   });
 
   it('uses the per-departure price when every later departure has one', () => {
