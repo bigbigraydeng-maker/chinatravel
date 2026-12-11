@@ -80,5 +80,5 @@ export function farmlandsSummary(text: string): string {
 
 /** 'NZD $4,380' -> 'NZ$4,380'; leaves any other wording untouched. */
 export function shortPrice(price: string): string {
-  return price.replace(/^NZD\s*\$/i, 'NZ$').replace(/\s*per person$/i, '');
+  return price.replace(/^from\s+/i, '').replace(/^NZD\s*\$/i, 'NZ$').replace(/\s*per person$/i, '');
 }
