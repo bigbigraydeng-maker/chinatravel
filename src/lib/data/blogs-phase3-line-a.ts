@@ -152,8 +152,8 @@ Combining the Forbidden City with Tiananmen Square on the same morning, then the
   {
     id: 'p3-a3',
     slug: 'terracotta-warriors-history',
-    title: "Terracotta Warriors: History, Discovery, and What You'll Actually See",
-    excerpt: "Discovered in 1974 by farmers digging a well, the Terracotta Warriors are still being excavated today. Here is the full story of China's most astonishing archaeological site, and how to visit it properly.",
+    title: 'History of the Terracotta Warriors: Discovery & Facts',
+    excerpt: 'Discover the history of the Terracotta Warriors, unearthed in 1974. Explore China\'s most astonishing archaeological site and plan your visit.',
     author: 'CTS Tours',
     authorRole: 'China Travel Specialists, Auckland NZ',
     category: 'culture',
