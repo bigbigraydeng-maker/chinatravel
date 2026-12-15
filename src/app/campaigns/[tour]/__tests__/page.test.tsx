@@ -29,11 +29,20 @@ async function notFoundError(call: () => unknown): Promise<{ digest?: string } |
 }
 
 describe('ad landing route', () => {
-  it('only serves the path keys of the configs', () => {
-    expect(route.generateStaticParams()).toEqual(
-      AD_LANDING_CONFIGS.map((config) => ({ tour: config.pathKey })),
-    );
-    expect(route.dynamicParams).toBe(false);
+  // A page baked at build time while the catalogue could not be read stays a 404 even after the catalogue
+  // recovers (2026-12-16, /campaigns/shanghai-surroundings). Like the tour page, render on request instead.
+  it('is never baked at build time, so a catalogue miss during a build cannot stick as a 404', () => {
+    expect('generateStaticParams' in route).toBe(false);
+    expect('dynamicParams' in route).toBe(false);
+  });
+
+  it('serves every configured path key and nothing else', async () => {
+    for (const config of AD_LANDING_CONFIGS) {
+      const element = await route.default({ params: { tour: config.pathKey } });
+      expect(element.props.config.pathKey).toBe(config.pathKey);
+    }
+    const error = await notFoundError(() => route.default({ params: { tour: 'best-of-china-x' } }));
+    expect(error?.digest).toContain('NEXT_NOT_FOUND');
   });
 
   it('refreshes on a timer, so a departure that has left drops off by itself', () => {
