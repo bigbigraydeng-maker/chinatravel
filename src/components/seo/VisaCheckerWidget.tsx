@@ -67,7 +67,7 @@ function getResult(
     heading: 'You Can Enter Visa-Free!',
     summary: 'Great news — no visa application needed.',
     detail:
-      'As a New Zealand passport holder visiting for tourism, business, or family, you can enter China visa-free for up to 30 days per visit (valid until 31 Dec 2026). Multiple entries are allowed with no limit on the number of visits. Simply bring your NZ passport, return flight booking, and proof of accommodation. No embassy visit or pre-declaration required.',
+      'As a New Zealand passport holder visiting for tourism, business, or family, you can enter China visa-free for up to 30 days per visit (valid until 31 Dec 2028). Multiple entries are allowed with no limit on the number of visits. Simply bring your NZ passport, return flight booking, and proof of accommodation. No embassy visit or pre-declaration required.',
     ctaText: 'Browse CTS China Tours',
     ctaHref: '/china-tours',
   };
@@ -265,7 +265,7 @@ export default function VisaCheckerWidget() {
         </div>
 
         <p className="text-center text-xs text-gray-400 mt-4">
-          Based on China&apos;s visa-free policy for NZ passport holders, valid until 31 Dec 2026. Confirmed by China MFA, May 2026.{' '}
+          Based on China&apos;s visa-free policy for NZ passport holders, valid until 31 Dec 2028. Confirmed by the Chinese Embassy in New Zealand, 2 Dec 2026.{' '}
           <a
             href="https://nz.china-embassy.gov.cn/eng/"
             target="_blank"

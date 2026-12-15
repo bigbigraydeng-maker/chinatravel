@@ -48,7 +48,7 @@ const OCTOBER_HUB_FAQS = [
   {
     question: 'Do I need a visa to visit China?',
     answer:
-      'Most New Zealand passport holders can enter China visa-free for up to 30 days for tourism under the policy currently published through 31 December 2026. You will need a valid passport, return/onward tickets, and your CTS booking confirmation. For business travel, longer stays, non-NZ passports, or a trip that runs past that date, a visa may still be required — confirm with us before booking.',
+      'Most New Zealand passport holders can enter China visa-free for up to 30 days for tourism under the policy currently published through 31 December 2028. You will need a valid passport, return/onward tickets, and your CTS booking confirmation. For business travel, longer stays, non-NZ passports, or a trip that runs past that date, a visa may still be required — confirm with us before booking.',
   },
   {
     question: 'What is the cancellation policy on these departures?',

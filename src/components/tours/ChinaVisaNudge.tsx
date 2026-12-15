@@ -12,7 +12,7 @@ export default function ChinaVisaNudge() {
           <span className="font-semibold text-primary">Visa-free China for NZ travellers</span>
           {' — '}
           NZ passport holders can enter China visa-free for up to 30 days for tourism, business &amp; family visits.
-          Multiple entries allowed, no entry limit. Valid until 31 Dec 2026 (confirmed by China MFA, May 2026).
+          Multiple entries allowed, no entry limit. Valid until 31 Dec 2028 (Chinese Embassy in New Zealand notice, 2 Dec 2026).
           {' '}
           <Link href="/china-visa-guide-for-new-zealanders" className="font-semibold text-primary underline-offset-2 hover:underline">
             Full guide →

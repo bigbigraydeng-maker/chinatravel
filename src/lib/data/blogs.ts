@@ -150,7 +150,7 @@ China can seem daunting to first-time visitors, but with the right preparation, 
 
 **1. Visa-Free Travel for NZ Citizens**
 
-Good news! China has extended visa-free travel to 30 days for New Zealand passport holders until 31 December 2026. This makes now the perfect time to visit.
+Good news! China has extended visa-free travel to 30 days for New Zealand passport holders until 31 December 2028. This makes now the perfect time to visit.
 
 **2. Download the Right Apps**
 

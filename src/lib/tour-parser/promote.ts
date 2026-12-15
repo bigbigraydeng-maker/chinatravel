@@ -92,7 +92,7 @@ Fixed by convention, do not re-derive — reference them where relevant:
 Weigh these when planning:
 - The runway above is the constraint that shapes everything. Every contentCalendar entry carries a real date inside it, spaced to actually get done. If the runway is short, say so through the plan: front-load paid, treat SEO as a slow-burn that will not land this cycle, and do not schedule a content programme that needs six months.
 - Split contentCalendar entries in proportion to channelPlan. If YouTube carries a third of the budget, it does not get one entry out of twelve.
-- New Zealand passport holders currently enter China visa-free for up to 30 days under policy published through 31 December 2026. If any part of this trip runs close to or past that boundary, that belongs in complianceNotes, not in an ad headline.
+- New Zealand passport holders currently enter China visa-free for up to 30 days under policy published through 31 December 2028. If any part of this trip runs close to or past that boundary, that belongs in complianceNotes, not in an ad headline.
 - The client's own selling points, where present in the draft, carry their positioning. Build on them rather than replacing them.
 - Anything the draft left null or listed in missingFields is a gap in the plan too. Say what must be filled before spend starts.
 

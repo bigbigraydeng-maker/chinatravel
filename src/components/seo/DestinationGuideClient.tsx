@@ -1023,7 +1023,7 @@ export default function DestinationGuide({ guide, managedTours }: { guide: Desti
                   <div>
                     <dt className="text-gray-500 mb-1.5">Entry (NZ passport)</dt>
                     <dd className="font-medium text-accent leading-relaxed">
-                      Visa-free up to 30 days (policy to 31 Dec 2026; confirm before travel)
+                      Visa-free up to 30 days (policy to 31 Dec 2028; confirm before travel)
                     </dd>
                   </div>
                 </dl>

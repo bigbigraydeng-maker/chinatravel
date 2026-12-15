@@ -347,7 +347,7 @@ export function TermsArticle() {
         <p className={pClass}>
           New Zealand ordinary passport holders may enter China visa-free for stays of up to 30 days for purposes of
           tourism, business, visiting family and friends, exchange and transit. This policy currently extends to 31
-          December 2026 and is subject to change by official government announcement. Passport holders of other
+          December 2028 and is subject to change by official government announcement. Passport holders of other
           nationalities should verify current visa requirements independently with the relevant Chinese embassy or
           consulate before travel.
         </p>

@@ -627,7 +627,7 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
             <p className="font-semibold">Please check your passport before you travel</p>
             <p className="mt-1 leading-relaxed">
               New Zealand passport holders can currently enter China <strong>visa-free</strong> for up to 30 days
-              (until 31 December 2026), so no visa is needed — but keeping your passport in order is your own
+              (until 31 December 2028), so no visa is needed — but keeping your passport in order is your own
               responsibility. We recommend at least <strong>6 months&apos;</strong> validity from your travel date,
               plus a couple of blank pages. If it expires sooner, please renew it before your trip and send us
               your new passport details. See our{' '}

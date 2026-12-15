@@ -56,7 +56,7 @@ wordCount: 1200
 
 <h2>Planning Your China Trip from New Zealand</h2>
 
-<p>A few practical things worth knowing: New Zealand passport holders currently enjoy 15-day visa-free access to China for tourism, which suits shorter itineraries to Shanghai, Beijing, or Guilin. For longer journeys — including the Silk Road — a standard tourist visa is straightforward to obtain and opens up the full country. Language is less of a barrier than most first-timers expect, particularly in major cities, and even more so when you're travelling with a specialist operator whose guides are local, bilingual, and deeply connected to the places they show you.</p>
+<p>A few practical things worth knowing: New Zealand passport holders currently enjoy 30-day visa-free access to China for tourism, which suits shorter itineraries to Shanghai, Beijing, or Guilin. For longer journeys — including the Silk Road — a standard tourist visa is straightforward to obtain and opens up the full country. Language is less of a barrier than most first-timers expect, particularly in major cities, and even more so when you're travelling with a specialist operator whose guides are local, bilingual, and deeply connected to the places they show you.</p>
 
 <p>The best times to visit China for Kiwis are generally April–May and September–November, when temperatures are comfortable, skies are clearer, and the light — particularly in autumn — is simply beautiful. Avoid peak Chinese public holidays (Golden Week in October and the Lunar New Year period) unless your itinerary is specifically designed around them.</p>
 
@@ -66,7 +66,7 @@ wordCount: 1200
 <h2>Frequently Asked Questions: Visiting China from New Zealand</h2>
 
 <h3>Do New Zealanders need a visa to visit China?</h3>
-<p>New Zealand passport holders currently enjoy 15-day visa-free entry to China for tourism purposes. For longer trips or travel to certain regions including Xinjiang, a standard tourist visa (L visa) is required. CTS Tours provides up-to-date visa guidance as part of their pre-departure support.</p>
+<p>New Zealand passport holders currently enjoy 30-day visa-free entry to China for tourism purposes. For longer trips or travel to certain regions including Xinjiang, a standard tourist visa (L visa) is required. CTS Tours provides up-to-date visa guidance as part of their pre-departure support.</p>
 
 <h3>What is the best time of year for Kiwis to visit China?</h3>
 <p>April to May and September to November are the sweet spots — mild temperatures, lower rainfall, and beautiful light for photography. October is particularly spectacular in Guilin, Beijing, and along the Silk Road. Summer can be hot and humid; winter is best suited to northern China if you're chasing dramatic landscapes in the snow.</p>

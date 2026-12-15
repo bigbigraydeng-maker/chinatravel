@@ -73,7 +73,7 @@ const FAQS: FaqItem[] = [
   },
   {
     q: 'Do New Zealanders need a visa for China?',
-    a: 'NZ passport holders currently enter China visa-free for up to 30 days (policy valid to 31 Dec 2026). Always verify the latest requirements before booking.',
+    a: 'NZ passport holders currently enter China visa-free for up to 30 days (policy valid to 31 Dec 2028). Always verify the latest requirements before booking.',
     link: { label: 'China visa guide for NZ travellers →', href: '/china-visa-guide-for-new-zealanders' },
   },
 ];

@@ -79,7 +79,7 @@ export const yangtzeRiverCruiseFromChongqingPost: BlogPost = {
     {
       question: 'Do New Zealanders need a visa for a Yangtze River cruise in 2026?',
       answer:
-        'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2026. Both Chongqing (CKG) and Yichang (YIH) airports accept visa-free arrivals. The cruise itself stays within mainland China, so no additional permits or visas are required. You need a return ticket, NZ passport with 6+ months validity, and accommodation confirmation (which CTS provides as part of the tour documentation).',
+        'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2028. Both Chongqing (CKG) and Yichang (YIH) airports accept visa-free arrivals. The cruise itself stays within mainland China, so no additional permits or visas are required. You need a return ticket, NZ passport with 6+ months validity, and accommodation confirmation (which CTS provides as part of the tour documentation).',
     },
     {
       question: 'Is a Yangtze cruise suitable for Kiwi seniors?',
@@ -88,7 +88,7 @@ export const yangtzeRiverCruiseFromChongqingPost: BlogPost = {
     },
   ],
   content: `
-**Quick answer:** A Yangtze River cruise from Chongqing to Yichang runs **4 days / 3 nights** downstream, passing through the three iconic gorges (Qutang, Wu, Xiling), the engineering marvel of the Three Gorges Dam locks, and shore excursions to Fengdu Ghost City and the Lesser Three Gorges at Wushan. Premium ships like Century Cruises and Victoria Cruises offer en-suite balcony cabins, English-speaking guides, and Western-standard dining. For NZ travellers, the Yangtze cruise pairs naturally with a Beijing-Xi\'an-Chongqing-Shanghai 14-day China holiday from Auckland — visa-free entry through 31 December 2026, no extra permits needed. CTS Tours NZ arranges Yangtze cruises for Kiwi travellers.
+**Quick answer:** A Yangtze River cruise from Chongqing to Yichang runs **4 days / 3 nights** downstream, passing through the three iconic gorges (Qutang, Wu, Xiling), the engineering marvel of the Three Gorges Dam locks, and shore excursions to Fengdu Ghost City and the Lesser Three Gorges at Wushan. Premium ships like Century Cruises and Victoria Cruises offer en-suite balcony cabins, English-speaking guides, and Western-standard dining. For NZ travellers, the Yangtze cruise pairs naturally with a Beijing-Xi\'an-Chongqing-Shanghai 14-day China holiday from Auckland — visa-free entry through 31 December 2028, no extra permits needed. CTS Tours NZ arranges Yangtze cruises for Kiwi travellers.
 
 ---
 
@@ -104,7 +104,7 @@ If you\'ve already read my earlier posts [Chongqing vs Chengdu](/blog/chongqing-
 | **Best ships** | Century Cruises, Victoria Cruises, President Cruises |
 | **Best season** | April-May or September-October |
 | **Cabin** | All premium ships offer balcony cabins en-suite |
-| **NZ visa?** | Visa-free up to 30 days (through 31 Dec 2026) |
+| **NZ visa?** | Visa-free up to 30 days (through 31 Dec 2028) |
 | **Combines well with** | Beijing → Xi\'an → Chongqing → cruise → Yichang → Shanghai |
 | **Worth it?** | Yes — for Kiwi travellers wanting slow travel + Three Gorges |
 
@@ -196,7 +196,7 @@ Total flying time from Auckland (return): approximately 26-28 hours including on
 
 ## A note on NZ visa-free entry
 
-NZ ordinary passport holders can enter mainland China visa-free for up to **30 days per visit**, valid through 31 December 2026. Both Chongqing Jiangbei International Airport (CKG) and Yichang Sanxia Airport (YIH) accept visa-free arrivals. You need:
+NZ ordinary passport holders can enter mainland China visa-free for up to **30 days per visit**, valid through 31 December 2028. Both Chongqing Jiangbei International Airport (CKG) and Yichang Sanxia Airport (YIH) accept visa-free arrivals. You need:
 
 - An NZ ordinary (blue) passport with at least 6 months remaining
 - A return or onward ticket

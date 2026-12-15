@@ -36,7 +36,7 @@ CTS Tours is the New Zealand China travel specialist. We bring Kiwi travellers t
 
 ## Visa-free entry: the single biggest change for Kiwi travellers
 
-The headline you need: **ordinary New Zealand passport holders can enter mainland China without a visa for up to 30 days** under the current bilateral arrangement, which has been published through 31 December 2026.
+The headline you need: **ordinary New Zealand passport holders can enter mainland China without a visa for up to 30 days** under the current bilateral arrangement, which has been published through 31 December 2028.
 
 What that means in practice:
 
@@ -152,7 +152,7 @@ If you’re still deciding shape, our [China holiday packages guide](/blog/china
 <h2>FAQs: Holidays to China from New Zealand</h2>
 
 <h3>Do New Zealanders need a visa to visit China in 2026 or 2027?</h3>
-<p>Ordinary New Zealand passport holders can enter mainland China without a visa for up to 30 days under the current bilateral arrangement, published through 31 December 2026. Your passport must be valid for at least six months beyond your travel dates, and you need a return or onward ticket. Diplomatic, official and service passports sit under different rules, and Hong Kong, Macau and Tibet have separate arrangements. Confirm the policy near your departure if you’re travelling in 2027.</p>
+<p>Ordinary New Zealand passport holders can enter mainland China without a visa for up to 30 days under the current bilateral arrangement, published through 31 December 2028. Your passport must be valid for at least six months beyond your travel dates, and you need a return or onward ticket. Diplomatic, official and service passports sit under different rules, and Hong Kong, Macau and Tibet have separate arrangements. Confirm the policy near your departure if you’re travelling in 2027.</p>
 
 <h3>What’s a fair price for a China holiday package from Auckland?</h3>
 <p>For a 15-day inclusive group tour with return flights from Auckland, hotels, guides and most meals, the lead-in price is NZD $4,080 per person twin-share for our 11 March 2027 Best of China departure. Shorter Discovery routes (10 days) start lower; Signature tours and tailor-made itineraries sit higher.</p>
@@ -248,7 +248,7 @@ If you’re still deciding shape, our [China holiday packages guide](/blog/china
       "name": "Do New Zealanders need a visa to visit China in 2026 or 2027?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ordinary New Zealand passport holders can enter mainland China without a visa for up to 30 days under the current bilateral arrangement, published through 31 December 2026. Passport must be valid for at least six months beyond travel dates, and a return or onward ticket is required."
+        "text": "Ordinary New Zealand passport holders can enter mainland China without a visa for up to 30 days under the current bilateral arrangement, published through 31 December 2028. Passport must be valid for at least six months beyond travel dates, and a return or onward ticket is required."
       }
     },
     {

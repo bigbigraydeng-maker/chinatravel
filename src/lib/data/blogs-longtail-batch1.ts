@@ -164,7 +164,7 @@ If you're flexible on timing, October is the best month for northern China. The 
 
 ## Visa for New Zealand Travellers
 
-Many New Zealand passport holders currently qualify for China's visa-free entry policy for short leisure visits (typically up to 15 days). This makes a 10-day trip accessible without the lead time of a full visa application. Confirm the current requirements with CTS or the Chinese Embassy before booking, as policies are subject to change.
+Many New Zealand passport holders currently qualify for China's visa-free entry policy for short leisure visits (up to 30 days). This makes a 10-day trip accessible without the lead time of a full visa application. Confirm the current requirements with CTS or the Chinese Embassy before booking, as policies are subject to change.
 
 ## What to Book
 

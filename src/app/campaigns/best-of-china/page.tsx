@@ -218,7 +218,7 @@ export default async function BestOfChinaLandingPage() {
                 )}
                 {' '}Backed by China Travel Service; CTS Tours NZ is Auckland-based.
                 NZ ordinary passport holders currently enjoy visa-free entry
-                of up to 30 days, published through 31 December 2026.
+                of up to 30 days, published through 31 December 2028.
               </p>
             </div>
           </aside>
