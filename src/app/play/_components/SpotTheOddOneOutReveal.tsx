@@ -97,7 +97,7 @@ export default function SpotTheOddOneOutReveal({ quiz }: { quiz: PlayQuiz }) {
           </h2>
           <p className="text-base text-gray-700 mb-5">
             Signature, Discovery, Stopover — all Auckland-departing, NZD pricing,
-            visa-free for NZ passports until 31 Dec 2026.
+            visa-free for NZ passports until 31 Dec 2028.
           </p>
           <Link
             href="/china-tours"

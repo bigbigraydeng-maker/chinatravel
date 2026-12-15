@@ -88,7 +88,7 @@ export const lizibaMonorailGuidePost: BlogPost = {
     },
   ],
   content: `
-**Quick answer:** Liziba Monorail Station (李子坝站) is on Chongqing Rail Transit Line 2 and is famous for one reason — the train line passes straight through the 6th-8th floors of a 19-storey residential apartment building. The best way to experience it is to **(1) ride through it on Line 2** (any direction), then **(2) exit the station, cross the road, and walk to the dedicated Light Rail Viewing Platform** to watch the trains pass through the building from the outside. Allow 60-90 minutes for the full experience. Free to visit, NZD $0.50-1.00 per train ride, open daily, and an easy 10-minute taxi from central Jiefangbei. NZ travellers can enter China visa-free for up to 30 days through 31 December 2026.
+**Quick answer:** Liziba Monorail Station (李子坝站) is on Chongqing Rail Transit Line 2 and is famous for one reason — the train line passes straight through the 6th-8th floors of a 19-storey residential apartment building. The best way to experience it is to **(1) ride through it on Line 2** (any direction), then **(2) exit the station, cross the road, and walk to the dedicated Light Rail Viewing Platform** to watch the trains pass through the building from the outside. Allow 60-90 minutes for the full experience. Free to visit, NZD $0.50-1.00 per train ride, open daily, and an easy 10-minute taxi from central Jiefangbei. NZ travellers can enter China visa-free for up to 30 days through 31 December 2028.
 
 ---
 
@@ -180,7 +180,7 @@ Total flying time from Auckland (return): approximately 26-28 hours including on
 
 ## A note on NZ visa-free entry
 
-NZ ordinary passport holders can enter mainland China visa-free for up to **30 days per visit**, valid through 31 December 2026. Chongqing Jiangbei International Airport (CKG) accepts visa-free arrivals. You need:
+NZ ordinary passport holders can enter mainland China visa-free for up to **30 days per visit**, valid through 31 December 2028. Chongqing Jiangbei International Airport (CKG) accepts visa-free arrivals. You need:
 
 - An NZ ordinary (blue) passport with at least 6 months remaining
 - A return or onward ticket

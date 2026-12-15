@@ -66,7 +66,7 @@ export const chinaToursMeta: SeoPageMeta = {
     },
     {
       question: 'Do New Zealand passport holders need a visa for China?',
-      answer: 'Most NZ ordinary passport holders do not need a visa. China currently allows visa-free entry of up to 30 days for tourism, business, family visits, exchange, and transit — policy published to 31 December 2026. Bring a valid passport, return or onward tickets, and accommodation or tour confirmation. Confirm the latest rules before booking; CTS can advise based on your itinerary.'
+      answer: 'Most NZ ordinary passport holders do not need a visa. China currently allows visa-free entry of up to 30 days for tourism, business, family visits, exchange, and transit — policy published to 31 December 2028. Bring a valid passport, return or onward tickets, and accommodation or tour confirmation. Confirm the latest rules before booking; CTS can advise based on your itinerary.'
     },
     {
       question: 'Which is the best China tour package for first-time visitors?',
@@ -251,7 +251,7 @@ export const chinaToursFromNZMeta: SeoPageMeta = {
     },
     {
       question: 'Do New Zealand citizens need a visa for China?',
-      answer: 'No visa required for most NZ travellers. New Zealand ordinary passport holders can enter mainland China visa-free for up to 30 days for tourism, currently valid until 31 December 2026. Bring your valid passport, return flight confirmation, and accommodation details. See our full NZ China visa guide for conditions and updates.'
+      answer: 'No visa required for most NZ travellers. New Zealand ordinary passport holders can enter mainland China visa-free for up to 30 days for tourism, currently valid until 31 December 2028. Bring your valid passport, return flight confirmation, and accommodation details. See our full NZ China visa guide for conditions and updates.'
     },
     {
       question: 'What flights go from New Zealand to China?',
@@ -370,15 +370,15 @@ export const bestTimeToVisitChinaMeta: SeoPageMeta = {
 
 export const chinaVisaGuideMeta: SeoPageMeta = {
   slug: 'china-visa-guide-for-new-zealanders',
-  title: 'China Visa-Free for NZ: 30 Days to 31 Dec 2026',
-  description: 'NZ passport holders enter China visa-free for 30 days until 31 Dec 2026, with multiple entries and no application. What to carry and the traps to avoid.',
+  title: 'China Visa-Free for NZ: 30 Days to 31 Dec 2028',
+  description: 'NZ passport holders enter China visa-free for 30 days until 31 Dec 2028, with multiple entries and no application. What to carry and the traps to avoid.',
   h1: 'China Visa-Free for New Zealand Citizens',
-  heroSubtitle: 'No visa required for 30-day stays. Multiple entries allowed. Valid until 31 December 2026.',
-  introText: 'Great news for New Zealand travellers! NZ passport holders can enter mainland China visa-free for up to 30 days — for tourism, business, family visits, exchange, and transit. The policy is officially confirmed valid until 31 December 2026, with no limit on the number of entries. China\'s unilateral visa-free policy now covers 50 countries, reconfirmed by China\'s Ministry of Foreign Affairs in May 2026. No visa application needed — just your valid NZ passport and travel documents. This guide covers entry requirements, eligible purposes, and answers to the most common questions.',
+  heroSubtitle: 'No visa required for 30-day stays. Multiple entries allowed. Valid until 31 December 2028.',
+  introText: 'Great news for New Zealand travellers! NZ passport holders can enter mainland China visa-free for up to 30 days — for tourism, business, family visits, exchange, and transit. The policy is officially confirmed valid until 31 December 2028, with no limit on the number of entries. China\'s unilateral visa-free policy now covers 50 countries, reconfirmed by China\'s Ministry of Foreign Affairs in May 2026. No visa application needed — just your valid NZ passport and travel documents. This guide covers entry requirements, eligible purposes, and answers to the most common questions.',
   faqs: [
     {
       question: 'Do I need a visa to visit China as a New Zealand citizen?',
-      answer: 'No! New Zealand citizens can enter China visa-free for up to 30 days for tourism, business, family visits, exchange, and transit. This applies to regular passport holders and is valid until 31 December 2026. Simply show your valid passport at immigration—no visa application needed. This makes booking a CTS tour easier and faster than ever!'
+      answer: 'No! New Zealand citizens can enter China visa-free for up to 30 days for tourism, business, family visits, exchange, and transit. This applies to regular passport holders and is valid until 31 December 2028. Simply show your valid passport at immigration—no visa application needed. This makes booking a CTS tour easier and faster than ever!'
     },
     {
       question: 'How long can I stay in China visa-free?',
@@ -386,7 +386,7 @@ export const chinaVisaGuideMeta: SeoPageMeta = {
     },
     {
       question: 'When does the visa-free policy end?',
-      answer: 'The current visa-free policy for New Zealand citizens is valid until 31 December 2026. After that date, the policy may be extended, modified, or end—requiring a return to traditional visa applications. We recommend checking for updates closer to that date. For now, you\'re in a fortunate window to visit China without visa hassles!'
+      answer: 'The current visa-free policy for New Zealand citizens is valid until 31 December 2028. After that date, the policy may be extended, modified, or end—requiring a return to traditional visa applications. We recommend checking for updates closer to that date. For now, you\'re in a fortunate window to visit China without visa hassles!'
     },
     {
       question: 'What documents do I need to enter China visa-free?',

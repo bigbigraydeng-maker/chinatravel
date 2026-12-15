@@ -701,7 +701,7 @@ const allTours: Tour[] = [
       {
         question: 'Do New Zealand passport holders need a visa for China?',
         answer:
-          'NZ passport holders can usually stay up to 30 days without a tourist visa under China\'s current visa-free policy, which is published to 31 December 2026. All 2027 departures fall after that date, and whether the policy will be extended has not been confirmed, so please check the current position before you book. This 16-day trip is within the 30-day limit. Our visa guide for New Zealanders sets out the rules.',
+          'NZ passport holders can usually stay up to 30 days without a tourist visa under China\'s current visa-free policy, which is published to 31 December 2028. All 2027 departures fall within that period, but please check the current position before you book. This 16-day trip is within the 30-day limit. Our visa guide for New Zealanders sets out the rules.',
         link: { href: '/china-visa-guide-for-new-zealanders', label: 'Read the China visa guide for NZ' },
       },
       {
@@ -895,7 +895,7 @@ const allTours: Tour[] = [
       {
         question: 'Do New Zealand passport holders need a visa for China?',
         answer:
-          'NZ passport holders can usually stay up to 30 days without a tourist visa under China\'s current visa-free policy, which is published to 31 December 2026. All 2027 departures fall after that date, and whether the policy will be extended has not been confirmed, so please check the current position before you book. This 10-day trip is within the 30-day limit. Our visa guide for New Zealanders sets out the rules.',
+          'NZ passport holders can usually stay up to 30 days without a tourist visa under China\'s current visa-free policy, which is published to 31 December 2028. All 2027 departures fall within that period, but please check the current position before you book. This 10-day trip is within the 30-day limit. Our visa guide for New Zealanders sets out the rules.',
         link: { href: '/china-visa-guide-for-new-zealanders', label: 'Read the China visa guide for NZ' },
       },
       {
@@ -1048,7 +1048,7 @@ const allTours: Tour[] = [
       {
         question: 'Do New Zealand passport holders need a visa for China?',
         answer:
-          'NZ passport holders can usually stay up to 30 days without a tourist visa under China\'s current visa-free policy, which is published to 31 December 2026. All 2027 departures fall after that date, and whether the policy will be extended has not been confirmed, so please check the current position before you book. This 15-day trip is within the 30-day limit. Our visa guide for New Zealanders sets out the rules.',
+          'NZ passport holders can usually stay up to 30 days without a tourist visa under China\'s current visa-free policy, which is published to 31 December 2028. All 2027 departures fall within that period, but please check the current position before you book. This 15-day trip is within the 30-day limit. Our visa guide for New Zealanders sets out the rules.',
         link: { href: '/china-visa-guide-for-new-zealanders', label: 'Read the China visa guide for NZ' },
       },
       {
@@ -1185,7 +1185,7 @@ const allTours: Tour[] = [
       {
         question: 'Do New Zealand passport holders need a visa for China?',
         answer:
-          'NZ passport holders can usually stay up to 30 days without a tourist visa under China\'s current visa-free policy, which is published to 31 December 2026. All 2027 departures fall after that date, and whether the policy will be extended has not been confirmed, so please check the current position before you book. This 10-day trip is within the 30-day limit. Our visa guide for New Zealanders sets out the rules.',
+          'NZ passport holders can usually stay up to 30 days without a tourist visa under China\'s current visa-free policy, which is published to 31 December 2028. All 2027 departures fall within that period, but please check the current position before you book. This 10-day trip is within the 30-day limit. Our visa guide for New Zealanders sets out the rules.',
         link: { href: '/china-visa-guide-for-new-zealanders', label: 'Read the China visa guide for NZ' },
       },
       {

@@ -48,7 +48,7 @@ export default async function ChinaTravelSpecialistsNzPage() {
     {
       question: 'Do you arrange visas for China?',
       answer:
-        'Many NZ passport holders can enter China visa-free for up to 30 days (leisure trips; valid until 31 Dec 2026 — confirm dates before booking). Our team can advise on current entry requirements and point you to our detailed NZ entry guide.',
+        'Many NZ passport holders can enter China visa-free for up to 30 days (leisure trips; valid until 31 Dec 2028 — confirm dates before booking). Our team can advise on current entry requirements and point you to our detailed NZ entry guide.',
     },
     {
       question: "What's included in your tour prices?",
@@ -158,7 +158,7 @@ export default async function ChinaTravelSpecialistsNzPage() {
                   Quick answer
                 </p>
                 <p className="text-gray-800 leading-relaxed">
-                  CTS Tours NZ (China Travel Service) is a New Zealand China travel specialist and the local arm of China Travel Service. Auckland-based, TAANZ-bonded. They run their own ground operations in China — not subcontracted — and quote all tours in NZD with return flights from Auckland included. Over 1,200 Kiwi travellers per year. NZ passport holders currently enter China <a href="/china-visa-guide-for-new-zealanders" className="text-primary underline underline-offset-2">visa-free for up to 30 days</a> (confirmed until 31 December 2026).
+                  CTS Tours NZ (China Travel Service) is a New Zealand China travel specialist and the local arm of China Travel Service. Auckland-based, TAANZ-bonded. They run their own ground operations in China — not subcontracted — and quote all tours in NZD with return flights from Auckland included. Over 1,200 Kiwi travellers per year. NZ passport holders currently enter China <a href="/china-visa-guide-for-new-zealanders" className="text-primary underline underline-offset-2">visa-free for up to 30 days</a> (confirmed until 31 December 2028).
                 </p>
               </aside>
 

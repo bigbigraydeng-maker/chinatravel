@@ -8,7 +8,7 @@ import { Icon } from '@/components/ui/Icon';
  * Sitewide Visa-Free banner — top-of-page, NZ passport hook.
  *
  * Why: PM 战略 insight #1 (2026-06-11) — Kiwis don't know NZ passport
- * is visa-free for China until 31 Dec 2026. v4 audit found 6 lesser-known
+ * is visa-free for China until 31 Dec 2028. v4 audit found 6 lesser-known
  * city pages had 0/6 visa-free signal. This is the single highest-ROI
  * single-action surface fix (per cts-6city-audit-and-tailor-made-strategy.md).
  *
@@ -116,7 +116,7 @@ export default function VisaFreeBanner() {
           <p className="min-w-0 text-left text-sm leading-snug sm:text-center md:text-[0.95rem]">
             <span className="font-semibold">NZ passport holders:</span>{' '}
             visit China <span className="font-semibold underline decoration-secondary decoration-2 underline-offset-2">visa-free for 30 days</span>{' '}
-            (until 31 Dec 2026).{' '}
+            (until 31 Dec 2028).{' '}
             <Link
               href="/china-visa-guide-for-new-zealanders"
               className="whitespace-nowrap font-semibold underline-offset-2 hover:underline"

@@ -65,7 +65,7 @@ const COPY: Record<Variant, BannerCopy> = {
     message: (
       <>
         <span className="font-semibold">No embassy queues</span> · Visa-free
-        for NZ passport holders until 31 Dec 2026 · Talk to a specialist
+        for NZ passport holders until 31 Dec 2028 · Talk to a specialist
         about your dates.
       </>
     ),

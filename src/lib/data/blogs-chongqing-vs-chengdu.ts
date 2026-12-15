@@ -76,7 +76,7 @@ export const chongqingVsChengduPost: BlogPost = {
     {
       question: 'Do New Zealanders need a visa for Chongqing or Chengdu?',
       answer:
-        'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2026. Both Chongqing Jiangbei (CKG) and Chengdu Tianfu/Shuangliu (TFU/CTU) airports accept visa-free arrivals. You need a return ticket, passport with 6+ months validity, and accommodation confirmation. CTS Tours documentation covers all of this automatically.',
+        'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2028. Both Chongqing Jiangbei (CKG) and Chengdu Tianfu/Shuangliu (TFU/CTU) airports accept visa-free arrivals. You need a return ticket, passport with 6+ months validity, and accommodation confirmation. CTS Tours documentation covers all of this automatically.',
     },
   ],
   content: `
@@ -162,7 +162,7 @@ Total flying time from Auckland (return): roughly 26-28 hours including one stop
 
 ## A note on NZ visa-free entry
 
-NZ ordinary passport holders can enter mainland China visa-free for up to **30 days per visit**, valid through 31 December 2026. Both Chongqing Jiangbei International Airport (CKG) and Chengdu Tianfu / Shuangliu (TFU/CTU) accept visa-free arrivals. You will need:
+NZ ordinary passport holders can enter mainland China visa-free for up to **30 days per visit**, valid through 31 December 2028. Both Chongqing Jiangbei International Airport (CKG) and Chengdu Tianfu / Shuangliu (TFU/CTU) accept visa-free arrivals. You will need:
 
 - An NZ ordinary (blue) passport with at least 6 months remaining
 - A return or onward ticket

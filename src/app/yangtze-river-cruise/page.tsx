@@ -36,7 +36,7 @@ const TOUR_IMG =
 
 const PAGE_TITLE = 'Yangtze River Cruise from NZ 2026-27 · Three Gorges Guide | CTS Tours';
 const PAGE_DESCRIPTION =
-  'Complete Yangtze River cruise guide for New Zealand travellers — Chongqing to Yichang 4-day downstream itinerary, Three Gorges, ship choices (Century / Victoria / President), best time to go, NZ visa-free entry through 31 Dec 2026. By CTS Tours NZ.';
+  'Complete Yangtze River cruise guide for New Zealand travellers — Chongqing to Yichang 4-day downstream itinerary, Three Gorges, ship choices (Century / Victoria / President), best time to go, NZ visa-free entry through 31 Dec 2028. By CTS Tours NZ.';
 const PAGE_H1 = 'Yangtze River Cruise from New Zealand (2026-27)';
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -134,7 +134,7 @@ const faqs = [
   {
     question: 'Do New Zealanders need a visa for a Yangtze River cruise in 2026?',
     answer:
-      'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2026. Both Chongqing (CKG) and Yichang (YIH) airports accept visa-free arrivals. The cruise itself stays within mainland China — no additional permits.',
+      'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2028. Both Chongqing (CKG) and Yichang (YIH) airports accept visa-free arrivals. The cruise itself stays within mainland China — no additional permits.',
   },
   {
     question: 'Is a Yangtze cruise suitable for Kiwi seniors?',
@@ -287,7 +287,7 @@ export default function YangtzeRiverCruisePage() {
                   Premium ships (<strong>Century, Victoria, President</strong>) offer en-suite balcony
                   cabins, English-speaking guides, and Western-standard dining. For NZ travellers, the
                   cruise pairs naturally with a Beijing-Xi&apos;an-Chongqing-Shanghai 14-day China holiday
-                  from Auckland. NZ passport holders enter visa-free up to 30 days through 31 December 2026.
+                  from Auckland. NZ passport holders enter visa-free up to 30 days through 31 December 2028.
                   CTS Tours NZ arranges Yangtze cruises for Kiwi travellers.
                 </p>
               </aside>
@@ -536,7 +536,7 @@ export default function YangtzeRiverCruisePage() {
                     </div>
                     <div>
                       <dt className="text-gray-600">Entry (NZ passport)</dt>
-                      <dd className="font-medium">Visa-free 30 days (through 31 Dec 2026)</dd>
+                      <dd className="font-medium">Visa-free 30 days (through 31 Dec 2028)</dd>
                     </div>
                     <div>
                       <dt className="text-gray-600">Premium ships</dt>

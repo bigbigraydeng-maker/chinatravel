@@ -91,7 +91,7 @@ export default function ChinaVisaGuidePage() {
         posterImage="https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/forbidden-city-aerial.jpg"
         sectionId="visa-guide-hero"
         bullets={[
-          'Visa-free for NZ passports · 30-day stays · until 31 Dec 2026',
+          'Visa-free for NZ passports · 30-day stays · until 31 Dec 2028',
           'No embassy queues · no application forms · just your passport',
           'Talk to an Auckland-based specialist before you fly',
         ]}
@@ -291,7 +291,7 @@ export default function ChinaVisaGuidePage() {
                   </h4>
                   <div className="space-y-3 text-sm text-gray-700">
                     <p><strong>Duration:</strong> Up to 30 days</p>
-                    <p><strong>Valid Until:</strong> 31 Dec 2026</p>
+                    <p><strong>Valid Until:</strong> 31 Dec 2028</p>
                     <p><strong>Cost:</strong> FREE ($0)</p>
                     <p><strong>Processing:</strong> Instant at immigration</p>
                     <p className="text-xs text-green-900 mt-4 pt-4 border-t-2 border-green-200">

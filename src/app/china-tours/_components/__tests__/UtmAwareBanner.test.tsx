@@ -76,7 +76,7 @@ describe('UtmAwareBanner', () => {
     const region = screen.getByRole('region');
     expect(region).toHaveAttribute('data-variant', 'visa');
     expect(screen.getByText(/No embassy queues/i)).toBeInTheDocument();
-    expect(screen.getByText(/Visa-free for NZ passport holders until 31 Dec 2026/i)).toBeInTheDocument();
+    expect(screen.getByText(/Visa-free for NZ passport holders until 31 Dec 2028/i)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Talk to a specialist/i })).toBeInTheDocument();
   });
 
