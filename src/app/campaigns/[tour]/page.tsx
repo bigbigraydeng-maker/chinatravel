@@ -1,20 +1,17 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import AdLandingPage from '@/components/ad-landing/AdLandingPage';
-import { AD_LANDING_CONFIGS, getAdLandingConfig } from '@/lib/ad-landing/configs';
+import { getAdLandingConfig } from '@/lib/ad-landing/configs';
 import { getPublishedTourBySlug } from '@/lib/data/published-tour-catalog';
 
 // A departure that has left drops off the price block by itself; refresh hourly so it does not wait for a deploy.
 export const revalidate = 15;
-// Only the path keys in the configs exist. Anything else under /campaigns/ that no folder owns is a 404.
-export const dynamicParams = false;
+// Rendered on first request, like the tour page, never baked at build time: a 404 baked while the catalogue
+// was unreadable during a build never recovered on its own (2026-12-16). Only the path keys in the configs
+// render; anything else under /campaigns/ that no folder owns is still a 404 (see load()).
 
 interface PageProps {
   params: { tour: string };
-}
-
-export function generateStaticParams() {
-  return AD_LANDING_CONFIGS.map((config) => ({ tour: config.pathKey }));
 }
 
 /** The config and its tour, or null when there is no page: unknown path key, tour missing, not active, or sold out. */
