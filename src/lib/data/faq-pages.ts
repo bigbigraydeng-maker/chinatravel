@@ -792,7 +792,7 @@ This replaced the previous routine tourist-visa requirement for short visits. Ne
       answer: `For visa-free entry under the 30-day exemption, you will need:
 
 <strong>At the port of entry:</strong>
-- Valid New Zealand passport (minimum 6 months validity remaining)
+- New Zealand ordinary passport valid for your whole stay in China. China sets no 6-month minimum for visa-free entry, but CTS tour bookings require 6 months' validity from your return date (see our <a href="/terms-and-conditions#visa">booking terms</a>)
 - Confirmed return or onward flight ticket
 - Hotel confirmation or confirmed accommodation address
 - Completed arrival card (provided on the flight or at the immigration hall)
@@ -873,18 +873,18 @@ For most NZ holiday travellers (10–21 days), the 30-day exemption is more than
       monthlySearches: 120,
       answer: `<strong>For transits through mainland China airports, New Zealand passport holders qualify for the Transit Without Visa (TWOV) policy</strong> at most major international airports.
 
-<strong>144-hour TWOV (6 days):</strong> Available at Beijing Capital, Beijing Daxing, Shanghai Pudong, Shanghai Hongqiao, Guangzhou Baiyun, Chengdu Tianfu, Chongqing, and several other airports. You can leave the airport and visit the city during your layover without a Chinese visa, as long as you have confirmed onward travel to a third country within 144 hours.
+<strong>240-hour TWOV (10 days):</strong> This replaced the earlier 72-hour and 144-hour schemes in December 2024. It is available at 65 designated ports of entry across 24 provinces, regions and municipalities. You can leave the airport and travel within the permitted areas without a Chinese visa, as long as you have confirmed onward travel to a third country or region within 240 hours.
 
-<strong>72-hour TWOV (3 days):</strong> Available at Guilin, Harbin, Kunming, and several other cities.
+<strong>24-hour direct transit:</strong> If you hold connecting tickets to a third country or region and stay no more than 24 hours without leaving the port of entry, no visa is needed.
 
-<strong>24-hour airside transit:</strong> Available at most other international airports. You remain in the international transit area; no visa needed.
+<strong>To qualify for 240-hour TWOV, you must:</strong>
+- Hold a valid NZ passport
+- Have an onward ticket to a third country or region, with a confirmed date and seat
+- Enter through a designated port and stay within the permitted areas
 
-<strong>To qualify for TWOV, you must:</strong>
-- Hold a NZ passport
-- Have a confirmed onward flight to a third country (not China)
-- Arrive and depart through the same city (or as specified by that city's TWOV rules)
+This is excellent for travellers routing through China on the way to Europe or elsewhere who want to add a short China city visit.
 
-This is excellent for travellers routing through China on the way to Europe or elsewhere who want to add a short China city visit.`
+<strong>Most NZ holidaymakers will not need TWOV:</strong> the 30-day visa-free entry for ordinary passport holders also covers transit.`
     },
     {
       question: 'Is a visa required for Hong Kong and Macau?',

@@ -79,7 +79,7 @@ export const yangtzeRiverCruiseFromChongqingPost: BlogPost = {
     {
       question: 'Do New Zealanders need a visa for a Yangtze River cruise in 2026?',
       answer:
-        'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2028. Both Chongqing (CKG) and Yichang (YIH) airports accept visa-free arrivals. The cruise itself stays within mainland China, so no additional permits or visas are required. You need a return ticket, NZ passport with 6+ months validity, and accommodation confirmation (which CTS provides as part of the tour documentation).',
+        'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2028. Both Chongqing (CKG) and Yichang (YIH) airports accept visa-free arrivals. The cruise itself stays within mainland China, so no additional permits or visas are required. You need a return ticket, an NZ passport valid for your whole stay (CTS tour bookings require 6 months from your return date), and accommodation confirmation (which CTS provides as part of the tour documentation).',
     },
     {
       question: 'Is a Yangtze cruise suitable for Kiwi seniors?',
@@ -198,7 +198,7 @@ Total flying time from Auckland (return): approximately 26-28 hours including on
 
 NZ ordinary passport holders can enter mainland China visa-free for up to **30 days per visit**, valid through 31 December 2028. Both Chongqing Jiangbei International Airport (CKG) and Yichang Sanxia Airport (YIH) accept visa-free arrivals. You need:
 
-- An NZ ordinary (blue) passport with at least 6 months remaining
+- An NZ ordinary (blue) passport valid for your whole stay (CTS tour bookings require 6 months from your return date)
 - A return or onward ticket
 - Accommodation confirmation (which the CTS tour documentation covers automatically)
 

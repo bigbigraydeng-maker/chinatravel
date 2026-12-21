@@ -75,7 +75,7 @@ export const howManyDaysInChongqingPost: BlogPost = {
     {
       question: 'Do New Zealanders need a visa for Chongqing in 2026?',
       answer:
-        'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2028. Chongqing Jiangbei International Airport (CKG) accepts visa-free arrivals. You need a return ticket, NZ passport with 6+ months validity, and accommodation confirmation. CTS Tours documentation covers all visa-free entry requirements automatically.',
+        'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2028. Chongqing Jiangbei International Airport (CKG) accepts visa-free arrivals. You need a return ticket, an NZ passport valid for your whole stay (CTS tour bookings require 6 months from your return date), and accommodation confirmation. CTS Tours documentation covers all visa-free entry requirements automatically.',
     },
     {
       question: 'How do I get from Auckland to Chongqing?',
@@ -193,7 +193,7 @@ October is particularly popular with Kiwi travellers because spring in NZ aligns
 
 NZ ordinary passport holders can enter mainland China visa-free for up to **30 days per visit**, valid through 31 December 2028. **Chongqing Jiangbei International Airport (CKG)** accepts visa-free arrivals. You need:
 
-- An NZ ordinary (blue) passport with at least 6 months remaining
+- An NZ ordinary (blue) passport valid for your whole stay (CTS tour bookings require 6 months from your return date)
 - A return or onward ticket
 - Accommodation confirmation (hotel booking or CTS tour documentation)
 
