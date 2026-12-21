@@ -796,7 +796,9 @@ This is a significant change from the previous requirement for a tourist visa. N
 
 <strong>Practical tip:</strong> Chinese immigration officers may ask to see your hotel booking or onward flight ticket. Have these accessible on your phone or printed. Airlines occasionally ask for these documents at check-in before allowing you to board.
 
-<strong>If you are entering with a group tour:</strong> Your tour operator should provide you with a welcome letter confirming your accommodation details. CTS provides this as a matter of course.`
+<strong>If you are entering with a group tour:</strong> Your tour operator should provide you with a welcome letter confirming your accommodation details. CTS provides this as a matter of course.
+
+<strong>Full checklist:</strong> See our <a href="/china-visa-guide-for-new-zealanders">China visa guide for New Zealanders</a> before you book a Shanghai or Jiangnan departure.`
     },
     {
       question: 'What types of China visas are available if I need one?',
@@ -891,6 +893,20 @@ This is excellent for travellers routing through China on the way to Europe or e
 <strong>Important:</strong> Hong Kong and Macau are Special Administrative Regions (SARs) with separate immigration systems from mainland China. <strong>Entry to Hong Kong or Macau does not count as entry to mainland China</strong>, and travel between the mainland and the SARs requires crossing a border checkpoint.
 
 If you are including Hong Kong or Macau as part of a China trip (which many travellers do — the high-speed rail between Hong Kong and mainland China is excellent), you will need to go through Chinese immigration when entering the mainland, even if you are coming from Hong Kong.`
+    },
+    {
+      question: 'Does visa-free entry cover a Shanghai, Suzhou & Hangzhou tour from New Zealand?',
+      searchIntent: 'China visa free Jiangnan NZ tour',
+      monthlySearches: 85,
+      answer: `Yes — Shanghai, Suzhou, and Hangzhou are all mainland China. Ordinary New Zealand passports can use the 30-day visa-free policy (published until 31 December 2028) for a typical 10-day Jiangnan holiday when you hold return flights and accommodation proof for each city.
+
+<strong>Hub pages to use next:</strong>
+- <a href="/china-visa-guide-for-new-zealanders">China visa guide for New Zealanders</a> — border documents and exceptions
+- <a href="/suzhou-travel-guide">Suzhou travel guide</a> — garden pacing after Pudong arrival
+- <a href="/suzhou-tours">Suzhou tours from NZ</a> — departures with garden time
+- <a href="/tours/china/discovery/shanghai-surroundings">Shanghai & Beyond Discovery</a> — sample route
+
+<a href="/contact">Contact CTS Auckland</a> for a written itinerary you can show at immigration.`
     },
     {
       question: 'What is China\'s health entry requirements for New Zealand travellers?',

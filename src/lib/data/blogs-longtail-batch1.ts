@@ -506,6 +506,8 @@ CTS Tours' **Shanghai & Beyond** tour allocates 2 nights in Hangzhou, which is t
     publishedAt: '2026-04-25',
     readTime: '6 min read',
     content: `
+> **Hub pages:** Plan the full trip on our [Suzhou travel guide](/suzhou-travel-guide) and [Suzhou tours from New Zealand](/suzhou-tours). Confirm passport and return-ticket rules on the [China visa guide for New Zealanders](/china-visa-guide-for-new-zealanders) before you book garden dates.
+
 Suzhou has nine UNESCO World Heritage gardens. The city has been famous for them since the Song Dynasty (960–1279 AD), when it was one of the wealthiest cities in China and successful merchants and retired government officials competed to build the most refined private retreats within its canal-crossed streets.
 
 Each garden is different. Each one encodes a philosophy of nature, space, and contemplation that takes time to read — and is more rewarding the more you know how to look.
@@ -535,6 +537,8 @@ Beyond the gardens, Suzhou has an ancient canal district that has been the city'
 ## Combining Suzhou with Hangzhou and Shanghai
 
 Suzhou is approximately 1 hour by high-speed train from Shanghai and 1.5–2 hours from Hangzhou — perfectly positioned as the first stop on a Yangtze Delta tour. CTS Tours allocates 2 nights in Suzhou within the **Shanghai & Beyond** itinerary, covering the Humble Administrator's Garden, Master of the Nets, and the canal district.
+
+Use the [Suzhou travel guide](/suzhou-travel-guide) for on-the-ground tips and [Suzhou tours](/suzhou-tours) to compare Auckland departures; confirm entry documents on the [China visa guide for New Zealanders](/china-visa-guide-for-new-zealanders).
 
 The tour is priced from NZD $2,699 per person (twin share) from Auckland; see the tour page for the next departures.
 
@@ -600,6 +604,8 @@ Return to Shanghai for the international connection. Depending on flight timing,
 **October weather:** Warm days (18–24°C), cooler evenings (10–15°C), generally clear skies. Light layers recommended. The autumn light on West Lake is worth the timing specifically.
 
 The CTS **Shanghai & Beyond** Discovery tour covers this route from NZD $2,699 per person (twin share) including international airfares from Auckland. See the tour page for the next departures.
+
+Hub pages: [Suzhou travel guide](/suzhou-travel-guide) · [Suzhou tours](/suzhou-tours) · [China visa guide for New Zealanders](/china-visa-guide-for-new-zealanders)
 
 [View full tour details →](/tours/china/discovery/shanghai-surroundings)
     `
