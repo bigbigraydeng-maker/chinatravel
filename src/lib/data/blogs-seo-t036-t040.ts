@@ -181,7 +181,7 @@ I send you to [my NZ passport entry guide](/china-visa-guide-for-new-zealanders)
 
 ## Where I go deeper on the main site
 
-I still maintain standalone [Shanghai](/shanghai-travel-guide), [Suzhou](/suzhou-travel-guide), and [Hangzhou](/hangzhou-travel-guide) guides for travellers who want more than one paragraph per city.
+I still maintain standalone [Shanghai](/shanghai-travel-guide), [Suzhou](/suzhou-travel-guide), and [Hangzhou](/hangzhou-travel-guide) guides for travellers who want more than one paragraph per city. Published departures that include Suzhou garden time sit on [Suzhou tours from New Zealand](/suzhou-tours); entry paperwork stays on the [China visa guide for New Zealanders](/china-visa-guide-for-new-zealanders).
 
 ## Join my tour
 

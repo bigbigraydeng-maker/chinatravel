@@ -231,6 +231,45 @@ export default function ChinaVisaGuidePage() {
                 </div>
               </section>
 
+              <section>
+                <h2 className="text-3xl font-serif font-bold text-gray-900 mb-6 flex items-center gap-2">
+                  <Icon name="map-pin" className="w-7 h-7 text-primary" />
+                  <span>China tours from Auckland & Christchurch</span>
+                </h2>
+                <p className="text-lg text-gray-700 leading-relaxed mb-4">
+                  Once your passport and return tickets are sorted, most Kiwi travellers book an escorted package rather than stitching domestic trains alone.
+                  Auckland is our primary international gateway; Christchurch connections are arranged on request. Jiangnan routes (Shanghai, Suzhou gardens,
+                  Hangzhou) are a common first China trip — all mainland cities on one visa-free holiday when you stay within 30 days.
+                </p>
+                <ul className="space-y-2 text-gray-700">
+                  <li>
+                    <a href="/china-tours-from-auckland" className="text-primary font-medium underline-offset-2 hover:underline">
+                      China tours from Auckland — departures &amp; inclusions
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/china-tours-from-new-zealand" className="text-primary font-medium underline-offset-2 hover:underline">
+                      China tours from New Zealand — compare routes nationwide
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/suzhou-tours" className="text-primary font-medium underline-offset-2 hover:underline">
+                      Suzhou tours from NZ — UNESCO gardens after Shanghai
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/suzhou-travel-guide" className="text-primary font-medium underline-offset-2 hover:underline">
+                      Suzhou travel guide — planning garden days on the ground
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/tours/china/discovery/shanghai-surroundings" className="text-primary font-medium underline-offset-2 hover:underline">
+                      Shanghai &amp; Beyond Discovery — sample Jiangnan itinerary
+                    </a>
+                  </li>
+                </ul>
+              </section>
+
               <VisaGuideOctoberCampaignCtas />
 
               {/* Eligibility & Exceptions */}
@@ -377,6 +416,21 @@ export default function ChinaVisaGuidePage() {
                         className="text-primary hover:underline"
                       >
                         Browse Tours ↗
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/suzhou-travel-guide" className="text-primary hover:underline">
+                        Suzhou travel guide ↗
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/suzhou-tours" className="text-primary hover:underline">
+                        Suzhou tours from NZ ↗
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/china-tours-from-auckland" className="text-primary hover:underline">
+                        Tours from Auckland ↗
                       </a>
                     </li>
                   </ul>

@@ -2356,6 +2356,7 @@ export const suzhouGuide: DestinationGuide = {
   introText: [
     'Suzhou, located 100km west of Shanghai, represents the pinnacle of classical Chinese garden design. The city\'s historical gardens—created during Ming and Qing dynasties by wealthy merchants and scholars—exemplify Taoist philosophy of humans existing in harmony with compressed natural landscapes. UNESCO recognised Suzhou\'s classical gardens as World Heritage site, acknowledging their aesthetic and philosophical significance.',
     'The city earned the nickname "Venice of China" due to its extensive canal network. Narrow waterways lined with willow trees and traditional architecture traverse the city, creating romantic atmosphere. Modern Suzhou balances heritage preservation with contemporary development, maintaining the walled city core whilst expanding suburban areas. High-speed rail connections to Shanghai (25 minutes) make Suzhou ideal day trip or 1-2 day itinerary extension.',
+    'For New Zealand travellers, Suzhou is the calm counterpoint to Shanghai on a Jiangnan holiday: no extra China visa paperwork for stays within 30 days, and no domestic flight if you arrive into Shanghai Pudong or Hongqiao. CTS packages from Auckland typically include Suzhou garden time on Shanghai & Beyond–style routes; compare options on our Suzhou tours hub and confirm border documents on the China visa guide for New Zealanders before you fly.',
     'Four classical gardens represent highlights: Humble Administrator\'s Garden (largest, Ming Dynasty), Lingering Garden (most visited, Ming Dynasty), Master of Nets Garden (smallest, Song Dynasty), and Surging Wave Pavilion (oldest, Song Dynasty). Each garden exemplifies distinct design principles and artistic vision. Water tours through city canals offer alternative perspectives on historical urban planning and contemporary Suzhou life.'
   ],
   sections: [
@@ -2364,6 +2365,22 @@ export const suzhouGuide: DestinationGuide = {
       id: 'classical-gardens',
       content: [
         'Suzhou gardens demonstrate miniaturisation philosophy: compressing diverse landscapes (mountains, water, buildings, vegetation) into small areas. The gardens prioritise visual surprise and contemplative exploration. Every element—stone placements, water features, window views, pathway sequences—intentionally guides visitor attention and emotional responses. Visiting requires wandering without predetermined routes, discovering new perspectives continuously.'
+      ]
+    },
+    {
+      title: 'Planning Suzhou from Auckland & Christchurch',
+      id: 'planning-from-nz',
+      content: [
+        'Most Kiwi travellers reach Suzhou via Shanghai after a long-haul from Auckland (Christchurch feeder flights can be arranged). CTS Discovery and stopover itineraries bundle international air, ground transfers, and English-speaking guides — you are not juggling separate Shanghai–Suzhou train tickets on arrival. A practical first-timer loop is two nights in Suzhou inside a ten-day Jiangnan route: gardens on foot, Pingjiang Road canals at dusk, then high-speed rail onward to Hangzhou or back to Shanghai for your homeward connection.',
+        'If you are comparing dates or want a written itinerary for immigration, our Auckland team can quote Shanghai & Beyond or a shorter Shanghai + Suzhou stopover. Browse published departures on the Suzhou tours page or request a tailor-made Jiangnan plan — same specialists, NZD pricing.'
+      ]
+    },
+    {
+      title: 'NZ entry checklist for a Suzhou holiday',
+      id: 'nz-entry-suzhou',
+      content: [
+        'Ordinary New Zealand passports can enter mainland China visa-free for up to 30 days (policy published until 31 December 2028). Immigration may ask for your return flight and where you are staying — a CTS tour confirmation or hotel list covers Suzhou and Shanghai nights. Carry travel insurance details even though they are not always inspected at the border.',
+        'Pair this guide with our dedicated China visa guide for New Zealanders for document photos, dual-passport rules, and when you still need an L-visa. Shanghai Pudong is the usual first landing for Jiangnan tours; allow recovery time after the flight before a full garden day.'
       ]
     }
   ],
@@ -2400,34 +2417,34 @@ export const suzhouGuide: DestinationGuide = {
   },
   faqs: [
     {
-      question: 'How many days in Suzhou?',
-      answer: '1-2 days for major gardens and city exploration. Gardens can be visited as Shanghai day trip (2.5 hours travel, ¥40).'
+      question: 'How many days in Suzhou from New Zealand?',
+      answer: 'Allow 1–2 full days for two gardens plus Pingjiang Road canals — enough for a Jiangnan first trip without garden fatigue. Many Auckland packages land in Shanghai and reach Suzhou the next morning by high-speed rail (about 30 minutes). A same-day return from Shanghai is possible but rushed; CTS usually schedules an overnight so you are rested for early garden entry.'
     },
     {
-      question: 'Which garden should I prioritise?',
-      answer: 'Humble Administrator\'s Garden (largest), Lingering Garden (most visited), or Master of Nets Garden (most intimate). All three UNESCO World Heritage sites warrant visits.'
+      question: 'Which Suzhou garden should Kiwi first-timers prioritise?',
+      answer: 'Humble Administrator\'s Garden for scale, Master of Nets Garden for proportion, or Lingering Garden for rockeries. Two gardens done slowly beats four in one day. See our Suzhou classical gardens blog for pacing notes, or book garden time on a guided Shanghai & Beyond departure.'
     },
     {
-      question: 'What\'s special about Suzhou gardens?',
-      answer: 'They exemplify classical Chinese aesthetic philosophy: miniaturisation, feng shui, contemplative design. Each element intentionally guides emotional and visual responses.'
+      question: 'Do New Zealanders need a visa to add Suzhou after Shanghai?',
+      answer: 'No separate visa for Suzhou — it is mainland China. Ordinary NZ passports can use 30-day visa-free entry (published until 31 December 2028) as long as your whole trip stays within the rules. You need return flights and proof of stay; a CTS itinerary listing Shanghai and Suzhou hotels satisfies most officers. Confirm documents on our China visa guide for New Zealanders before booking.'
     },
     {
-      question: 'Can I see everything in one day?',
-      answer: 'Visiting all four major gardens requires full day. Viewing highlights from 2-3 gardens possible in half day with efficient planning.'
+      question: 'How do I get from Shanghai to Suzhou?',
+      answer: 'High-speed trains from Shanghai Hongqiao or Shanghai station take 25–35 minutes. CTS arranges rail or coach transfers on package tours so you are not navigating stations alone after a long flight from New Zealand.'
     },
     {
-      question: 'Are gardens crowded?',
-      answer: 'Popular gardens busy during peak times. Early morning (8-9am opening) and weekdays offer quieter experiences.'
+      question: 'When are Suzhou gardens least crowded?',
+      answer: 'Weekday mornings right at opening (8–9am) are quietest. Spring and autumn weekends fill quickly; plan one garden before lunch and save canals for evening when lanterns reflect on the water.'
     }
   ],
-  relatedTourSlugs: ['best-of-china-beijing-xian-hangzhou-puyuan'],
+  relatedTourSlugs: ['shanghai-surroundings', 'best-of-china-beijing-xian-hangzhou-puyuan'],
   relatedGuideSlugs: ['shanghai-travel-guide', 'hangzhou-travel-guide'],
   relatedBlogSlugs: ['suzhou-gardens-guide-nz', 'shanghai-surroundings-jiangnan-guide-nz', 'shanghai-10-days-itinerary'],
   galleryImages: [
     `${TI}/wuzhen-canal.jpg`,
   ],
   createdAt: '2026-01-01',
-  updatedAt: '2026-04-11'
+  updatedAt: '2026-12-21'
 };
 
 export const chongqingGuide: DestinationGuide = {

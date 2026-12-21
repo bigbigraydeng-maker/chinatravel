@@ -412,6 +412,10 @@ export const chinaVisaGuideMeta: SeoPageMeta = {
     {
       question: 'Do I need to notify the Chinese Embassy before travelling visa-free?',
       answer: 'No pre-declaration or advance notification to the Chinese Embassy or consulate is required. Simply arrive at the port of entry with your valid New Zealand passport and supporting documents (return flight, accommodation booking). Chinese border inspection will verify your documents on arrival.'
+    },
+    {
+      question: 'Flying from Auckland or Christchurch for Shanghai, Suzhou & Jiangnan?',
+      answer: 'Most Kiwi Jiangnan tours start with a long-haul into Shanghai Pudong, then high-speed rail to Suzhou gardens — no extra visa category for Suzhou. Christchurch travellers usually connect via Auckland; we can quote feeders when you enquire. After you confirm passport and ticket documents here, compare Auckland departures on our China tours from New Zealand hub and garden pacing on the Suzhou travel guide and Suzhou tours pages.'
     }
   ]
 };
@@ -501,7 +505,7 @@ export const suzhouToursMeta: CityHubMeta = {
   description: 'Explore Suzhou with CTS Tours. Wander UNESCO-listed classical gardens, cruise ancient canals, and experience China\'s silk capital. Day tours & multi-day packages from NZD $1,356.',
   h1: 'Suzhou Tours from New Zealand',
   heroSubtitle: 'Wander UNESCO-listed classical gardens. Cruise ancient canals. Experience China\'s silk capital.',
-  introText: 'Suzhou, just 30 minutes by high-speed train from Shanghai, is one of China\'s most refined destinations. Known as the "Venice of the East," its network of canals, hump-backed bridges, and classical gardens has earned it multiple UNESCO World Heritage listings. The city\'s gardens — including the Humble Administrator\'s Garden and Master of Nets Garden — are masterpieces of Chinese landscape design, combining rockeries, pavilions, ponds, and plants in precise harmony. Suzhou is also famous for its silk embroidery and brocade traditions, both of which can be explored at excellent local museums.',
+  introText: 'Suzhou sits 30 minutes by high-speed train from Shanghai — the garden-and-canal stop Kiwi travellers add after landing on China Eastern or Air New Zealand connections into Pudong. UNESCO classical gardens, Pingjiang Road waterways, and silk museums make it the calm half of a Shanghai + Jiangnan holiday. CTS quotes Suzhou time inside Auckland departures (Christchurch connections on request) with NZD pricing, English guides, and visa-free entry paperwork support for ordinary New Zealand passports.',
   searchTerms: ['suzhou', 'classical gardens', 'canal', 'silk', 'humble administrator', 'tiger hill'],
   highlights: [
     'Explore the Humble Administrator\'s Garden — Suzhou\'s largest UNESCO-listed classical garden',
@@ -528,6 +532,14 @@ export const suzhouToursMeta: CityHubMeta = {
     {
       question: 'Can I combine Suzhou with Hangzhou?',
       answer: 'Yes — Suzhou and Hangzhou are both served by high-speed trains and are often combined in 4–5 day Jiangnan itineraries alongside Shanghai. CTS\'s Shanghai & Beyond Discovery tour covers Shanghai, Suzhou\'s gardens, and the Hangzhou West Lake area. Contact us to build a custom Jiangnan itinerary.'
+    },
+    {
+      question: 'Which China tours from Auckland include Suzhou?',
+      answer: 'Shanghai & Beyond (Discovery) allocates garden and canal time in Suzhou after Shanghai. Shorter stopovers pair Shanghai with a Suzhou day or overnight. See published departures on this page, read the Suzhou travel guide for visitor tips, and confirm 30-day visa-free documents on our China visa guide for New Zealanders before you pay deposits.'
+    },
+    {
+      question: 'Do Christchurch travellers need a different visa plan for Suzhou?',
+      answer: 'No — Suzhou is mainland China, same entry rules as Shanghai. Fly Auckland–Shanghai (or connect via your preferred hub), then we handle Suzhou transfers on tour. Christchurch–Auckland feeders can be bundled when you enquire. Ordinary NZ passports use the same visa-free checklist; allow time after landing before your first garden visit.'
     }
   ]
 };

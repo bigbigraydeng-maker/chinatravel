@@ -71,35 +71,55 @@ export default function GuidePage() {
       <SchemaMarkup data={schema} />
       <DestinationGuide guide={guide} />
       <section className="bg-emerald-50 border-t border-emerald-200 py-10">
-        <div className="container mx-auto px-4 text-center">
+        <div className="container mx-auto px-4 text-center max-w-2xl">
           <h2 className="font-serif text-2xl font-semibold text-emerald-900 mb-3">
-            Discover Shanghai & Beyond
+            Shanghai, Suzhou & Jiangnan from New Zealand
           </h2>
-          <p className="text-gray-700 mb-6 max-w-xl mx-auto">
-            Combine Suzhou's classical gardens with Shanghai's urban attractions and explore charming water towns across the Jiangnan region.
+          <p className="text-gray-700 mb-6">
+            Auckland departures land in Shanghai; we add Suzhou garden nights on Shanghai & Beyond–style routes. Confirm 30-day visa-free documents on our{' '}
+            <a href="/china-visa-guide-for-new-zealanders" className="text-emerald-800 font-medium underline underline-offset-2 hover:text-emerald-950">
+              China visa guide for New Zealanders
+            </a>{' '}
+            before you hold seats.
           </p>
-          <a
-            href="/shanghai-surroundings-discovery-guide"
-            className="inline-block bg-emerald-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-emerald-700 transition"
-          >
-            Shanghai & Beyond Discovery Guide →
-          </a>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="/suzhou-tours"
+              className="inline-block bg-emerald-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-emerald-700 transition"
+            >
+              Suzhou tours from NZ →
+            </a>
+            <a
+              href="/tours/china/discovery/shanghai-surroundings"
+              className="inline-block bg-white text-emerald-800 font-semibold px-6 py-3 rounded-lg border border-emerald-300 hover:bg-emerald-50 transition"
+            >
+              Shanghai & Beyond departures →
+            </a>
+          </div>
         </div>
       </section>
       <section className="bg-warm-50 border-t border-warm-200 py-10">
-        <div className="container mx-auto px-4 text-center">
+        <div className="container mx-auto px-4 text-center max-w-2xl">
           <h2 className="font-serif text-2xl font-semibold text-accent mb-3">
-            Explore Suzhou on a China Tour
+            Talk to an Auckland specialist
           </h2>
-          <p className="text-gray-600 mb-6 max-w-xl mx-auto">
-            Suzhou's classical gardens are a highlight of CTS multi-city tours. Perfect as a day trip from Shanghai in our all-inclusive packages.
+          <p className="text-gray-600 mb-6">
+            Need Christchurch feeders, garden pacing advice, or a written itinerary for immigration? Our TAANZ-bonded team quotes in NZD with no obligation.
           </p>
-          <a
-            href="/china-tours"
-            className="inline-block bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90 transition"
-          >
-            View China Tour Packages →
-          </a>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="/contact"
+              className="inline-block bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90 transition"
+            >
+              Request a Jiangnan quote →
+            </a>
+            <a
+              href="/china-tours-from-auckland"
+              className="inline-block bg-white text-accent font-semibold px-6 py-3 rounded-lg border border-warm-200 hover:border-primary/40 transition"
+            >
+              China tours from Auckland →
+            </a>
+          </div>
         </div>
       </section>
     </>
