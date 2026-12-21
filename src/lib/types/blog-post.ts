@@ -1,6 +1,8 @@
 export interface BlogPost {
   id: string;
   slug: string;
+  /** In-site path of the page that should rank instead of this post. Sets the canonical tag and keeps the post out of the sitemap. */
+  canonicalPath?: string;
   title: string;
   excerpt: string;
   content: string;

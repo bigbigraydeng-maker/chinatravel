@@ -183,12 +183,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   // ── Blog posts ──────────────────────────────────────────────────────────
-  const blogPages: MetadataRoute.Sitemap = getAllBlogPosts().map((post) => ({
-    url: `${SITE}/blog/${post.slug}`,
-    lastModified: post.publishedAt,
-    changeFrequency: 'monthly' as const,
-    priority: 0.6,
-  }));
+  const blogPages: MetadataRoute.Sitemap = getAllBlogPosts()
+    // A post whose canonical is another page must not be submitted as a page of its own.
+    .filter((post) => !post.canonicalPath)
+    .map((post) => ({
+      url: `${SITE}/blog/${post.slug}`,
+      lastModified: post.publishedAt,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
 
   return [...corePages, ...campaignOctober2026, ...hubPages, ...discoveryGuides, ...guidePages, ...faqPages, ...explorePages, ...playPages, ...tierPages, ...tourSlugs, ...blogPages]
     .filter((entry) => !isDelistedUrl(entry.url));

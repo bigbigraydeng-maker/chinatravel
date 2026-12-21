@@ -781,7 +781,9 @@ This replaced the previous routine tourist-visa requirement for short visits. Ne
 
 <strong>If you need to stay longer than 30 days</strong>, or if your visit includes other purposes (study, employment, journalism), you will still need to apply for the appropriate visa type.
 
-<strong>Note:</strong> Visa-free arrangements can change. Confirm the current status on the MFAT SafeTravel website before booking.`
+<strong>Note:</strong> Visa-free arrangements can change. Confirm the current status on the MFAT SafeTravel website before booking.
+
+<strong>Main guide:</strong> Our <a href="/china-visa-guide-for-new-zealanders">China visa-free guide for New Zealanders</a> covers eligibility and border documents in full; this FAQ focuses on visa types, applications, transit, Hong Kong and Macau.`
     },
     {
       question: 'What documents do I need for visa-free entry to China?',

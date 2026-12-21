@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getBlogPostBySlug, getAllBlogPosts, BlogPost } from '@/lib/data/blogs';
 import { getSiteUrl } from '@/lib/site';
-import { buildCtsPageMetadata } from '@/lib/seo-metadata';
+import { absoluteUrlFromPath, buildCtsPageMetadata } from '@/lib/seo-metadata';
 import { migratedSite } from '@/lib/site-media';
 import { renderBlogPostHtml } from '@/lib/blog-html';
 import NewsletterSubscribeForm from '@/components/newsletter/NewsletterSubscribeForm';
@@ -73,6 +73,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
 
   return {
     ...base,
+    ...(post.canonicalPath ? { alternates: { canonical: absoluteUrlFromPath(post.canonicalPath) } } : {}),
     openGraph: {
       type: 'article',
       url: base.openGraph?.url,
