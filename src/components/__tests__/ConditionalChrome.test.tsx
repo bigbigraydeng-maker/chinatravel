@@ -16,9 +16,9 @@ jest.mock('@/components/Footer', () => {
   return { __esModule: true, default: () => React.createElement('div', { 'data-testid': 'footer' }) };
 });
 
-jest.mock('@/components/VisaFreeBanner', () => {
+jest.mock('@/components/BlackFridayStrip', () => {
   const React = require('react');
-  return { __esModule: true, default: () => React.createElement('div', { 'data-testid': 'visa-banner' }) };
+  return { __esModule: true, default: () => React.createElement('div', { 'data-testid': 'black-friday-strip' }) };
 });
 
 jest.mock('@/components/newsletter/NewsletterPopup', () => {
@@ -37,7 +37,7 @@ function renderAt(path: string | null) {
   );
 }
 
-const CHROME = ['navbar', 'footer', 'visa-banner', 'newsletter-popup'];
+const CHROME = ['navbar', 'footer', 'black-friday-strip', 'newsletter-popup'];
 
 describe('ConditionalChrome', () => {
   beforeEach(() => {

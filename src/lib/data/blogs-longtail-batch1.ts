@@ -496,8 +496,9 @@ CTS Tours' **Shanghai & Beyond** tour allocates 2 nights in Hangzhou, which is t
   {
     id: 'lt-b3',
     slug: 'suzhou-gardens-guide-nz',
-    title: 'Suzhou Classical Gardens: A Guide for New Zealand Travellers',
-    excerpt: 'Suzhou\'s classical gardens are UNESCO-listed masterpieces of landscape design — private retreats built over centuries by retired officials and scholars. Here\'s what to see and how to appreciate them.',
+    title: 'Suzhou Classical Gardens: NZ Visitor Guide (UNESCO Sites & Tips)',
+    excerpt:
+      'From NZ: which Suzhou gardens to prioritise, how to read UNESCO landscapes, Shanghai rail day-trip times, and a calm two-day plan without garden fatigue.',
     author: 'CTS Tours',
     authorRole: 'China Travel Specialists, Auckland NZ',
     category: 'destination',
@@ -779,8 +780,9 @@ Transfer to airport, connecting flight via Beijing to Auckland.
   {
     id: 'lt-c4',
     slug: 'liziba-station-chongqing-guide',
-    title: 'Liziba: China\'s Most Photographed Train Station',
-    excerpt: 'Liziba Station is the most photographed railway station in China — and possibly the world. Here\'s everything you need to know: what it is, how to visit, and how to get the best shot.',
+    title: 'Liziba Station Chongqing: How to Visit the Train Through a Building',
+    excerpt:
+      'NZ traveller guide to Liziba: metro Line 2, free viewing platform, best photo times, how long to stay, and what to pair with Hongyadong on a Chongqing day.',
     author: 'CTS Tours',
     authorRole: 'China Travel Specialists, Auckland NZ',
     category: 'destination',
