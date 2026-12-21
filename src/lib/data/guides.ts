@@ -2346,8 +2346,9 @@ export const suzhouGuide: DestinationGuide = {
   id: 'guide-suzhou',
   slug: 'suzhou-travel-guide',
   destinationName: 'Suzhou',
-  metaTitle: 'Suzhou Travel Guide | Classical Gardens | Water Towns | CTS Tours',
-  metaDescription: 'Discover Suzhou\'s classical beauty: UNESCO gardens, Tiger Hill, canal waterways & ancient silk heritage. Expert travel guide for New Zealand visitors to China\'s garden city.',
+  metaTitle: 'Suzhou Travel Guide for NZ Visitors | UNESCO Gardens & Canals',
+  metaDescription:
+    'Plan Suzhou from NZ: UNESCO classical gardens, canal old town, Shanghai day trips by high-speed rail, best seasons, and how many days Kiwi travellers need.',
   keywords: ['Suzhou', 'gardens', 'water towns', 'silk', 'canals'],
   h1: 'Suzhou: Venice of China & Master Gardens',
   heroSubtitle: 'Classical Aesthetics in Compact Spaces',

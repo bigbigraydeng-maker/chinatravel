@@ -759,17 +759,19 @@ Major tourist attractions and 4–5 star hotels all have English-speaking staff.
 
 export const faqVisaRequirements: FAQPage = {
   slug: 'visa-requirements',
-  title: 'China Visa Requirements: FAQ for New Zealand Travellers',
-  metaDescription: 'Complete China visa guide for New Zealanders — what type to apply for, documents needed, costs, processing times, and whether NZ travellers need a visa at all in 2025.',
-  introText: 'China visa requirements changed significantly in 2024–2025, with New Zealand now qualifying for visa-free entry under certain conditions. Here is the current picture — accurate as of May 2026.',
+  title: 'China Visa FAQ for New Zealanders: Visa-Free Entry & Documents',
+  metaDescription:
+    'NZ passport China entry: 30-day visa-free travel to 31 Dec 2028, border documents, Auckland L-visa steps if you need one, transit rules, and Hong Kong vs mainland.',
+  introText:
+    'Most New Zealand ordinary passport holders can visit mainland China visa-free for up to 30 days — no embassy application for a standard holiday. The policy is published until 31 December 2028. This FAQ covers who qualifies, what to carry, when you still need a visa, and Auckland application steps if you do.',
   faqs: [
     {
-      question: 'Do New Zealanders need a visa to visit China in 2025?',
-      searchIntent: 'China visa free New Zealand 2025',
+      question: 'Do New Zealanders need a visa to visit China?',
+      searchIntent: 'China visa free New Zealand',
       monthlySearches: 320,
-      answer: `<strong>As of March 2025, New Zealand passport holders can enter mainland China visa-free for stays of up to 30 days</strong> for tourism, transit, business, and family visits.
+      answer: `<strong>Most New Zealand ordinary passport holders do not need a visa for a standard holiday.</strong> You can enter mainland China visa-free for stays of up to 30 days for tourism, transit, business meetings, and visiting family or friends. The arrangement is published until <strong>31 December 2028</strong>.
 
-This is a significant change from the previous requirement for a tourist visa. New Zealand was added to China's visa-free list as part of an expanded mutual visa-exemption programme.
+This replaced the previous routine tourist-visa requirement for short visits. New Zealand was added to China's expanded visa-free list from 2024 onward.
 
 <strong>Key conditions for visa-free entry:</strong>
 - Stay must not exceed 30 days (cumulative days in a single visit)
