@@ -201,6 +201,7 @@ Allow a full day. Rushing through in three hours means you've seen the Buddha bu
   {
     id: 'lt-b2-4',
     slug: 'china-visa-free-nz-2026',
+    canonicalPath: '/china-visa-guide-for-new-zealanders',
     title: 'China Visa for NZ: Border Documents & Mistakes',
     excerpt: 'The documents to carry at the China border, who qualifies for 30-day visa-free entry (until 31 Dec 2028), and the mistakes that catch Kiwis out.',
     author: 'Baker Gu',

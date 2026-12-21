@@ -531,13 +531,21 @@ Smaller, more intimate, and arguably more refined. The Master of the Nets Garden
 
 In the evenings during peak season, the garden hosts traditional performances (Kunqu opera, pipa music, Suzhou embroidery) in the pavilions by candlelight. This is one of the more memorable evening experiences available in the Jiangnan region.
 
+## The Lingering Garden
+
+The Lingering Garden (Liu Yuan) is distinguished by its rockery: a 6.5-metre scholar's rock is the centrepiece of the central courtyard. Its suite of interconnected halls is larger and more elaborate than the Humble Administrator's Garden, and shows how closely architecture and garden work together in classical design.
+
+## When to Visit
+
+Garden crowds are heaviest during Chinese public holidays and in the weekend peak (10am–2pm). Arrive at opening time for the Humble Administrator's Garden, keep a smaller garden for mid-afternoon, and choose a Monday or Tuesday if your dates allow.
+
 ## The Canals
 
 Beyond the gardens, Suzhou has an ancient canal district that has been the city's physical structure since long before Venice was founded. The Pingjiang Road area, along one of the oldest surviving canal streets, has been carefully preserved: whitewashed walls, arched bridges, willow trees trailing in the water, small restaurants and tea houses at intervals. Walking it in the early morning is the closest you can get in modern China to the city as it was in the Song Dynasty.
 
 ## Combining Suzhou with Hangzhou and Shanghai
 
-Suzhou is approximately 1 hour by high-speed train from Shanghai and 1.5–2 hours from Hangzhou — perfectly positioned as the first stop on a Yangtze Delta tour. CTS Tours allocates 2 nights in Suzhou within the **Shanghai & Beyond** itinerary, covering the Humble Administrator's Garden, Master of the Nets, and the canal district.
+Suzhou is 25–35 minutes by high-speed train from Shanghai and 1.5–2 hours from Hangzhou — perfectly positioned as the first stop on a Yangtze Delta tour. CTS Tours allocates 2 nights in Suzhou within the **Shanghai & Beyond** itinerary, covering the Humble Administrator's Garden, Master of the Nets, and the canal district.
 
 Use the [Suzhou travel guide](/suzhou-travel-guide) for on-the-ground tips and [Suzhou tours](/suzhou-tours) to compare Auckland departures; confirm entry documents on the [China visa guide for New Zealanders](/china-visa-guide-for-new-zealanders).
 
