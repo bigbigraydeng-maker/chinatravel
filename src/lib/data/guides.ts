@@ -1928,7 +1928,7 @@ export const greatWallGuide: DestinationGuide = {
     },
     {
       question: 'Do New Zealanders need a visa to visit the Great Wall?',
-      answer: 'No. New Zealand ordinary passport holders can enter China visa-free for up to 30 days (policy published until 31 December 2028). A visit to the Great Wall is included in most CTS Beijing packages, which are 10–14 days — well within the visa-free limit. You need a return ticket and valid NZ passport (6+ months remaining). See our China visa guide for NZ travellers for full details.'
+      answer: 'No. New Zealand ordinary passport holders can enter China visa-free for up to 30 days (policy published until 31 December 2028). A visit to the Great Wall is included in most CTS Beijing packages, which are 10–14 days — well within the visa-free limit. You need a return ticket and an NZ passport valid for your whole stay (CTS tour bookings require 6 months from your return date). See our China visa guide for NZ travellers for full details.'
     }
   ],
   relatedTourSlugs: ['best-of-china-beijing-xian-hangzhou-puyuan', 'beijing-signature-imperial-heritage'],
@@ -2387,7 +2387,7 @@ export const suzhouGuide: DestinationGuide = {
   attractions: [
     {
       name: 'Humble Administrator\'s Garden',
-      description: 'Largest Ming Dynasty garden (3 hectares); lakes, pavilions, landscaping masterpiece.',
+      description: 'Largest Ming Dynasty garden (about 5.2 hectares); lakes, pavilions, landscaping masterpiece.',
       visitDuration: '2 hours',
       bestTime: 'Any season; early morning quietest',
       ticketInfo: '¥90 adults; ¥45 students'

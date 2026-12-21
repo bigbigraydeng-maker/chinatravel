@@ -25,7 +25,7 @@ export const longtailBatch3Posts: BlogPost[] = [
       },
       {
         question: 'Do New Zealanders need a visa for China in 2026?',
-        answer: 'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit. The policy is published until 31 December 2028. You need a return ticket, valid passport (6+ months remaining), and accommodation confirmation.'
+        answer: 'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit. The policy is published until 31 December 2028. You need a return ticket, a passport valid for your whole stay (CTS tour bookings require 6 months from your return date), and accommodation confirmation.'
       },
       {
         question: 'What is the best time for New Zealanders to visit China?',
@@ -48,7 +48,7 @@ I'm **Baker Gu**, CTS Tours NZ's China travel specialist. Most weeks, someone si
 The biggest thing that changed for NZ travellers in recent years is the visa. [NZ ordinary passport holders can now enter mainland China visa-free](/china-visa-guide-for-new-zealanders) for up to 30 days per visit — no embassy appointment, no visa fee, no waiting. The policy runs until 31 December 2028.
 
 What you do need at the border:
-- A valid NZ ordinary (blue) passport with at least 6 months remaining
+- An NZ ordinary (blue) passport valid for your whole stay (CTS tour bookings require 6 months from your return date)
 - A return or onward ticket confirming you'll leave within 30 days
 - Accommodation confirmation (hotel booking or a tour itinerary)
 

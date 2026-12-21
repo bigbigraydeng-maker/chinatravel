@@ -391,7 +391,7 @@ export const chinaVisaGuideMeta: SeoPageMeta = {
     },
     {
       question: 'What documents do I need to enter China visa-free?',
-      answer: 'You\'ll need: (1) Valid New Zealand passport (recommended 6+ months validity), (2) Return/onward flight ticket, (3) Proof of accommodation (hotel booking, CTS tour itinerary, etc.), (4) Sufficient funds for your stay. You don\'t need a visa form, tourist visa application, or invitation letter. CTS will provide all necessary itinerary and booking confirmations when you reserve your tour.'
+      answer: 'You\'ll need: (1) New Zealand passport valid for your whole stay (CTS tour bookings require 6 months from your return date), (2) Return/onward flight ticket, (3) Proof of accommodation (hotel booking, CTS tour itinerary, etc.), (4) Sufficient funds for your stay. You don\'t need a visa form, tourist visa application, or invitation letter. CTS will provide all necessary itinerary and booking confirmations when you reserve your tour.'
     },
     {
       question: 'Can I visit China multiple times visa-free?',

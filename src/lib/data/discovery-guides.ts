@@ -682,7 +682,7 @@ If you build in two free days — one in Chongqing and one in Chengdu — here's
 
 **Mobile payment:** China has almost fully transitioned to mobile payment (WeChat Pay, Alipay). Cash is accepted at most tourist sites but not everywhere. Travellers on a guided tour can generally rely on the guide for transactions at included sites; for free-time spending, a small amount of RMB cash is useful as backup.
 
-**Visa:** Australian and New Zealand passport holders are eligible for the 144-hour visa-free transit policy for some entry points; however, this has specific conditions and does not apply to all itinerary structures. CTS Tours will advise on the current visa requirements for NZ passport holders at time of booking.
+**Visa:** New Zealand ordinary passport holders can enter mainland China visa-free for up to 30 days for tourism, which covers a standard return trip. The separate 240-hour visa-free transit policy is only for travellers with a confirmed onward ticket to a third country or region. CTS Tours will advise on the current visa requirements for NZ passport holders at time of booking.
 
 ### The Trip Rhythm That Works
 

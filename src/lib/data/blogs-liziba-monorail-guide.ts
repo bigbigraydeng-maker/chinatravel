@@ -182,7 +182,7 @@ Total flying time from Auckland (return): approximately 26-28 hours including on
 
 NZ ordinary passport holders can enter mainland China visa-free for up to **30 days per visit**, valid through 31 December 2028. Chongqing Jiangbei International Airport (CKG) accepts visa-free arrivals. You need:
 
-- An NZ ordinary (blue) passport with at least 6 months remaining
+- An NZ ordinary (blue) passport valid for your whole stay (CTS tour bookings require 6 months from your return date)
 - A return or onward ticket
 - Accommodation confirmation (CTS tour documentation covers this)
 
