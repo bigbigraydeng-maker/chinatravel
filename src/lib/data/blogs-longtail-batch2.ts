@@ -222,7 +222,7 @@ Allow a full day. Rushing through in three hours means you've seen the Buddha bu
       },
       {
         question: 'What documents do I need at the border as a New Zealander?',
-        answer: 'Three things: (1) an NZ ordinary passport valid for your whole stay (CTS tour bookings require 6 months from your return date), (2) a return or onward ticket showing you leave within 30 days, (3) accommodation confirmation or a tour itinerary. CTS Tours provides the necessary documentation with every booking.'
+        answer: 'Three things: (1) an NZ ordinary passport valid for your whole stay (CTS tour bookings require 6 months from your travel date), (2) a return or onward ticket showing you leave within 30 days, (3) accommodation confirmation or a tour itinerary. CTS Tours provides the necessary documentation with every booking.'
       },
       {
         question: 'Does the visa-free policy apply to NZ permanent residents?',
@@ -259,7 +259,7 @@ Visa-free does not mean question-free. Chinese immigration can ask for evidence 
 
 - **A return or onward ticket** proving you leave within 30 days. This is the most commonly missed item.
 - **Accommodation evidence** — hotel confirmations, or a tour itinerary listing your hotels.
-- **A passport valid for your whole stay.** China sets no 6-month minimum for visa-free entry, but CTS tour bookings require 6 months from your return date.
+- **A passport valid for your whole stay.** China sets no 6-month minimum for visa-free entry, but CTS tour bookings require 6 months from your travel date.
 - **Proof of purpose** if asked — a tour confirmation letter covers this; CTS issues one with every booking.
 
 The arrival process itself is straightforward: fingerprints at a self-service kiosk, an arrival card (short form, English available), then the immigration counter. Allow 20 to 40 minutes at major airports.

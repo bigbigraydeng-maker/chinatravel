@@ -130,7 +130,7 @@ const faqs = [
   {
     question: 'Do New Zealand seniors need a visa for China?',
     answer:
-      'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2028. There is no age restriction on the visa-free entry. You need an NZ passport valid for your whole stay (CTS tour bookings require 6 months from your return date), return ticket, and accommodation confirmation. CTS tour documentation covers all entry requirements automatically. See our China visa guide for full details.',
+      'No. NZ ordinary passport holders can enter mainland China visa-free for up to 30 days per visit, valid through 31 December 2028. There is no age restriction on the visa-free entry. You need an NZ passport valid for your whole stay (CTS tour bookings require 6 months from your travel date), return ticket, and accommodation confirmation. CTS tour documentation covers all entry requirements automatically. See our China visa guide for full details.',
   },
   {
     question: 'Is travel insurance more expensive for older NZ travellers to China?',

@@ -792,7 +792,7 @@ This replaced the previous routine tourist-visa requirement for short visits. Ne
       answer: `For visa-free entry under the 30-day exemption, you will need:
 
 <strong>At the port of entry:</strong>
-- New Zealand ordinary passport valid for your whole stay in China. China sets no 6-month minimum for visa-free entry, but CTS tour bookings require 6 months' validity from your return date (see our <a href="/terms-and-conditions#visa">booking terms</a>)
+- New Zealand ordinary passport valid for your whole stay in China. China sets no 6-month minimum for visa-free entry, but CTS tour bookings require 6 months' validity from your travel date (see our <a href="/terms-and-conditions#visa">booking terms</a>)
 - Confirmed return or onward flight ticket
 - Hotel confirmation or confirmed accommodation address
 - Completed arrival card (provided on the flight or at the immigration hall)
