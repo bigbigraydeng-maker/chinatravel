@@ -147,7 +147,7 @@ export default function ChinaVisaGuidePage() {
                         {
                           step: 1,
                           item: 'Valid Passport',
-                          detail: 'New Zealand ordinary passport valid for your whole stay. China sets no 6-month minimum for visa-free entry, but CTS tour bookings require 6 months from your return date.',
+                          detail: 'New Zealand ordinary passport valid for your whole stay. China sets no 6-month minimum for visa-free entry, but CTS tour bookings require 6 months from your travel date.',
                           required: true
                         },
                         {

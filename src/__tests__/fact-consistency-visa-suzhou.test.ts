@@ -28,6 +28,13 @@ describe('facts that must agree across pages', () => {
     expect(documents).toMatch(/valid for your whole stay/);
   });
 
+  it('counts the CTS six-month passport rule from the travel date everywhere', () => {
+    // The booking terms said "date of return" while the traveller form and staff checks use departure.
+    expect(filesMatching(/6 months(' validity)? from your return date|validity from the date of return/i)).toEqual([]);
+    expect(filesMatching(/six months validity from the travel date \(the date of departure\)/)).toEqual(['TermsContent.tsx']);
+    expect(filesMatching(/CTS tour bookings require 6 months(' validity)? from your travel date/).length).toBeGreaterThanOrEqual(12);
+  });
+
   it('describes visa-free transit as 240 hours, naming the old limits only as replaced', () => {
     const mentions = files.flatMap((f) =>
       fs.readFileSync(f, 'utf8').split('\n').filter((line) => /\b(72|144)[- ]hour/.test(line)));

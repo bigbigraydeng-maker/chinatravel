@@ -325,7 +325,7 @@ export function TermsArticle() {
       <section id="visa" className={sectionClass}>
         <h2 className={h2Class}>Visa Requirements</h2>
         <p className={pClass}>
-          A passport with a minimum of six months validity from the date of return is required for customers travelling to
+          A passport with a minimum of six months validity from the travel date (the date of departure) is required for customers travelling to
           all countries in our programme. It is recommended that travellers have at least three blank pages in their
           passport. Visa costs are not included in tour packages unless otherwise explicitly stated. If passports are not
           physically received by CTS Tours 30 days prior to departure, the customer may be required to pay an urgent visa
