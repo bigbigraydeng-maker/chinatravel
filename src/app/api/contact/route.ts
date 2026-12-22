@@ -1,7 +1,14 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { Resend } from 'resend';
 import { getSiteUrl } from '@/lib/site';
-import { attributionEmailRows, sanitizeAttribution } from '@/lib/analytics/attribution';
+import {
+  attributionEmailRows,
+  fbclidEmailRow,
+  gclidEmailRow,
+  sanitizeAttribution,
+  sanitizeFbclid,
+  sanitizeGclid,
+} from '@/lib/analytics/attribution';
 
 const FROM_ADDRESS = 'CTS Tours <info@ctstours.co.nz>';
 const DEFAULT_NOTIFY = 'info@ctstours.co.nz';
@@ -23,6 +30,7 @@ export async function POST(req: NextRequest) {
     const body = await req.json();
     const { name, email, phone, travel_interest, message } = body;
     const attribution = sanitizeAttribution(body.attribution);
+    const utm = body.utm && typeof body.utm === 'object' ? (body.utm as Record<string, unknown>) : {};
 
     // Name + interest + message are required. Email OR phone is enough so that
     // landing-page hero forms (e.g. /china-tours) accept phone-only enquiries
@@ -48,6 +56,7 @@ export async function POST(req: NextRequest) {
     <tr><td style="font-weight:bold;">Submitted</td><td>${submittedAt}</td></tr>
     <tr><td style="font-weight:bold;">Form URL</td><td><a href="${escapeHtml(contactUrl)}">/contact</a></td></tr>
     ${attributionEmailRows(attribution)}
+    ${fbclidEmailRow(sanitizeFbclid(utm.fbclid))}${gclidEmailRow(sanitizeGclid(utm.gclid))}
   </table>
   <p style="margin-top:16px;"><strong>Message</strong></p>
   <p style="white-space:pre-wrap;">${escapeHtml(String(message))}</p>

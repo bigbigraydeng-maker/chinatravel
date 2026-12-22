@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { triggerGtmEvent } from '@/components/GoogleTagManager';
 import { fireLeadConversion } from '@/lib/analytics/lead-conversion';
 import { captureSubmitAttribution } from '@/lib/analytics/first-touch';
+import { getStoredUtmParams } from '@/lib/utils/utm-parser';
 
 export default function ContactFormClient() {
   const [formData, setFormData] = useState({
@@ -28,6 +29,7 @@ export default function ContactFormClient() {
     setSubmitError(null);
 
     try {
+      const { gclid, fbclid } = getStoredUtmParams();
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -38,6 +40,7 @@ export default function ContactFormClient() {
           travel_interest: formData.travel_interest,
           message: formData.message.trim(),
           attribution: captureSubmitAttribution(),
+          utm: { gclid, fbclid },
         }),
       });
       const data = await res.json().catch(() => ({}));
