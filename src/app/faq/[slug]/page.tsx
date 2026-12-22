@@ -56,23 +56,24 @@ export default function FAQPage({ params }: { params: { slug: string } }) {
     { name: page.title.split(':')[0], url: `/faq/${page.slug}` }
   ];
 
+  // The template is a client component, so every prop ships in the page source.
+  // Keep our keyword research (searchIntent, monthlySearches) out of it.
+  const publicFaqs = page.faqs.map(({ question, answer }) => ({ question, answer }));
+
   // Generate schemas
   const schemas = [
     generateArticleSchema(page.title, page.metaDescription, `/faq/${page.slug}`),
     generateBreadcrumbListSchema(breadcrumbs),
     generateFAQPageSchema(
       `/faq/${page.slug}`,
-      page.faqs.map(faq => ({
-        question: faq.question,
-        answer: faq.answer
-      }))
+      publicFaqs
     )
   ];
 
   return (
     <>
       <SchemaMarkup data={schemas} />
-      <FAQPageTemplate page={page} breadcrumbs={breadcrumbs} />
+      <FAQPageTemplate page={{ ...page, faqs: publicFaqs }} breadcrumbs={breadcrumbs} />
     </>
   );
 }

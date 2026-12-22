@@ -3,7 +3,6 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { FAQPage } from '@/lib/data/faq-pages';
-import { Icon } from '@/components/ui/Icon';
 
 interface FAQPageTemplateProps {
   page: FAQPage;
@@ -75,12 +74,6 @@ export default function FAQPageTemplate({ page, breadcrumbs }: FAQPageTemplatePr
                     <h3 className="text-lg font-semibold text-accent group-hover:text-primary transition-colors">
                       {faq.question}
                     </h3>
-                    {faq.monthlySearches && (
-                      <div className="flex gap-4 mt-2 text-sm text-gray-500">
-                        <span className="flex items-center gap-1"><Icon name="file-text" className="w-4 h-4" /> ~{faq.monthlySearches} searches/month</span>
-                        {faq.searchIntent && <span className="flex items-center gap-1"><Icon name="search" className="w-4 h-4" /> {faq.searchIntent}</span>}
-                      </div>
-                    )}
                   </div>
                   <div className="ml-4 flex-shrink-0">
                     <svg
