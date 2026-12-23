@@ -38,13 +38,6 @@ const REVIEWS: Review[] = [
   {
     stars: 5,
     quote:
-      'Direct China ops, not a reseller chain — you can feel it. Hotels, drivers, restaurants all just worked.',
-    name: 'Janet Thompson',
-    location: 'Hamilton',
-  },
-  {
-    stars: 5,
-    quote:
       'Xi’an, Hangzhou, Shanghai — every city had its own character. CTS got the pacing exactly right.',
     name: 'Michael & Patricia Lee',
     location: 'Tauranga',

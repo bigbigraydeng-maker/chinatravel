@@ -20,8 +20,7 @@ function walk(dir: string, out: string[] = []): string[] {
   return out;
 }
 
-// Phrases that said CTS operates China itself. Customer testimonials are quoted
-// verbatim and are the only allowed exception (ReviewMarquee).
+// Phrases that said CTS operates China itself. No exceptions in public source.
 const OLD_CLAIMS: RegExp[] = [
   /direct china operations/i,
   /no middlemen/i,
@@ -35,7 +34,7 @@ const OLD_CLAIMS: RegExp[] = [
 ];
 
 describe('old direct-operations claims are gone from public source', () => {
-  const files = walk(join(ROOT, 'src')).filter((f) => !f.endsWith('ReviewMarquee.tsx'));
+  const files = walk(join(ROOT, 'src'));
   it.each(OLD_CLAIMS.map((r) => [r.source, r] as const))('no match for %s', (_n, re) => {
     const hits = files.filter((f) => re.test(readFileSync(f, 'utf8'))).map((f) => relative(ROOT, f));
     expect(hits).toEqual([]);
