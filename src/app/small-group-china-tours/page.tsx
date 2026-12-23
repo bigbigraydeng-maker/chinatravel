@@ -244,7 +244,7 @@ export default async function SmallGroupChinaToursPage() {
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed">
                   The same guide travels with your group from city to city — so you are never handed
-                  off to a local subcontractor who has never met you.
+                  off to a local guide who has never met you.
                 </p>
               </section>
 

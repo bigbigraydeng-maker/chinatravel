@@ -57,7 +57,7 @@ const Hero = () => {
           The China that takes your breath away — we'll take you there.
         </p>
         <p className="text-sm mb-10 font-light tracking-widest text-white/50 uppercase animate-fade-in-up" style={{ animationDelay: '0.5s' }}>
-          Direct operations &nbsp;·&nbsp; Small groups &nbsp;·&nbsp; Authentic access
+          China ground partner &nbsp;·&nbsp; Small groups &nbsp;·&nbsp; Authentic access
         </p>
 
         {/* Search Bar */}

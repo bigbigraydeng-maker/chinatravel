@@ -119,7 +119,7 @@ All three routes follow the same pattern: international flights from Auckland, i
 
 I’ll be direct about why CTS earns its place on this market. There are three things mass-market operators cannot replicate, and they are the reason we run Kiwi-led China tours from Auckland, backed by China Travel Service:
 
-- **Kiwi-led front office, on-ground China operations.** Your enquiry is handled by our Auckland-based team. Once you’re in China, you’re looked after by CTS’s own offices in the cities your itinerary visits — not handed to a wholesale subcontractor. When something needs to change at short notice (a weather day, a ticket queue, a hotel switch), that direct relationship is what makes it work.
+- **Kiwi-led front office, China ground partner.** Your enquiry is handled by our Auckland-based team. Once you’re in China, AsiaScape Holidays, our ground partner, looks after your guides, drivers and ground arrangements.
 
 - **Small group format.** Discovery tours run as escorted groups, but they’re kept small. You get better access at peak sites, you can hear the guide, and the group dynamic stays workable for the full fifteen days.
 
@@ -164,7 +164,7 @@ If you’re still deciding shape, our [China holiday packages guide](/blog/china
 <p>Yes — our published Discovery and Signature group tours include return international flights from Auckland as part of the lead-in price, plus domestic flights within China where the itinerary requires them. You don’t book the flight separately. If you’d prefer a land-only price (for example, you’re using airline points), our team can quote that on request.</p>
 
 <h3>Why should I book with CTS Tours rather than a generic international operator?</h3>
-<p>Three reasons. One, CTS Tours NZ operates in this market from Auckland as the New Zealand arm of China Travel Service, and has direct on-the-ground operations in the Chinese cities our itineraries visit — we don’t subcontract to a wholesale operator. Two, our Auckland-based team handles your enquiry, your booking and your post-trip questions in New Zealand time zones. Three, the small-group format and honest itinerary writing (we tell you in advance where we substitute, where we don’t, and why) are not standard with international operators chasing volume.</p>
+<p>Three reasons. One, CTS Tours NZ operates in this market from Auckland as the New Zealand arm of China Travel Service, and works with AsiaScape Holidays as its ground partner in China. Two, our Auckland-based team handles your enquiry, your booking and your post-trip questions in New Zealand time zones. Three, the small-group format and honest itinerary writing (we tell you in advance where we substitute, where we don’t, and why) are not standard with international operators chasing volume.</p>
 </section>
 
 <p>Ready to start planning? Browse our <a href="/china-tours-from-new-zealand">China tours from New Zealand hub</a>, see the full <a href="/tours/china/discovery/essentials">Best of China itinerary</a>, or <a href="/contact">contact our Auckland team</a>. I’m happy to take questions directly.</p>
@@ -280,7 +280,7 @@ If you’re still deciding shape, our [China holiday packages guide](/blog/china
       "name": "Why book with CTS Tours rather than a generic international operator?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CTS Tours NZ operates in NZ – China travel from Auckland as the NZ arm of parent group China Travel Service. CTS Tours NZ runs with direct on-the-ground operations in the Chinese cities on its itineraries (no wholesale subcontracting), an Auckland-based front office, and small-group Discovery and small-cap Signature formats."
+        "text": "CTS Tours NZ operates in NZ – China travel from Auckland as the NZ arm of parent group China Travel Service. CTS Tours NZ runs with AsiaScape Holidays as its ground partner in China, an Auckland-based front office, and small-group Discovery and small-cap Signature formats."
       }
     }
   ]

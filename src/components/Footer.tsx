@@ -11,10 +11,14 @@ const Footer = () => {
           {/* Brand and travel resources */}
           <div className="mb-10 lg:mb-0">
             <div className="mb-3">
-              <Image src="/images/brand/cts-logo-640.webp" alt="CTS Tours" width={640} height={163} className="h-10 md:h-12 w-auto" />
+              <div className="flex items-center gap-4">
+                <Image src="/images/brand/cts-logo-640.webp" alt="CTS Tours" width={640} height={163} className="h-10 md:h-12 w-auto" />
+                <span className="h-10 w-px bg-[#D9CFC0]" aria-hidden />
+                <Image src="/images/brand/asiascape-holidays-logo.png" alt="AsiaScape Holidays" width={344} height={172} className="h-12 md:h-14 w-auto" />
+              </div>
             </div>
             <p className="text-ink-muted text-sm mb-2">China Travel Specialists for New Zealanders</p>
-            <p className="text-ink-muted text-xs mb-4">Backed by CTS | Direct China Operations</p>
+            <p className="text-ink-muted text-xs mb-4">Backed by CTS | China partner: AsiaScape Holidays</p>
             <p className="text-ink-muted text-xs mb-2 uppercase tracking-wide">Follow us</p>
             <div className="flex items-center gap-3">
               <a

@@ -16,6 +16,7 @@ import TourViewContent from '@/components/tours/TourViewContent';
 import Testimonials from '@/components/Testimonials';
 import RelatedTours from '@/components/tours/RelatedTours';
 import TrustBar from '@/components/TrustBar';
+import { TourPartnerStrip } from '@/components/partner/AsiaScapePartner';
 import TourSupportingContentLinks from '@/components/tours/TourSupportingContentLinks';
 import TourTrustSignals from '@/components/tours/TourTrustSignals';
 import ChinaVisaNudge from '@/components/tours/ChinaVisaNudge';
@@ -231,6 +232,8 @@ export default async function BestOfChinaLandingPage() {
 
       <ReviewMarquee />
 
+      <TourPartnerStrip />
+
       <ChinaVisaNudge />
 
       <TrustBar />
@@ -263,7 +266,7 @@ export default async function BestOfChinaLandingPage() {
                 tier={tour.tier}
               />
 
-              <TourInclusions inclusions={tour.inclusions} exclusions={tour.exclusions} itinerary={tour.itinerary} />
+              <TourInclusions inclusions={tour.inclusions} exclusions={tour.exclusions} itinerary={tour.itinerary} showPartnerNote />
 
               <TourGallery images={tour.gallery} tourName={tour.name} />
             </div>

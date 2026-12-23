@@ -140,7 +140,7 @@ const faqs = [
   {
     question: 'Can I do a private (non-group) China tour as a senior traveller?',
     answer:
-      'Yes. Private tailor-made China tours are popular with NZ retirees who want full pace control, private dining preferences, or specific accessibility needs. Private tours use the same CTS network (direct China operations, English-speaking guides, NZD pricing) but with a dedicated private car, driver, and guide — no group schedule to keep up with. Pricing varies by city count, hotel category, and duration; expect roughly 1.5-2x the equivalent group tour price for couples. Contact our Auckland team for a tailored quote.',
+      'Yes. Private tailor-made China tours are popular with NZ retirees who want full pace control, private dining preferences, or specific accessibility needs. Private tours use the same CTS network (a China ground partner, English-speaking guides, NZD pricing) but with a dedicated private car, driver, and guide — no group schedule to keep up with. Pricing varies by city count, hotel category, and duration; expect roughly 1.5-2x the equivalent group tour price for couples. Contact our Auckland team for a tailored quote.',
   },
 ];
 

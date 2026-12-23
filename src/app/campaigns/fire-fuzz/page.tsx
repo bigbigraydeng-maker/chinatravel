@@ -20,6 +20,7 @@ import FacebookFollowStrip from '@/components/FacebookFollowStrip';
 import RelatedTours from '@/components/tours/RelatedTours';
 import Testimonials from '@/components/Testimonials';
 import TrustBar from '@/components/TrustBar';
+import { TourPartnerStrip } from '@/components/partner/AsiaScapePartner';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import OctoberUrgencyBar from '@/components/campaigns/OctoberUrgencyBar';
 import {
@@ -143,6 +144,8 @@ export default async function FireFuzzCampaignPage() {
 
       {departureSortDate && !tour.soldOut ? <OctoberUrgencyBar departureSortDate={departureSortDate} /> : null}
 
+      <TourPartnerStrip />
+
       <ChinaVisaNudge />
 
       <TrustBar />
@@ -196,7 +199,7 @@ export default async function FireFuzzCampaignPage() {
                 tier={tour.tier}
               />
 
-              <TourInclusions inclusions={tour.inclusions} exclusions={tour.exclusions} itinerary={tour.itinerary} />
+              <TourInclusions inclusions={tour.inclusions} exclusions={tour.exclusions} itinerary={tour.itinerary} showPartnerNote />
 
               <TourGallery images={tour.gallery} tourName={tour.name} />
 

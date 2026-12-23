@@ -342,9 +342,9 @@ export default async function ChinaToursFromNZPage() {
                     <tbody>
                       <tr className="border-t border-warm-100"><td className="px-4 py-3 font-semibold">Auckland office</td><td className="px-4 py-3 text-gray-700">Yes, Auckland-based team</td><td className="px-4 py-3 text-gray-700">Often Australia-based</td></tr>
                       <tr className="border-t border-warm-100"><td className="px-4 py-3 font-semibold">NZD pricing</td><td className="px-4 py-3 text-gray-700">Yes, locked at booking</td><td className="px-4 py-3 text-gray-700">Sometimes AUD with FX markup</td></tr>
-                      <tr className="border-t border-warm-100"><td className="px-4 py-3 font-semibold">Direct China operations</td><td className="px-4 py-3 text-gray-700">Yes (backed by CTS group)</td><td className="px-4 py-3 text-gray-700">Usually re-sold via brokers</td></tr>
+                      <tr className="border-t border-warm-100"><td className="px-4 py-3 font-semibold">China ground partner</td><td className="px-4 py-3 text-gray-700">AsiaScape Holidays</td><td className="px-4 py-3 text-gray-700">Usually re-sold via brokers</td></tr>
                       <tr className="border-t border-warm-100"><td className="px-4 py-3 font-semibold">TAANZ bonding</td><td className="px-4 py-3 text-gray-700">Yes — NZ payment protection</td><td className="px-4 py-3 text-gray-700">Varies — check before booking</td></tr>
-                      <tr className="border-t border-warm-100"><td className="px-4 py-3 font-semibold">In-country English guides</td><td className="px-4 py-3 text-gray-700">CTS own guides every city</td><td className="px-4 py-3 text-gray-700">Often contracted local guides</td></tr>
+                      <tr className="border-t border-warm-100"><td className="px-4 py-3 font-semibold">In-country English guides</td><td className="px-4 py-3 text-gray-700">Guides provided by AsiaScape Holidays</td><td className="px-4 py-3 text-gray-700">Often contracted local guides</td></tr>
                       <tr className="border-t border-warm-100"><td className="px-4 py-3 font-semibold">NZ school holiday awareness</td><td className="px-4 py-3 text-gray-700">Yes — Kiwi-led booking</td><td className="px-4 py-3 text-gray-700">Generic global calendar</td></tr>
                     </tbody>
                   </table>

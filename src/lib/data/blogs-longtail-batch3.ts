@@ -115,9 +115,9 @@ Full [seasonal breakdown for China travel](/best-time-to-visit-china) is on our 
 
 ## Booking with CTS vs Online Booking Platforms
 
-[CTS Tours NZ operates from Auckland, backed by China Travel Service](/china-travel-specialists-nz). We are TAANZ-bonded (financial protection), Auckland-based, and we run our own ground operations in China through Asiascape Holidays — we're not reselling packages assembled overseas.
+[CTS Tours NZ operates from Auckland, backed by China Travel Service](/china-travel-specialists-nz). We are TAANZ-bonded (financial protection), Auckland-based, and AsiaScape Holidays is our ground partner in China.
 
-The practical advantage: when something changes in China (a closure, a logistics problem, a weather event), our team on the ground solves it directly. You're not waiting for an overseas call centre to relay information through a subcontractor chain.
+The practical advantage: when something changes in China (a closure, a logistics problem, a weather event), our Auckland team and our ground partner in China work it out, so you are not waiting on an overseas call centre.
 
 For NZ travellers, we also quote everything in NZD. No currency conversion surprises.
 

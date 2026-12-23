@@ -4,6 +4,7 @@ import SectionTitle from '@/components/SectionTitle';
 import FAQSection from '@/components/FAQSection';
 import CTASection from '@/components/CTASection';
 import TrustBar from '@/components/TrustBar';
+import { ChinaPartnershipSection } from '@/components/partner/AsiaScapePartner';
 import RelatedGuides from '@/components/seo/RelatedGuides';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import { Icon } from '@/components/ui/Icon';
@@ -132,7 +133,7 @@ export default async function ChinaToursPage({ searchParams }: PageProps) {
     {
       title: 'China Travel Specialists Backed by CTS',
       slug: 'china-travel-specialists-nz',
-      description: 'Why Kiwis book with CTS: direct China operations, Auckland-based team, 1,200+ travellers'
+      description: 'Why Kiwis book with CTS: a China ground partner, Auckland-based team, 1,200+ travellers'
     },
     {
       title: 'First trip: Beijing or Shanghai?',
@@ -204,6 +205,9 @@ export default async function ChinaToursPage({ searchParams }: PageProps) {
         <CustomerTripPhotos />
       </div>
       <ReviewsHighlights mobileLimit={thankyou ? 1 : undefined} />
+
+      {/* Partnership block — informational only, no outbound links (ad landing page). */}
+      <ChinaPartnershipSection />
 
       {/* Flagship itineraries — full roster by default; FB Leadform ThankYou
           traffic drops to 2 (Hick's Law — fewer choices convert hot leads

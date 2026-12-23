@@ -31,8 +31,8 @@ const BADGES: Badge[] = [
   },
   {
     icon: 'star',
-    title: 'Direct China Operations',
-    body: 'Our China team, not a reseller chain',
+    title: 'China Ground Partner',
+    body: 'AsiaScape Holidays on the ground',
   },
   {
     icon: 'check',

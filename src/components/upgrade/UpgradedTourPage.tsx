@@ -12,6 +12,7 @@ import TourInclusions from '@/components/tours/TourInclusions';
 import TourSupportingContentLinks from '@/components/tours/TourSupportingContentLinks';
 import ItineraryActions from '@/components/tours/ItineraryActions';
 import TrustBar from '@/components/TrustBar';
+import { TourPartnerStrip } from '@/components/partner/AsiaScapePartner';
 import TourTrustSignals from '@/components/tours/TourTrustSignals';
 import FAQSection from '@/components/FAQSection';
 import { TourDepartureTable, TourBookingTerms, hasDepartureRows } from '@/components/tours/TourGoldenBlocks';
@@ -122,6 +123,8 @@ export default async function UpgradedTourPage({ tour }: { tour: Tour }) {
         )}
       </div>
 
+      {tour.destination === 'china' ? <TourPartnerStrip /> : null}
+
       <TrustBar />
       <TourTrustSignals />
 
@@ -205,7 +208,7 @@ export default async function UpgradedTourPage({ tour }: { tour: Tour }) {
           </section>
 
           <section id="inclusions" className="scroll-mt-24">
-            <TourInclusions inclusions={tour.inclusions} exclusions={tour.exclusions} itinerary={tour.itinerary} />
+            <TourInclusions inclusions={tour.inclusions} exclusions={tour.exclusions} itinerary={tour.itinerary} showPartnerNote={tour.destination === 'china'} />
             {tour.singleSupplement && (
               <p className="mt-4 rounded-lg bg-warm-50 px-4 py-3 text-sm text-ink-muted">
                 <strong className="text-ink">Room basis:</strong> Prices are per person, twin share. A private room for a solo traveller is an additional <strong className="text-primary">{tour.singleSupplement}</strong> for the full tour.
