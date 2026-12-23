@@ -283,7 +283,7 @@ export const chinaToursFromNZMeta: SeoPageMeta = {
     },
     {
       question: 'Can CTS arrange a private or tailor-made China tour from New Zealand?',
-      answer: 'Yes. While our published itineraries cover most travellers\' needs, we also design fully custom China tours for couples, families, multi-generational groups, and special interests (photography, history, food). Tailor-made trips use the same CTS network — a dedicated China ground partner, English-speaking guides, NZD pricing — but with itinerary pace, hotels, and inclusions tuned to your preferences. Contact our Auckland team for a tailored quote.'
+      answer: 'Yes. While our published itineraries cover most travellers\' needs, we also design fully custom China tours for couples, families, multi-generational groups, and special interests (photography, history, food). Tailor-made trips use the same CTS network — a China ground partner, English-speaking guides, NZD pricing — but with itinerary pace, hotels, and inclusions tuned to your preferences. Contact our Auckland team for a tailored quote.'
     },
     {
       question: 'Is it cheaper to book a China tour direct from New Zealand or through an Australian operator?',
@@ -295,7 +295,7 @@ export const chinaToursFromNZMeta: SeoPageMeta = {
     },
     {
       question: 'How does CTS Tours compare to Wendy Wu Tours or Intrepid for China from New Zealand?',
-      answer: 'All three are reputable, but they target different traveller types. CTS Tours NZ is Auckland-based with a dedicated China ground partner (backed by China Travel Service) — strongest for travellers wanting deep China specialisation, NZD pricing, and Auckland office contact. Wendy Wu Tours is a generalist Asia operator with broader portfolio but typically AUD-priced for NZ market. Intrepid is small-group adventure-focused, generally suited to younger or active travellers comfortable with shared dorm-style options. If you want a China-focused tour with Kiwi-led booking and a dedicated China ground partner, CTS is purpose-built for that. For Asia-wide comparison shopping or backpacker-style group adventure, the other two are reasonable alternatives.'
+      answer: 'All three are reputable, but they target different traveller types. CTS Tours NZ is Auckland-based with a China ground partner (backed by China Travel Service) — strongest for travellers wanting deep China specialisation, NZD pricing, and Auckland office contact. Wendy Wu Tours is a generalist Asia operator with broader portfolio but typically AUD-priced for NZ market. Intrepid is small-group adventure-focused, generally suited to younger or active travellers comfortable with shared dorm-style options. If you want a China-focused tour with Kiwi-led booking and a China ground partner, CTS is purpose-built for that. For Asia-wide comparison shopping or backpacker-style group adventure, the other two are reasonable alternatives.'
     },
     {
       question: 'What is the difference between Discovery and Signature tour collections?',

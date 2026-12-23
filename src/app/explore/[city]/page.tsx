@@ -177,7 +177,7 @@ export default async function CityPage({ params }: CityPageProps) {
       {/* CTA */}
       <CTASection
         title={`Ready to Explore ${city.name}?`}
-        description={`Let our China specialists craft the perfect ${city.name} itinerary for you. With over 20 years of experience and a dedicated ground partner in China, we ensure an authentic and seamless travel experience.`}
+        description={`Let our China specialists craft the perfect ${city.name} itinerary for you. With over 20 years of experience and a ground partner in China, we ensure an authentic and seamless travel experience.`}
         primaryButtonText="View All Tours"
         primaryButtonLink="/tours"
         secondaryButtonText="Contact a Specialist"

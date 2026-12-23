@@ -221,7 +221,7 @@ const AgentsPage = async () => {
               Our partnership promise
             </span>
             <h2 className="mt-4 font-serif text-4xl font-semibold text-gray-900 md:text-5xl">
-              Your expertise leads. Our China team delivers.
+              Your expertise leads. Our China ground partner delivers.
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-gray-600">
               Strong agent partnerships are built through useful support, honest communication and

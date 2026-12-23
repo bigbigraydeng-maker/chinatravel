@@ -399,7 +399,7 @@ export default function AboutPage() {
                   ['NZ dollar pricing', '✅ All prices in NZD', '❌ AUD pricing', '❌ USD/AUD'],
                   ['NZ-only tour groups', '✅ Kiwis only', '❌ Mixed AU/NZ/UK groups', '❌ Global groups'],
                   ['Flights from NZ included', '✅ Return flights from AKL', '✅ Flights included', '❌ Land-only'],
-                  ['China ground arrangements', '✅ Dedicated ground partner: AsiaScape Holidays', '✅ Own operations', '❌ Third-party agents'],
+                  ['China ground arrangements', '✅ Ground partner: AsiaScape Holidays', '✅ Own operations', '❌ Third-party agents'],
                   ['TAANZ bonded', '✅ TAANZ member — CTS Tours NZ, Auckland-based; backed by China Travel Service', '❌ Not TAANZ', '❌ Not TAANZ'],
                   ['Small group size', '✅ Small groups (Signature)', '⚠️ Up to 30+', '❌ Varies widely'],
                 ].map(([feature, cts, wendy, ota], i) => (

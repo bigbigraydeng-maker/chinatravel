@@ -133,7 +133,7 @@ export default async function ChinaToursPage({ searchParams }: PageProps) {
     {
       title: 'China Travel Specialists Backed by CTS',
       slug: 'china-travel-specialists-nz',
-      description: 'Why Kiwis book with CTS: a dedicated China ground partner, Auckland-based team, 1,200+ travellers'
+      description: 'Why Kiwis book with CTS: a China ground partner, Auckland-based team, 1,200+ travellers'
     },
     {
       title: 'First trip: Beijing or Shanghai?',

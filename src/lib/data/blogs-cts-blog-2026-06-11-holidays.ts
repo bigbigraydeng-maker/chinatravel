@@ -119,7 +119,7 @@ All three routes follow the same pattern: international flights from Auckland, i
 
 I’ll be direct about why CTS earns its place on this market. There are three things mass-market operators cannot replicate, and they are the reason we run Kiwi-led China tours from Auckland, backed by China Travel Service:
 
-- **Kiwi-led front office, dedicated China ground partner.** Your enquiry is handled by our Auckland-based team. Once you’re in China, AsiaScape Holidays, our ground partner, looks after your guides, drivers and ground arrangements.
+- **Kiwi-led front office, China ground partner.** Your enquiry is handled by our Auckland-based team. Once you’re in China, AsiaScape Holidays, our ground partner, looks after your guides, drivers and ground arrangements.
 
 - **Small group format.** Discovery tours run as escorted groups, but they’re kept small. You get better access at peak sites, you can hear the guide, and the group dynamic stays workable for the full fifteen days.
 

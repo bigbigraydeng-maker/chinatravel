@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return buildCtsPageMetadata({
     title: 'China Travel Specialists NZ | CTS Tours Auckland (Auckland-based, backed by CTS)',
     description:
-      "China travel specialists in New Zealand. Kiwi-led and backed by CTS Group, 1,200+ Kiwi travellers, a dedicated China ground partner. Auckland-based team.",
+      "China travel specialists in New Zealand. Kiwi-led and backed by CTS Group, 1,200+ Kiwi travellers, a China ground partner. Auckland-based team.",
     path: '/china-travel-specialists-nz',
     ogImagePath:
       'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/great-wall-mist.jpg',
@@ -74,7 +74,7 @@ export default async function ChinaTravelSpecialistsNzPage() {
       name: 'CTS Tours',
       url: siteUrl,
       description:
-        "China travel specialists in New Zealand. A dedicated China ground partner, Auckland-based team, TAANZ member and IATA-accredited.",
+        "China travel specialists in New Zealand. A China ground partner, Auckland-based team, TAANZ member and IATA-accredited.",
       address: {
         '@type': 'PostalAddress',
         addressCountry: 'NZ',
@@ -135,7 +135,7 @@ export default async function ChinaTravelSpecialistsNzPage() {
             New Zealand&apos;s China Travel Specialists, Backed by CTS
           </h1>
           <p className="text-xl opacity-90">
-            1,200+ Kiwi travellers. A dedicated China ground partner.
+            1,200+ Kiwi travellers. A China ground partner.
           </p>
         </div>
       </section>
@@ -175,7 +175,7 @@ export default async function ChinaTravelSpecialistsNzPage() {
                 <p className="text-lg text-gray-700 leading-relaxed">
                   CTS Tours NZ plans and books your tour from Auckland, and AsiaScape Holidays is our ground
                   partner in China, looking after guides, drivers and ground arrangements. When something
-                  changes in-destination (weather, closures, logistics), you have one Auckland team to call.
+                  changes in-destination (weather, closures, logistics), our Auckland team stays your point of contact.
                 </p>
               </section>
 

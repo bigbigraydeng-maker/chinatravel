@@ -133,7 +133,7 @@ If you’re looking at other operators’ China packages alongside ours, three c
 
 1. **Does the headline price include the international flight from Auckland?** If the website says “from NZD $2,999” but the small print says “land-only”, add NZD $1,800 – $3,500 before you compare. That single line moves the ranking of every quote you’ve received.
 2. **Is the routing direct from Auckland, or does it transit a third country?** Some quotes route via Sydney or Hong Kong, which adds time and adds a connection. CTS Auckland-departing packages route on scheduled carriers without unnecessary transits.
-3. **Does the operator have an Auckland office, or is the front office offshore?** This matters less when everything goes to plan and matters very much when something needs to change at short notice. Our [contact page](/contact) is staffed by the people who book and operate your trip — not a wholesale call centre.
+3. **Does the operator have an Auckland office, or is the front office offshore?** This matters less when everything goes to plan and matters very much when something needs to change at short notice. Our [contact page](/contact) is staffed by our Auckland team who look after your booking — not a wholesale call centre.
 
 The point isn’t that the cheapest headline price is always wrong. It’s that the headline price isn’t the comparison — the all-in cost is.
 
@@ -142,7 +142,7 @@ The point isn’t that the cheapest headline price is always wrong. It’s that 
 Three things sit behind every CTS Tours quote — CTS Tours NZ runs Kiwi-led China tours from Auckland, backed by China Travel Service, and these are the reasons the model works:
 
 - **One job, done one way from Auckland — as the NZ arm of CTS.** CTS Tours is the New Zealand China travel specialist. We don’t sell Japan, we don’t sell Vietnam tours through this brand, we don’t generalise. Every itinerary, every booking, every customer call is China travel.
-- **A dedicated ground partner.** AsiaScape Holidays is our ground partner in China, looking after guides, drivers and ground arrangements in the cities our itineraries visit. Our Auckland team looks after your booking and stays your point of contact.
+- **A ground partner.** AsiaScape Holidays is our ground partner in China, looking after guides, drivers and ground arrangements in the cities our itineraries visit. Our Auckland team looks after your booking and stays your point of contact.
 - **Honest itinerary writing.** Where capacity-limited sites might need substitutions, we tell you in advance what we substitute and why. Where the price difference between two departures is airfare-driven, we publish it that way. The brochure isn’t the marketing — the brochure is the contract.
 
 ## Ready to book or compare?
