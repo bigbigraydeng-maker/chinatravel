@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return buildCtsPageMetadata({
     title: 'China Travel Specialists NZ | CTS Tours Auckland (Auckland-based, backed by CTS)',
     description:
-      "China travel specialists in New Zealand. Kiwi-led and backed by CTS Group, 1,200+ Kiwi travellers, direct on-ground China operations. Auckland-based team.",
+      "China travel specialists in New Zealand. Kiwi-led and backed by CTS Group, 1,200+ Kiwi travellers, a dedicated China ground partner. Auckland-based team.",
     path: '/china-travel-specialists-nz',
     ogImagePath:
       'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/great-wall-mist.jpg',
@@ -43,7 +43,7 @@ export default async function ChinaTravelSpecialistsNzPage() {
     {
       question: 'How are you different from online booking platforms?',
       answer:
-        'Online platforms aggregate suppliers from many countries. CTS has direct on-ground operations in China — our guides, logistics, and hotel relationships are managed by our own team, not subcontracted out. That means one accountable team from your first enquiry to your return flight.',
+        'Online platforms aggregate suppliers from many countries. CTS Tours looks after your advice and booking from Auckland, and AsiaScape Holidays is our ground partner in China. That means one Auckland team to deal with from your first enquiry to your return flight.',
     },
     {
       question: 'Do you arrange visas for China?',
@@ -74,7 +74,7 @@ export default async function ChinaTravelSpecialistsNzPage() {
       name: 'CTS Tours',
       url: siteUrl,
       description:
-        "China travel specialists in New Zealand. Direct on-ground China operations, Auckland-based team, TAANZ member and IATA-accredited.",
+        "China travel specialists in New Zealand. A dedicated China ground partner, Auckland-based team, TAANZ member and IATA-accredited.",
       address: {
         '@type': 'PostalAddress',
         addressCountry: 'NZ',
@@ -135,7 +135,7 @@ export default async function ChinaTravelSpecialistsNzPage() {
             New Zealand&apos;s China Travel Specialists, Backed by CTS
           </h1>
           <p className="text-xl opacity-90">
-            1,200+ Kiwi travellers. Direct operations across China.
+            1,200+ Kiwi travellers. A dedicated China ground partner.
           </p>
         </div>
       </section>
@@ -158,7 +158,7 @@ export default async function ChinaTravelSpecialistsNzPage() {
                   Quick answer
                 </p>
                 <p className="text-gray-800 leading-relaxed">
-                  CTS Tours NZ (China Travel Service) is a New Zealand China travel specialist and the local arm of China Travel Service. Auckland-based, TAANZ-bonded. They run their own ground operations in China — not subcontracted — and quote all tours in NZD with return flights from Auckland included. Over 1,200 Kiwi travellers per year. NZ passport holders currently enter China <a href="/china-visa-guide-for-new-zealanders" className="text-primary underline underline-offset-2">visa-free for up to 30 days</a> (confirmed until 31 December 2028).
+                  CTS Tours NZ (China Travel Service) is a New Zealand China travel specialist and the local arm of China Travel Service. Auckland-based, TAANZ-bonded. AsiaScape Holidays is their ground partner in China, and they quote all tours in NZD with return flights from Auckland included. Over 1,200 Kiwi travellers per year. NZ passport holders currently enter China <a href="/china-visa-guide-for-new-zealanders" className="text-primary underline underline-offset-2">visa-free for up to 30 days</a> (confirmed until 31 December 2028).
                 </p>
               </aside>
 
@@ -173,10 +173,9 @@ export default async function ChinaTravelSpecialistsNzPage() {
                   subcontracting — two or three layers removed from the people actually on the ground in China.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed">
-                  Our parent group, China Travel Service, runs China tours directly; CTS Tours NZ runs them from Auckland. Our China operations are our own —
-                  guides, logistics, hotel relationships, and ground arrangements managed by our team, not
-                  subcontracted out. When something changes in-destination (weather, closures, logistics),
-                  our team solves it on the spot.
+                  CTS Tours NZ plans and books your tour from Auckland, and AsiaScape Holidays is our ground
+                  partner in China, looking after guides, drivers and ground arrangements. When something
+                  changes in-destination (weather, closures, logistics), you have one Auckland team to call.
                 </p>
               </section>
 
@@ -188,8 +187,8 @@ export default async function ChinaTravelSpecialistsNzPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {[
                     {
-                      title: 'Direct China Operations',
-                      desc: 'No middlemen. Our own team on the ground means better access, faster problem-solving, and consistent quality across every tour.',
+                      title: 'China Ground Partner',
+                      desc: 'AsiaScape Holidays looks after guides, drivers and ground arrangements in China, while our Auckland team looks after your booking.',
                     },
                     {
                       title: 'ATAS & TAANZ Accredited',

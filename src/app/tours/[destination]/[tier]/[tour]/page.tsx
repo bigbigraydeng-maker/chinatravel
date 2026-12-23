@@ -26,6 +26,7 @@ import Testimonials from '@/components/Testimonials';
 import RelatedTours from '@/components/tours/RelatedTours';
 import RecommendedReading from '@/components/RecommendedReading';
 import TrustBar from '@/components/TrustBar';
+import { TourPartnerStrip } from '@/components/partner/AsiaScapePartner';
 import TourTrustSignals from '@/components/tours/TourTrustSignals';
 import TourSupportingContentLinks from '@/components/tours/TourSupportingContentLinks';
 import ChinaVisaNudge from '@/components/tours/ChinaVisaNudge';
@@ -275,6 +276,8 @@ export default async function TourPage({ params }: TourPageProps) {
         }}
       />
 
+      {tour.destination === 'china' ? <TourPartnerStrip /> : null}
+
       <BakerTourFirstPerson tourSlug={tour.slug} tourName={tour.name} destination={tour.destination} />
 
       {isOctoberCampaignTour ? <ChinaVisaNudge /> : null}
@@ -455,6 +458,7 @@ export default async function TourPage({ params }: TourPageProps) {
                                 inclusions={tour.inclusions}
                                 exclusions={tour.exclusions}
                                 itinerary={tour.itinerary}
+                                showPartnerNote={tour.destination === 'china'}
                               />
                             ),
                             ...Object.fromEntries(routeVariants.map((variant) => [
@@ -465,6 +469,7 @@ export default async function TourPage({ params }: TourPageProps) {
                                 exclusions={tour.exclusions}
                                 itinerary={variant.itinerary}
                                 sectionId={`inclusions-${variant.id}`}
+                                showPartnerNote={tour.destination === 'china'}
                               />,
                             ])),
                           }}

@@ -25,7 +25,7 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: 'China Tours from New Zealand | CTS Tours',
   description:
-    "New Zealand's Kiwi-led China travel specialists — CTS Tours NZ, Auckland-based and backed by China Travel Service. Expertly crafted tours, direct China operations, authentic experiences. Get your free quote today.",
+    "New Zealand's Kiwi-led China travel specialists — CTS Tours NZ, Auckland-based and backed by China Travel Service. Expertly crafted tours, a dedicated China ground partner, authentic experiences. Get your free quote today.",
   keywords: [
     'China tours from New Zealand',
     'China travel specialists',
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'China Tours from New Zealand | CTS Tours',
     description:
-      "New Zealand's Kiwi-led China travel specialists — CTS Tours NZ, Auckland-based and backed by China Travel Service. Expertly crafted tours, direct China operations, authentic experiences.",
+      "New Zealand's Kiwi-led China travel specialists — CTS Tours NZ, Auckland-based and backed by China Travel Service. Expertly crafted tours, a dedicated China ground partner, authentic experiences.",
     type: 'website',
     locale: 'en_NZ',
     siteName: 'CTS Tours',
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'China Tours from New Zealand | CTS Tours',
     description:
-      "New Zealand's Kiwi-led China travel specialists — CTS Tours NZ, Auckland-based and backed by China Travel Service. Direct China operations, authentic experiences. Free quote today.",
+      "New Zealand's Kiwi-led China travel specialists — CTS Tours NZ, Auckland-based and backed by China Travel Service. A dedicated China ground partner, authentic experiences. Free quote today.",
     images: ['/logo.png'],
   },
 };

@@ -34,7 +34,8 @@ describe('Footer brand-compliance strings', () => {
   // 25 years / 100+ years) are removed site-wide. The footer keeps the plain
   // parent-group attribution only, with no years.
   it('keeps the parent-group attribution without any company-history years', () => {
-    expect(footer).toContain('Backed by CTS | Direct China Operations');
+    expect(footer).toContain('Backed by CTS | China partner: AsiaScape Holidays');
+    expect(footer).not.toContain('Direct China Operations');
     expect(footer).toContain('Part of China Travel Service Group');
     expect(footer).not.toMatch(/1928|since 2000|25 years|100\+? years/i);
   });

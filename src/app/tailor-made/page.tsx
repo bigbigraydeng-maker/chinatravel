@@ -11,7 +11,7 @@ import { generateBreadcrumbListSchema, generateWebPageSchema } from '@/lib/schem
 const PAGE_PATH = '/tailor-made';
 const PAGE_TITLE = 'Tailor Made Tours';
 const PAGE_DESCRIPTION =
-  'Design a flexible private or small-group Asia itinerary with CTS: your dates, pace, and hotels—backed by Auckland support, TAANZ bonding, and direct China operations. Enquire online or call 0800 CTS 888.';
+  'Design a flexible private or small-group Asia itinerary with CTS: your dates, pace, and hotels—backed by Auckland support, TAANZ bonding, and a dedicated China ground partner. Enquire online or call 0800 CTS 888.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return buildCtsPageMetadata({

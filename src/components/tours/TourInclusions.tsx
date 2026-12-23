@@ -1,6 +1,7 @@
 'use client';
 
 import type { DayItinerary } from '@/lib/data/tours';
+import { InclusionsPartnerNote } from '@/components/partner/AsiaScapePartner';
 
 interface TourInclusionsProps {
   inclusions: string[];
@@ -13,6 +14,8 @@ interface TourInclusionsProps {
   itinerary?: DayItinerary[];
   /** Element id of the section; a second route's copy needs a different one. */
   sectionId?: string;
+  /** China tours: show the ground-partner line under the heading. */
+  showPartnerNote?: boolean;
 }
 
 interface MealTally {
@@ -61,7 +64,7 @@ export function extractHotelStays(itinerary: DayItinerary[]): HotelStay[] {
   return stays;
 }
 
-export default function TourInclusions({ inclusions, exclusions, itinerary, sectionId = 'inclusions' }: TourInclusionsProps) {
+export default function TourInclusions({ inclusions, exclusions, itinerary, sectionId = 'inclusions', showPartnerNote = false }: TourInclusionsProps) {
   const meals = itinerary ? countMeals(itinerary) : null;
   const totalMeals = meals ? meals.breakfast + meals.lunch + meals.dinner : 0;
   const stays = itinerary ? extractHotelStays(itinerary) : [];
@@ -72,6 +75,7 @@ export default function TourInclusions({ inclusions, exclusions, itinerary, sect
       <h2 className="text-3xl font-serif font-bold text-gray-900 mb-8">
         What&apos;s Included
       </h2>
+      {showPartnerNote ? <InclusionsPartnerNote /> : null}
 
       {/* Meal + accommodation summary — derived from itinerary */}
       {meals && totalMeals > 0 && (

@@ -68,8 +68,8 @@ const HomePageWendyWu = () => {
     },
     {
       icon: 'compass',
-      title: 'Direct Access',
-      description: 'Our own offices and guides across China mean no middlemen. Just seamless, authentic experiences from day one.',
+      title: 'China Ground Partner',
+      description: 'AsiaScape Holidays looks after guides, drivers and ground arrangements in China. Just seamless, authentic experiences from day one.',
       gradient: 'from-amber-50 to-orange-50'
     },
     {

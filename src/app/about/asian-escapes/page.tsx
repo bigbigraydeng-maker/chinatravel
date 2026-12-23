@@ -2,13 +2,13 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
-  title: 'Asiascape Holidays | On-the-Ground Team in Asia | CTS Tours',
+  title: 'AsiaScape Holidays | Our Ground Partner in China | CTS Tours',
   description:
-    'Asiascape Holidays is CTS Tours’ ground operations across China, Japan, Korea, and Vietnam — one coordinated team from airport meet-and-greet through every day of your trip.',
+    'AsiaScape Holidays is CTS Tours’ ground partner in China, providing guides, drivers and ground arrangements while CTS Tours looks after your booking from Auckland.',
   keywords: [
-    'Asiascape Holidays',
+    'AsiaScape Holidays',
     'CTS Tours China',
-    'Asia ground operations',
+    'China ground partner',
     'China tours New Zealand',
     'airport meet and greet China',
   ],
@@ -48,10 +48,10 @@ export default function AsianEscapesPage() {
             />
           </div>
           <p className="mb-4 text-center text-sm font-semibold uppercase tracking-wider text-secondary">
-            The on-the-ground face of CTS Tours in Asia
+            Our partner on the ground in China
           </p>
           <h1 className="mx-auto max-w-4xl text-center font-serif text-3xl font-bold leading-tight md:text-4xl lg:text-5xl">
-            Asiascape Holidays — who meets you when you land
+            AsiaScape Holidays — who meets you when you land
           </h1>
         </div>
       </section>
@@ -60,13 +60,12 @@ export default function AsianEscapesPage() {
         <div className="container mx-auto max-w-3xl px-4">
           <div className="space-y-6 text-lg leading-relaxed text-gray-700">
             <p>
-              Asiascape Holidays is CTS Tours’ ground operations across China, Japan, Korea, and Vietnam. From
-              the moment you arrive, it is the name and team you will see at the airport, on transfers, and
-              throughout your sightseeing — one consistent standard from arrival to departure.
+              AsiaScape Holidays is our partner on the ground in China. CTS Tours brings these journeys to New
+              Zealand travellers and looks after your booking from our Auckland office.
             </p>
             <p>
-              You are not pieced together from unrelated local suppliers in each country. Your itinerary is
-              delivered by a coordinated CTS system, backed by our own operational presence on the ground.
+              AsiaScape Holidays looks after the ground side of your trip in China: guides, drivers and ground
+              arrangements.
             </p>
           </div>
         </div>
@@ -83,8 +82,8 @@ export default function AsianEscapesPage() {
               <h3 className="mb-4 text-lg font-semibold text-accent">When you arrive</h3>
               <BulletList
                 items={[
-                  'Airport meet and greet with clear Asiascape signage so you know who to look for',
-                  'A local Asiascape representative on hand to help straight away',
+                  'Airport meet and greet with clear AsiaScape signage so you know who to look for',
+                  'A local AsiaScape representative on hand to help straight away',
                   'Coordinated transfer to your hotel — no guesswork or long waits',
                 ]}
               />
@@ -94,8 +93,8 @@ export default function AsianEscapesPage() {
               <h3 className="mb-4 text-lg font-semibold text-accent">During your trip</h3>
               <BulletList
                 items={[
-                  'Professional local guides and drivers, organised by Asiascape',
-                  'Asiascape flags and branding at meeting points so groups are easy to spot',
+                  'Professional local guides and drivers, organised by AsiaScape',
+                  'AsiaScape flags and branding at meeting points so groups are easy to spot',
                   'Transfers, sightseeing, and day-to-day logistics handled as one flow',
                 ]}
               />
@@ -106,7 +105,7 @@ export default function AsianEscapesPage() {
               <BulletList
                 items={[
                   'Branded lanyards, hats, or umbrellas on some departures for easy group recognition',
-                  "Emergency contact through Asiascape's local teams",
+                  "Emergency contact through AsiaScape's local teams",
                   'Practical help when you need it — from dining suggestions to arranging support if something goes wrong',
                 ]}
               />
@@ -122,18 +121,17 @@ export default function AsianEscapesPage() {
           </h2>
           <BulletList
             items={[
-              'Less uncertainty for first-time visitors to Asia — you know exactly who is meeting you after a long flight',
-              'A simple story: look for the Asiascape sign; your guide and driver are part of the same team',
-              'The same operational approach across China, Japan, Korea, and Vietnam where we operate',
-              'Local teams employed and trained within the CTS structure — not an unknown third-party ground handler',
+              'Less uncertainty for first-time visitors to China — you know exactly who is meeting you after a long flight',
+              'A simple story: look for the AsiaScape sign; your guide and driver come from the same ground partner',
+              'Guides, drivers and ground arrangements in China are looked after by AsiaScape Holidays',
+              'CTS Tours looks after your advice and booking from our Auckland office',
               'A managed handoff from plane to hotel and each day after — not left to chance at the kerb',
             ]}
           />
 
           <p className="mt-10 text-lg leading-relaxed text-gray-700">
-            <strong>CTS and Asiascape together:</strong> you are not booking a different ground operator in every
-            destination. When you travel to China with CTS, the Asiascape team on the ground is part of the same
-            organisation — not a one-off subcontractor. That continuity is something we are proud to stand behind.
+            <strong>CTS and AsiaScape together:</strong> CTS Tours brings these journeys to New Zealand
+            travellers and looks after your booking, and AsiaScape Holidays looks after the ground side in China.
           </p>
         </div>
       </section>
@@ -144,10 +142,9 @@ export default function AsianEscapesPage() {
             In plain words
           </h2>
           <blockquote className="rounded-2xl border border-white/20 bg-white/10 p-8 text-lg leading-relaxed text-white/95 backdrop-blur-sm md:p-10">
-            When you arrive in China, the Asiascape team meets you at the airport — they are CTS Tours’ local
-            operations crew. You will see their signage right away. They look after the ground side of your trip:
-            your guide, your driver, your transfers, and the day-to-day running order. It is one coordinated team,
-            not a patchwork of unrelated suppliers.
+            When you arrive in China, the AsiaScape team meets you at the airport — they are our partner on the
+            ground. You will see their signage right away. They look after the ground side of your trip:
+            your guide, your driver, your transfers, and the day-to-day running order.
           </blockquote>
         </div>
       </section>
@@ -157,23 +154,18 @@ export default function AsianEscapesPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
             <div className="space-y-5">
               <h2 className="font-serif text-2xl font-bold text-gray-900 md:text-3xl">
-                Our team on the ground
+                Our partner on the ground
               </h2>
               <p className="text-gray-700 leading-relaxed text-lg">
-                These are Asiascape&apos;s own team members — not casual day hires — at work on the Great Wall
-                during a live CTS tour. They carry Asiascape signage, lead the group through ticketing and entry,
-                and manage the full day on site.
-              </p>
-              <p className="text-gray-700 leading-relaxed">
-                When you book with CTS, this is the kind of crew you travel with: trained, briefed, and part of the
-                same organisation — not pulled from an anonymous pool on the morning of your visit.
+                AsiaScape team members at work on the Great Wall during a live CTS tour. They carry AsiaScape
+                signage, lead the group through ticketing and entry, and manage the full day on site.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div className="overflow-hidden rounded-xl shadow-md">
                 <Image
                   src="/images/great-wall-cts-1.jpg"
-                  alt="Asiascape staff member with CTS Tours signage at the Great Wall of China"
+                  alt="AsiaScape staff member with CTS Tours signage at the Great Wall of China"
                   width={480}
                   height={600}
                   className="w-full h-full object-cover"
@@ -182,7 +174,7 @@ export default function AsianEscapesPage() {
               <div className="overflow-hidden rounded-xl shadow-md">
                 <Image
                   src="/images/great-wall-cts-2.jpg"
-                  alt="Asiascape staff member with CTS Tours signage at the Great Wall of China"
+                  alt="AsiaScape staff member with CTS Tours signage at the Great Wall of China"
                   width={480}
                   height={600}
                   className="w-full h-full object-cover"

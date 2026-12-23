@@ -142,7 +142,7 @@ The point isn’t that the cheapest headline price is always wrong. It’s that 
 Three things sit behind every CTS Tours quote — CTS Tours NZ runs Kiwi-led China tours from Auckland, backed by China Travel Service, and these are the reasons the model works:
 
 - **One job, done one way from Auckland — as the NZ arm of CTS.** CTS Tours is the New Zealand China travel specialist. We don’t sell Japan, we don’t sell Vietnam tours through this brand, we don’t generalise. Every itinerary, every booking, every customer call is China travel.
-- **Direct on-the-ground operations.** We use CTS’s own offices in the Chinese cities our itineraries visit — Beijing, Xi’an, Shanghai, Hangzhou, and others. That’s why we can switch a Forbidden City slot to Jingshan Park if the daily quota is full, why our guides are CTS staff not subcontractors, and why something going wrong at 6am in Xi’an gets fixed by 8am.
+- **A dedicated ground partner.** AsiaScape Holidays is our ground partner in China, looking after guides, drivers and ground arrangements in the cities our itineraries visit. Our Auckland team looks after your booking and stays your point of contact.
 - **Honest itinerary writing.** Where capacity-limited sites might need substitutions, we tell you in advance what we substitute and why. Where the price difference between two departures is airfare-driven, we publish it that way. The brochure isn’t the marketing — the brochure is the contract.
 
 ## Ready to book or compare?

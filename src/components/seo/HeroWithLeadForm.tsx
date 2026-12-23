@@ -108,7 +108,7 @@ const DEFAULT_TRAVEL_INTEREST_OPTIONS = [
 ];
 
 const DEFAULT_BULLETS = [
-  'Kiwi-led, backed by CTS, with China-direct operations · Auckland departures',
+  'Kiwi-led, backed by CTS, with a China ground partner · Auckland departures',
   'NZD pricing · small groups · visa-free options for many NZ travellers',
 ];
 
