@@ -31,11 +31,17 @@ function BulletList({ items }: { items: string[] }) {
 export default function AsianEscapesPage() {
   return (
     <div className="min-h-screen bg-white">
-      <section className="relative overflow-hidden bg-gradient-to-br from-accent via-accent/95 to-primary/80 py-20 text-white md:py-24">
-        <div className="absolute inset-0 opacity-5">
-          <div className="absolute left-20 top-20 h-80 w-80 rounded-full border-2 border-white/30" />
-          <div className="absolute bottom-10 right-20 h-60 w-60 rounded-full border border-white/20" />
-        </div>
+      <section className="relative overflow-hidden bg-accent py-20 text-white md:py-24">
+        <Image
+          src="/images/tours/great-wall-green-1600.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center"
+          aria-hidden
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-accent/85 via-accent/70 to-accent/90" aria-hidden />
         <div className="container relative z-10 mx-auto px-4">
           <div className="mx-auto mb-8 flex max-w-lg justify-center rounded-2xl bg-white/95 p-6 shadow-xl ring-1 ring-white/30 md:mb-10 md:p-8">
             <Image
