@@ -72,16 +72,15 @@ If you’re transiting Shanghai or Beijing on the way to or from Europe, our [st
 
 For the rest of this guide I’ll focus on the first shape — the full first-China holiday — because that’s what most people searching “holidays to China from New Zealand” have in mind.
 
-## The 2027 Best of China departures, in plain numbers
+## The May 2027 Best of China departure, in plain numbers
 
 Best of China is the itinerary I put first when someone asks me what a sensible Kiwi China trip looks like in 2026 – 27. Fifteen days, group format, all the essential sites, leaves from Auckland.
 
 | Departure | Length | Lead-in price (per person twin-share) | Single supplement |
 |-----------|--------|---------------------------------------|-------------------|
-| 11 March 2027 | 15 days | NZD $4,080 | NZD $800 |
 | 13 May 2027 | 15 days | NZD $4,080 | NZD $800 |
 
-Our 3 November 2026 departure has **sold out**. The 11 March 2027 and 13 May 2027 departures run the same itinerary — same hotels, same guides, same inclusions, same day-by-day programme. The 11 March departure returns 25 March 2027; the 13 May departure returns 27 May 2027.
+Our 3 November 2026 and 11 March 2027 departures have **sold out**. The 13 May 2027 departure runs the same itinerary and returns 27 May 2027.
 
 Both are worth wanting in their own right: spring in China is one of the cleaner photographic months I work with, and it lines up with autumn at home. If you were hoping for a November window, the 12-day Golden China tour has no departure published right now — contact us for upcoming dates, or compare our current [China Discovery tours](/tours/china/discovery).
 
@@ -155,10 +154,10 @@ If you’re still deciding shape, our [China holiday packages guide](/blog/china
 <p>Ordinary New Zealand passport holders can enter mainland China without a visa for up to 30 days under the current bilateral arrangement, published through 31 December 2028. Your passport must be valid for your whole stay (CTS tour bookings require 6 months from your travel date), and you need a return or onward ticket. Diplomatic, official and service passports sit under different rules, and Hong Kong, Macau and Tibet have separate arrangements. Confirm the policy near your departure if you’re travelling in 2027.</p>
 
 <h3>What’s a fair price for a China holiday package from Auckland?</h3>
-<p>For a 15-day inclusive group tour with return flights from Auckland, hotels, guides and most meals, the lead-in price is NZD $4,080 per person twin-share for our 11 March 2027 Best of China departure. Shorter Discovery routes (10 days) start lower; Signature tours and tailor-made itineraries sit higher.</p>
+<p>For a 15-day inclusive group tour with return flights from Auckland, hotels, guides and most meals, the lead-in price is NZD $4,080 per person twin-share for our 13 May 2027 Best of China departure. Shorter Discovery routes (10 days) start lower; Signature tours and tailor-made itineraries sit higher.</p>
 
 <h3>When does CTS Tours have China holiday departures from New Zealand?</h3>
-<p>Golden China has no departure published right now — contact us for upcoming dates. Our next Best of China departure is 11 March 2027 — 15 days, NZD $4,080 twin-share — followed by a second confirmed departure on 13 May 2027 at the same price. The 3 November 2026 Best of China departure has sold out. Other Discovery and Signature routes have their own published departure dates on each tour page; tailor-made trips can be built on any dates that suit you.</p>
+<p>Golden China has no departure published right now — contact us for upcoming dates. Our next Best of China departure is 13 May 2027 — 15 days, NZD $4,080 twin-share. The 3 November 2026 and 11 March 2027 Best of China departures have sold out. Other Discovery and Signature routes have their own published departure dates on each tour page; tailor-made trips can be built on any dates that suit you.</p>
 
 <h3>Is the airfare from Auckland included in CTS holiday packages?</h3>
 <p>Yes — our published Discovery and Signature group tours include return international flights from Auckland as part of the lead-in price, plus domestic flights within China where the itinerary requires them. You don’t book the flight separately. If you’d prefer a land-only price (for example, you’re using airline points), our team can quote that on request.</p>
@@ -215,14 +214,6 @@ If you’re still deciding shape, our [China holiday packages guide](/blog/china
   "offers": [
     {
       "@type": "Offer",
-      "name": "Best of China — 11 March 2027 departure",
-      "price": "4080",
-      "priceCurrency": "NZD",
-      "availability": "https://schema.org/InStock",
-      "url": "https://ctstours.co.nz/tours/china/discovery/essentials"
-    },
-    {
-      "@type": "Offer",
       "name": "Best of China — 13 May 2027 departure",
       "price": "4080",
       "priceCurrency": "NZD",
@@ -256,7 +247,7 @@ If you’re still deciding shape, our [China holiday packages guide](/blog/china
       "name": "What is a fair price for a China holiday package from Auckland?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For a 15-day inclusive group tour with return flights from Auckland, the lead-in price is NZD $4,080 twin-share for CTS Tours’ 11 March 2027 Best of China departure. The 3 November 2026 departure has sold out."
+        "text": "For a 15-day inclusive group tour with return flights from Auckland, the lead-in price is NZD $4,080 twin-share for CTS Tours’ 13 May 2027 Best of China departure. The 3 November 2026 and 11 March 2027 departures have sold out."
       }
     },
     {
@@ -264,7 +255,7 @@ If you’re still deciding shape, our [China holiday packages guide](/blog/china
       "name": "When does CTS Tours have China holiday departures from New Zealand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Golden China has no departure published right now — contact us for upcoming dates. CTS Tours’ next Best of China departure is 11 March 2027 — 15 days, NZD $4,080 twin-share — followed by a second confirmed departure on 13 May 2027 at the same price. The 3 November 2026 Best of China departure has sold out."
+        "text": "Golden China has no departure published right now — contact us for upcoming dates. CTS Tours’ next Best of China departure is 13 May 2027 — 15 days, NZD $4,080 twin-share. The 3 November 2026 and 11 March 2027 Best of China departures have sold out."
       }
     },
     {

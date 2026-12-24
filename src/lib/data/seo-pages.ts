@@ -30,7 +30,7 @@ export const chinaToursMeta: SeoPageMeta = {
   slug: 'china-tours',
   title: 'China Tours from New Zealand 2026-27 | CTS Tours',
   description:
-    'Featured China tours from NZ 2026-27: Best of China from $4,080 (11 Mar 2027). Backed by CTS; Auckland-based team. TAANZ-bonded. Free quote.',
+    'Featured China tours from NZ 2026-27: Best of China from $4,080 (13 May 2027). Backed by CTS; Auckland-based team. TAANZ-bonded. Free quote.',
   h1: 'All China Tours: Compare Routes & Dates',
   heroSubtitle: 'Kiwi-Led China itineraries 2026-27 · 10-18 days · Auckland departures',
   introText:
@@ -38,7 +38,7 @@ export const chinaToursMeta: SeoPageMeta = {
   faqs: [
     {
       question: 'What are the best China tours from New Zealand in 2026-27?',
-      answer: 'CTS Tours\' featured China itinerary for Kiwi travellers in 2026-27 is Best of China — Beijing, Xi\'an, Puyuan, Hangzhou and Shanghai (15 days, NZD $4,080, departing 11 March 2027 — the November 2026 departure sold out). It is Kiwi-led with NZD pricing and English-speaking guides on the ground in China.'
+      answer: 'CTS Tours\' featured China itinerary for Kiwi travellers in 2026-27 is Best of China — Beijing, Xi\'an, Puyuan, Hangzhou and Shanghai (15 days, NZD $4,080, departing 13 May 2027 — the November 2026 and March 2027 departures sold out). It is Kiwi-led with NZD pricing and English-speaking guides on the ground in China.'
     },
     {
       question: 'What China tour packages does CTS offer?',
