@@ -149,7 +149,7 @@ export default async function SmallGroupChinaToursPage() {
                   Quick answer
                 </p>
                 <p className="text-gray-800 leading-relaxed">
-                  CTS Tours runs <strong>small-group</strong> China tours from New Zealand. Compare {featuredTours.map(({ tour }) => `${tour.name} (${tour.duration}, ${tour.price})`).join('; ') || 'currently active published tours'} below. Names, duration, routes, itinerary highlights, prices and departure dates come from the latest ME version CTS has published. NZ passport holders can enter China visa-free for up to 30 days — no visa application needed.
+                  CTS Tours runs <strong>small-group</strong> China tours from New Zealand. Compare {featuredTours.map(({ tour }) => `${tour.name} (${tour.duration}, ${tour.price})`).join('; ') || 'currently active published tours'} below. Each tour page has the full itinerary, prices and departure dates. NZ passport holders can enter China visa-free for up to 30 days — no visa application needed.
                 </p>
               </aside>
 
@@ -200,7 +200,7 @@ export default async function SmallGroupChinaToursPage() {
               <section>
                 <h2 className="font-serif text-3xl font-bold text-gray-900 mb-6">Upcoming Departures</h2>
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                  Current product details below come from tours that are active in the latest ME publication.
+                  Compare current small-group tours, dates and prices below.
                 </p>
                 <div className="space-y-4">
                   {featuredTours.map(({ tour, href }, index) => (

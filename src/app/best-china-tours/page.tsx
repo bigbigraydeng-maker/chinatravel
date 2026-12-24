@@ -74,34 +74,34 @@ export default async function BestChinaToursPage() {
   const faqs = [
     {
       question: 'Which China tours are currently published for New Zealand travellers?',
-      answer: `The currently published comparison includes ${rows.map(({ tour }) => `${tour.name} (${tour.duration}, ${tour.price})`).join('; ') || 'no active tours at this time'}. The table below is built from the latest published ME tour records.`,
+      answer: `The currently published comparison includes ${rows.map(({ tour }) => `${tour.name} (${tour.duration}, ${tour.price})`).join('; ') || 'no active tours at this time'}. The table below shows current routes, durations and prices.`,
     },
     {
       question: 'Which is the best China tour for first-time visitors from NZ?',
       answer: firstTripTour
         ? `${firstTripTour.name} is a strong first-trip option, with ${firstTripTour.duration} and a route through ${formatPublishedTourCities(firstTripTour.tourCities, ', ')}. See its current itinerary and price on the tour page.`
-        : 'The first-trip comparison will appear here when that tour is active in the published ME catalogue.',
+        : 'The first-trip comparison will appear here when that tour is available.',
     },
     {
       question: 'Which China tour has the lowest NZD price?',
       answer: valueTour
         ? `${valueTour.name} currently displays ${valueTour.price} for ${valueTour.duration}. Prices and included services can change when CTS publishes a new tour version; check the live tour page before enquiring.`
-        : 'Current tour prices appear in the comparison table when tours are active in the published ME catalogue.',
+        : 'Current tour prices appear in the comparison table when tours are available.',
     },
     {
       question: 'What is the most comprehensive China tour you offer?',
       answer: broadTour
         ? `${broadTour.name} currently covers ${formatPublishedTourCities(broadTour.tourCities, ', ')} over ${broadTour.duration}. Its published inclusions and itinerary are shown on the tour page.`
-        : 'The broad-coverage option will appear here when it is active in the published ME catalogue.',
+        : 'The broad-coverage option will appear here when it is available.',
     },
     {
       question: 'How is "best" decided — by price, length, or destination?',
-      answer: `Compare current published routes, durations and prices in the table below${adventureTour ? `, including ${adventureTour.name} for travellers interested in western China` : ''}. Tour details on this page come from the latest version published in ME.`,
+      answer: `Compare current published routes, durations and prices in the table below${adventureTour ? `, including ${adventureTour.name} for travellers interested in western China` : ''}. Each tour page has the full itinerary.`,
     },
     {
       question: 'Are the prices final or are there extras?',
       answer:
-        'Check the selected tour’s published inclusions, exclusions and single-room supplement on its tour page. Those fields update from the latest tour version published by CTS in ME.',
+        'Check the selected tour’s published inclusions, exclusions and single-room supplement on its tour page.',
     },
   ];
 
@@ -219,7 +219,7 @@ export default async function BestChinaToursPage() {
                   {index > 0 ? '; ' : ''}<strong>{tour.name}</strong> ({tour.duration}, {tour.price})
                 </span>
               ))}
-              {rows.length === 0 ? ' There are no active tours to compare at this time.' : '. Current itinerary, cities, price and availability are read from the ME published catalogue.'}
+              {rows.length === 0 ? ' There are no active tours to compare at this time.' : '. Open a tour page for its current itinerary, cities, price and dates.'}
             </p>
           </aside>
 
@@ -282,7 +282,7 @@ export default async function BestChinaToursPage() {
                   </Link>
                 </div>
               ))}
-              {rows.length === 0 ? <p className="text-gray-700">No China tours are currently active in the ME published catalogue.</p> : null}
+              {rows.length === 0 ? <p className="text-gray-700">No China tours are currently available. Contact us for upcoming dates.</p> : null}
             </div>
           </section>
         </div>

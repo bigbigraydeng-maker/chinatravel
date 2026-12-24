@@ -9,6 +9,8 @@ import RelatedGuides from '@/components/seo/RelatedGuides';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import { Icon } from '@/components/ui/Icon';
 import { getPublishedChinaTours } from '@/lib/data/published-tour-catalog';
+import { chinaToursDescription } from '@/lib/data/season-departures';
+import SeasonDepartureTable from '@/components/tours/SeasonDepartureTable';
 import { buildCtsPageMetadata } from '@/lib/seo-metadata';
 import { generateCollectionPageSchema, generateBreadcrumbListSchema } from '@/lib/schema-seo';
 import { chinaToursMeta } from '@/lib/data/seo-pages';
@@ -25,7 +27,7 @@ const HERO_VIDEO: string | undefined = '/videos/china-tours-hero.mp4';
 
 export async function generateMetadata(): Promise<Metadata> {
   const tours = await getPublishedChinaTours();
-  const description = `Compare ${tours.length} currently published CTS China tours from New Zealand. Current names, routes, prices and departures are shown from the latest ME publication.`;
+  const description = chinaToursDescription(tours);
   return buildCtsPageMetadata({
     title: 'All China Tours: Compare Routes, Prices & Dates | CTS Tours',
     description,
@@ -72,24 +74,24 @@ export const revalidate = 15;
 export default async function ChinaToursPage({ searchParams }: PageProps) {
   const tours = await getPublishedChinaTours();
   const thankyou = isFbLeadformThankyou(searchParams);
-  const pageDescription = `Compare ${tours.length} currently published CTS China tours from New Zealand. Current names, routes, prices and departures are shown from the latest ME publication.`;
+  const pageDescription = chinaToursDescription(tours);
   const pageIntro = chinaToursMeta.introText
     .replace(/Browse more than fifty curated itineraries below/, `Browse ${tours.length} currently published China tours below`);
   const currentFaqs = chinaToursMeta.faqs.map((faq) => {
     if (faq.question.startsWith('What are the best China tours')) {
-      return { ...faq, answer: `The current published China tours are listed below with their latest route, duration, price and departure information. Availability is controlled by the latest ME publication.` };
+      return { ...faq, answer: 'Our current China tours are listed below with their route, duration, price and departure dates. Contact us to check availability for your date.' };
     }
     if (faq.question.startsWith('How much does a China tour package')) {
       const prices = tours.map((tour) => tour.price).filter(Boolean);
       return { ...faq, answer: prices.length
         ? `Current published lead-in prices are shown on each tour card and detail page: ${prices.join('; ')}. Departure-specific prices appear beside their matching departure when provided.`
-        : 'Current tour prices appear on each published tour page. Availability and pricing are controlled by the latest ME publication.' };
+        : 'Current tour prices appear on each tour page. Contact us to check availability for your date.' };
     }
     if (faq.question.startsWith('Which is the best China tour package')) {
       return { ...faq, answer: 'Compare the active routes, durations, inclusions and current departures listed below, then choose the itinerary that matches your travel plans.' };
     }
     if (faq.question.startsWith('What China tour packages does CTS offer?')) {
-      return { ...faq, answer: 'The current China collections and available products are listed below. Product details and availability come from the latest ME publication.' };
+      return { ...faq, answer: 'Our current China collections and tours are listed below. Each tour page shows its route, dates, price and inclusions.' };
     }
     if (faq.question.startsWith('What is included in a CTS China travel package?')) {
       return { ...faq, answer: 'Inclusions and exclusions vary by tour. Check the inclusions and exclusions shown on each current published tour page.' };
@@ -247,11 +249,13 @@ export default async function ChinaToursPage({ searchParams }: PageProps) {
                   Quick answer
                 </p>
                 <p className="text-gray-800 leading-relaxed">
-                  CTS Tours currently lists {tours.length} active China tours from New Zealand. Names,
-                  routes, durations, prices, inclusions and available departures on this page are read
-                  from the latest ME publication. Check each tour record for its current details.
+                  CTS Tours currently lists {tours.length} China tours from New Zealand. Compare
+                  routes, durations, prices and departure dates below, then open a tour page for its
+                  day-by-day itinerary and inclusions.
                 </p>
               </aside>
+
+              <SeasonDepartureTable tours={tours} />
 
               {/* Introduction */}
               <section>

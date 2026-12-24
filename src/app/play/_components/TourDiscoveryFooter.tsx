@@ -113,8 +113,7 @@ export default async function TourDiscoveryFooter() {
             See China for yourself
           </h2>
           <p className="text-base text-gray-700">
-            Explore current published tours and destination guides, with product
-            details kept in sync with the latest ME publication.
+            Explore our current China tours and destination guides.
           </p>
         </div>
 

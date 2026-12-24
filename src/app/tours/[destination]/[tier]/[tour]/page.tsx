@@ -293,7 +293,7 @@ export default async function TourPage({ params }: TourPageProps) {
               {tour.soldOut ? 'Currently sold out' : 'No published departure dates'}
             </p>
             <p className="text-sm text-gray-700">
-              Contact CTS to ask about future availability. The tour status, price and dates shown above use the latest ME publication.
+              Contact CTS to ask about future dates and availability.
             </p>
           </div>
         </section>

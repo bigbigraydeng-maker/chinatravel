@@ -9,6 +9,7 @@ import TrustBar from '@/components/TrustBar';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import { Icon, type IconName } from '@/components/ui/Icon';
 import { getPublishedChinaTours } from '@/lib/data/published-tour-catalog';
+import SeasonDepartureTable from '@/components/tours/SeasonDepartureTable';
 import { generateWebPageSchema, generateBreadcrumbListSchema } from '@/lib/schema-seo';
 import { chinaToursFromAucklandMeta } from '@/lib/data/seo-pages';
 
@@ -91,6 +92,8 @@ export default async function ChinaToursFromAucklandPage() {
                   {chinaToursFromAucklandMeta.introText}
                 </p>
               </section>
+
+              <SeasonDepartureTable tours={allTours} />
 
               {/* Auckland Advantages */}
               <section>
