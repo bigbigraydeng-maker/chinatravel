@@ -120,6 +120,8 @@ const GUIDE_CONFIG: Record<string, GuideConfig> = {
   'zhangjiajie-travel-guide': {
     hubUrl: '/zhangjiajie-tours', hubLabel: 'All Zhangjiajie Tours',
     relatedTours: [
+      { name: 'China Unveiled (14 Days)', duration: '14 Days', price: 'From NZD $4,999', url: '/tours/china/discovery/china-unveiled', image: `${TI}/zhangjiajie.jpg`, tier: 'discovery' },
+      { name: 'Natural China (19 Days)', duration: '19 Days', price: 'From NZD $7,999', url: '/tours/china/signature/landscapes', image: `${TI}/zhangjiajie.jpg`, tier: 'signature' },
       { name: 'Zhangjiajie Stopover (3 Days)', duration: '3 Days', price: 'From NZD $1,899', url: '/tours/china/stopover/zhangjiajie', image: `${TI}/zhangjiajie.jpg`, tier: 'stopover' },
     ],
     relatedGuides: [
@@ -201,7 +203,7 @@ const GUIDE_CONFIG: Record<string, GuideConfig> = {
   'forbidden-city-travel-guide': {
     hubUrl: '/beijing-tours', hubLabel: 'All Beijing Tours',
     relatedTours: [
-
+      { name: 'Best of China (15 Days)', duration: '15 Days', price: 'NZD $4,080', url: '/tours/china/discovery/essentials', image: `${TI}/shanghai-night-blue.jpg`, tier: 'discovery' },
       { name: 'A Tale of Two Cities (10 Days)', duration: '10 Days', price: 'From NZD $3,480', url: '/tours/china/discovery/beijing-xian', image: `${TI}/forbidden-city-aerial.jpg`, tier: 'discovery' },      { name: 'Beijing Stopover (4 Days)', duration: '4 Days', price: 'From NZD $2,120', url: '/tours/china/stopover/beijing', image: `${TI}/forbidden-city-lion.jpg`, tier: 'stopover' },
       { name: 'Legacy of China (17 Days)', duration: '17 Days', price: 'NZD $9,999', url: '/tours/china/signature/imperial-heritage', image: `${TI}/forbidden-city-aerial.jpg`, tier: 'signature' },
     ],
@@ -308,6 +310,8 @@ const GUIDE_CONFIG: Record<string, GuideConfig> = {
   'tianmen-mountain-travel-guide': {
     hubUrl: '/zhangjiajie-tours', hubLabel: 'All Zhangjiajie Tours',
     relatedTours: [
+      { name: 'China Unveiled (14 Days)', duration: '14 Days', price: 'From NZD $4,999', url: '/tours/china/discovery/china-unveiled', image: `${TI}/zhangjiajie.jpg`, tier: 'discovery' },
+      { name: 'Natural China (19 Days)', duration: '19 Days', price: 'From NZD $7,999', url: '/tours/china/signature/landscapes', image: `${TI}/zhangjiajie.jpg`, tier: 'signature' },
       { name: 'Zhangjiajie Stopover (3 Days)', duration: '3 Days', price: 'From NZD $1,899', url: '/tours/china/stopover/zhangjiajie', image: `${TI}/zhangjiajie.jpg`, tier: 'stopover' },
     ],
     relatedGuides: [

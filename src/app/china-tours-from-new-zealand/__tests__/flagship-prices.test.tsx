@@ -35,7 +35,7 @@ const FLAGSHIPS = [
 /** Tour name -> price as shown in the comparison table (only rows whose first cell is one of the flagship names). */
 function tablePrices(container: HTMLElement): Record<string, string> {
   const prices: Record<string, string> = {};
-  container.querySelectorAll('tbody tr').forEach((row) => {
+  container.querySelectorAll('[aria-labelledby="flagship-tours-heading"] tbody tr').forEach((row) => {
     const link = row.querySelector('td a');
     const name = link?.textContent?.trim();
     const slug = link?.getAttribute('href')?.split('/').pop();

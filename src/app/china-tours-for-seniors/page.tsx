@@ -115,7 +115,7 @@ const faqs = [
   {
     question: 'What\'s the best China tour for first-time senior travellers?',
     answer:
-      'For a first China trip, compare the current published routes, durations and inclusions in the table below, then discuss mobility needs and rest time with a CTS consultant. Names, routes, duration and prices there update from the latest ME publication.',
+      'For a first China trip, compare the current published routes, durations and inclusions in the table below, then discuss mobility needs and rest time with a CTS consultant. The table shows current routes, durations and prices.',
   },
   {
     question: 'How walking-intensive are CTS senior China tours?',
@@ -314,7 +314,7 @@ export default async function ChinaToursForSeniorsPage() {
                   Published China Tours for Senior Travellers
                 </h2>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  Not all CTS Tours fit every traveller. This comparison lists active tours selected for senior travellers. Product facts come from the ME publication; pace and walking guidance are CTS editorial recommendations.
+                  Not all CTS Tours fit every traveller. This comparison lists active tours selected for senior travellers. Pace and walking guidance are recommendations from our team.
                 </p>
                 <div className="overflow-x-auto rounded-xl border border-warm-200 shadow-sm">
                   <table className="w-full text-sm bg-white">

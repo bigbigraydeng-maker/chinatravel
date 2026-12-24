@@ -11,6 +11,8 @@ import TrustBar from '@/components/TrustBar';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import { Icon } from '@/components/ui/Icon';
 import { formatPublishedTourCities, getPublishedChinaTours } from '@/lib/data/published-tour-catalog';
+import { chinaToursFromNzDescription } from '@/lib/data/season-departures';
+import SeasonDepartureTable from '@/components/tours/SeasonDepartureTable';
 import { headlinePrice } from '@/lib/tour-price';
 import { generateWebPageSchema, generateBreadcrumbListSchema } from '@/lib/schema-seo';
 import { chinaToursFromNZMeta } from '@/lib/data/seo-pages';
@@ -21,7 +23,7 @@ const TOUR_IMG =
 
 export async function generateMetadata(): Promise<Metadata> {
   const tours = await getPublishedChinaTours();
-  const description = `Compare ${tours.length} current China tours from New Zealand. Tour names, routes, durations, prices and departures reflect the latest ME publication.`;
+  const description = chinaToursFromNzDescription(tours);
   return buildCtsPageMetadata({
     title: 'China Tour Packages from NZ, Airfare Included | CTS Tours',
     description,
@@ -85,9 +87,9 @@ export default async function ChinaToursFromNZPage() {
     ? flagshipTours.map((tour) => `${tour.name} (${tour.duration}, ${tour.price})`).join('; ')
     : 'No selected flagship tours are currently published';
   const currentFaqs = chinaToursFromNZMeta.faqs.map((faq) => faq.question.startsWith('What are the most popular China tours')
-    ? { ...faq, answer: `Current selected published tours: ${flagshipSummary}. Routes, duration and prices are taken from the latest ME publication.` }
+    ? { ...faq, answer: `Popular choices include ${flagshipSummary}. See each tour page for its route, dates and inclusions.` }
     : faq);
-  const quickAnswer = `CTS Tours lists ${allTours.length} active China tours for travellers from New Zealand. Current selected products: ${flagshipSummary}. Tour facts are taken from the latest ME publication; check each product's inclusions, exclusions and departure-specific price before enquiring.`;
+  const quickAnswer = `CTS Tours lists ${allTours.length} China tours for travellers from New Zealand, including ${flagshipSummary}. Prices can differ by departure date, so check each tour page for its dates, inclusions and exclusions.`;
 
   // AI Overview / ChatGPT / Perplexity citation signal — Article with named
   // author Person Baker Gu, consistent with blog post schemas. Magic Engine
@@ -174,7 +176,7 @@ export default async function ChinaToursFromNZPage() {
       {/* Hero */}
       <HubHero
         title={chinaToursFromNZMeta.h1}
-        subtitle={`${allTours.length} active China tours · Current product details from ME`}
+        subtitle={`${allTours.length} China tours · Auckland-based team · Prices in NZD`}
         backgroundImage={`${TOUR_IMG}/great-wall-mist.jpg`}
         imageClassName="object-[center_35%]"
       />
@@ -209,6 +211,8 @@ export default async function ChinaToursFromNZPage() {
                   the relevant current sources before travel.
                 </p>
               </aside>
+
+              <SeasonDepartureTable tours={allTours} />
 
               {/* Table A: 4 Flagship Tours at a glance (SEO + decision aid) */}
               <section aria-labelledby="flagship-tours-heading">

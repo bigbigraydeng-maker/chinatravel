@@ -62,7 +62,7 @@ export async function generateMetadata(): Promise<Metadata> {
   if (!tour) return { title: 'Best of China | CTS Tours' };
 
   const siteUrl = getSiteUrl();
-  const canonicalUrl = `${siteUrl}/campaigns/best-of-china`;
+  const pageUrl = `${siteUrl}/campaigns/best-of-china`;
   return {
     title: tour.metaTitle || `${tour.name} | CTS Tours`,
     description: tour.metaDescription,
@@ -71,10 +71,11 @@ export async function generateMetadata(): Promise<Metadata> {
       title: tour.name,
       description: tour.metaDescription,
       type: 'website',
-      url: canonicalUrl,
+      url: pageUrl,
       images: [{ url: tour.heroImage, width: 1200, height: 630, alt: tour.title }],
     },
-    alternates: { canonical: canonicalUrl },
+    // Same tour, title and description as the product page, so search engines should index that one.
+    alternates: { canonical: `${siteUrl}/tours/china/discovery/${TOUR_SLUG}` },
   };
 }
 
