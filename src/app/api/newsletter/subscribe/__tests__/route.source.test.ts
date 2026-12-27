@@ -67,3 +67,18 @@ it('does not touch the source of somebody already on the list', async () => {
   expect(sent(2)).toEqual({ status: 'pending', merge_fields: { FNAME: '', LNAME: '' } });
   expect(mockFetch).toHaveBeenCalledTimes(3);
 });
+
+it('signs the person up without the source when Mailchimp refuses the source', async () => {
+  mockFetch
+    .mockResolvedValueOnce(reply(400, { title: 'Invalid Resource' }))
+    .mockResolvedValueOnce(reply(200))
+    .mockResolvedValueOnce(reply(200));
+  expect((await post(full)).status).toBe(200);
+  expect(sent(1)).toEqual({ email_address: 'Ada@example.com', status: 'pending', merge_fields: { FNAME: '', LNAME: '' } });
+});
+
+it('gives the note a time limit, so a slow Mailchimp cannot hang the form', async () => {
+  mockFetch.mockResolvedValue(reply(200));
+  await post(full);
+  expect(mockFetch.mock.calls[1][1].signal).toBeInstanceOf(AbortSignal);
+});

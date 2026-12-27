@@ -43,18 +43,27 @@ export async function POST(request: NextRequest) {
   const lastName = nameParts.slice(1).join(' ');
 
   try {
-    const addResponse = await fetch(baseUrl, {
-      method: 'POST',
-      headers: { Authorization: authHeader, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        email_address: email,
-        status: 'pending',
-        merge_fields: { FNAME: firstName, LNAME: lastName, ...(origin ? { SOURCE: origin.source } : {}) },
-        ...(origin ? { tags: [origin.tag] } : {}),
-      }),
-    });
+    const add = (withSource: NewsletterSource | null) =>
+      fetch(baseUrl, {
+        method: 'POST',
+        headers: { Authorization: authHeader, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email_address: email,
+          status: 'pending',
+          merge_fields: { FNAME: firstName, LNAME: lastName, ...(withSource ? { SOURCE: withSource.source } : {}) },
+          ...(withSource ? { tags: [withSource.tag] } : {}),
+        }),
+      });
 
-    const addData = await addResponse.json();
+    let addResponse = await add(origin);
+    let addData = await addResponse.json();
+
+    // The source must never cost a subscriber: if Mailchimp refuses the request, try once without it.
+    if (origin && addResponse.status === 400 && addData.title !== 'Member Exists') {
+      console.error('Newsletter signup refused with its source, retrying without:', addData.title);
+      addResponse = await add(null);
+      addData = await addResponse.json();
+    }
 
     if (addResponse.status === 400 && addData.title === 'Member Exists') {
       return handleExistingMember(email, firstName, lastName, authHeader, baseUrl);

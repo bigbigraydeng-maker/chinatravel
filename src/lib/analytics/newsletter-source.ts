@@ -55,7 +55,8 @@ function channelFromReferrer(host: string): NewsletterChannel {
   if (['chatgpt.com', 'openai.com', 'perplexity.ai', 'gemini.google.com', 'claude.ai', 'copilot.microsoft.com'].some((d) => onDomain(host, d))) {
     return 'ai_assistant';
   }
-  if (onDomain(host, 'mail.google.com')) return 'email';
+  if (onDomain(host, 'mail.google.com') || host === 'com.google.android.gm') return 'email';
+  if (host === 'com.google.android.googlequicksearchbox') return 'google_search';
   if (/(^|\.)google\.[a-z.]{2,6}$/.test(host)) return 'google_search';
   if (['facebook.com', 'instagram.com', 'fb.com'].some((d) => onDomain(host, d))) return 'facebook';
   if (onDomain(host, 'youtube.com')) return 'youtube';

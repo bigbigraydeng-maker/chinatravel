@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { trackNewsletterSubmit } from '@/lib/analytics/newsletter-tracking';
-import { captureSubmitAttribution } from '@/lib/analytics/first-touch';
+import { readCurrentAttribution } from '@/lib/analytics/first-touch';
 import type { NewsletterForm } from '@/lib/analytics/newsletter-source';
 import { getStoredUtmParams } from '@/lib/utils/utm-parser';
 
@@ -41,7 +41,7 @@ export default function NewsletterSubscribeForm({ variant = 'footer', theme = 'd
           email,
           name,
           form: signupForm,
-          attribution: captureSubmitAttribution(),
+          attribution: readCurrentAttribution(),
           click_ids: { gclid, fbclid },
         }),
       });

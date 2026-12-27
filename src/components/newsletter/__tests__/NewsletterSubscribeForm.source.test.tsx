@@ -28,4 +28,6 @@ it.each([
   const body = JSON.parse(mockFetch.mock.calls[0][1].body);
   expect(body).toMatchObject({ email: 'ada@example.com', form, click_ids: { gclid: 'g1' }, attribution: { first_landing_path: '/blog/x', referrer_host: 'www.google.com' } });
   await screen.findByText('ok');
+  // the enquiry conversion event reports this key: a newsletter signup must not fill it
+  expect(sessionStorage.getItem('cts_last_submit_attribution')).toBeNull();
 });

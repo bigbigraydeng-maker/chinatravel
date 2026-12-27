@@ -53,16 +53,15 @@ export function recordPageView(pathname: string): void {
 }
 
 /**
- * Build the attribution for a submit happening now, remember it (the /thank-you page fires its
- * GA4 event in a later page load and needs the SUBMIT page, not "/thank-you"), and return it.
- * Returns undefined when nothing is known — callers then simply send no attribution.
+ * Build the attribution for a submit happening now, without remembering it. For forms that are not
+ * enquiries (newsletter): the remembered value is what the enquiry conversion event reports.
  */
-export function captureSubmitAttribution(): Attribution | undefined {
+export function readCurrentAttribution(): Attribution | undefined {
   if (typeof window === 'undefined') return undefined;
   try {
     const state = readState();
     const utm = getStoredUtmParams();
-    const a: Attribution = {
+    return {
       first_landing_path: state?.first_landing_path ?? window.location.pathname,
       submit_path: window.location.pathname,
       referrer_host: state?.referrer_host ?? '',
@@ -71,15 +70,25 @@ export function captureSubmitAttribution(): Attribution | undefined {
       ...(utm.utm_medium ? { utm_medium: utm.utm_medium } : {}),
       ...(utm.utm_campaign ? { utm_campaign: utm.utm_campaign } : {}),
     };
-    try {
-      sessionStorage.setItem(LAST_SUBMIT_KEY, JSON.stringify(a));
-    } catch {
-      /* ignore */
-    }
-    return a;
   } catch {
     return undefined;
   }
+}
+
+/**
+ * Build the attribution for a submit happening now, remember it (the /thank-you page fires its
+ * GA4 event in a later page load and needs the SUBMIT page, not "/thank-you"), and return it.
+ * Returns undefined when nothing is known — callers then simply send no attribution.
+ */
+export function captureSubmitAttribution(): Attribution | undefined {
+  const a = readCurrentAttribution();
+  if (!a) return undefined;
+  try {
+    sessionStorage.setItem(LAST_SUBMIT_KEY, JSON.stringify(a));
+  } catch {
+    /* ignore */
+  }
+  return a;
 }
 
 export function readSubmitAttribution(): Attribution | undefined {

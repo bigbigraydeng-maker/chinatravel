@@ -21,6 +21,8 @@ describe('resolveNewsletterSource', () => {
     [{ utm_source: 'mailchimp', utm_medium: 'email' }, {}, 'email'],
     [{ utm_source: 'newsletter', utm_medium: 'email' }, {}, 'email'],
     [{ referrer_host: 'mail.google.com' }, {}, 'email'],
+    [{ referrer_host: 'com.google.android.googlequicksearchbox' }, {}, 'google_search'],
+    [{ referrer_host: 'com.google.android.gm' }, {}, 'email'],
     [{ referrer_host: 'www.youtube.com' }, {}, 'youtube'],
     [{ utm_source: 'chatgpt.com' }, {}, 'ai_assistant'],
     [{ referrer_host: 'gemini.google.com' }, {}, 'ai_assistant'],
