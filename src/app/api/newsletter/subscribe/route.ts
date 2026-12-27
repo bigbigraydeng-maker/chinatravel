@@ -1,5 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createHash } from 'crypto';
+import { resolveNewsletterSource, type NewsletterSource } from '@/lib/analytics/newsletter-source';
+
+const NOTE_TIMEOUT_MS = 3000;
 
 function subscriberHash(email: string): string {
   return createHash('md5').update(email.toLowerCase()).digest('hex');
@@ -8,11 +11,13 @@ function subscriberHash(email: string): string {
 export async function POST(request: NextRequest) {
   let email: string;
   let name: string | undefined;
+  let origin: NewsletterSource | null;
 
   try {
     const body = await request.json();
     email = body.email;
     name = body.name;
+    origin = resolveNewsletterSource(body.form, body.attribution, body.click_ids);
   } catch {
     return NextResponse.json({ error: 'Invalid request body' }, { status: 400 });
   }
@@ -38,17 +43,27 @@ export async function POST(request: NextRequest) {
   const lastName = nameParts.slice(1).join(' ');
 
   try {
-    const addResponse = await fetch(baseUrl, {
-      method: 'POST',
-      headers: { Authorization: authHeader, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        email_address: email,
-        status: 'pending',
-        merge_fields: { FNAME: firstName, LNAME: lastName },
-      }),
-    });
+    const add = (withSource: NewsletterSource | null) =>
+      fetch(baseUrl, {
+        method: 'POST',
+        headers: { Authorization: authHeader, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email_address: email,
+          status: 'pending',
+          merge_fields: { FNAME: firstName, LNAME: lastName, ...(withSource ? { SOURCE: withSource.source } : {}) },
+          ...(withSource ? { tags: [withSource.tag] } : {}),
+        }),
+      });
 
-    const addData = await addResponse.json();
+    let addResponse = await add(origin);
+    let addData = await addResponse.json();
+
+    // The source must never cost a subscriber: if Mailchimp refuses the request, try once without it.
+    if (origin && addResponse.status === 400 && addData.title !== 'Member Exists') {
+      console.error('Newsletter signup refused with its source, retrying without:', addData.title);
+      addResponse = await add(null);
+      addData = await addResponse.json();
+    }
 
     if (addResponse.status === 400 && addData.title === 'Member Exists') {
       return handleExistingMember(email, firstName, lastName, authHeader, baseUrl);
@@ -59,12 +74,29 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Failed to subscribe. Please try again.' }, { status: 500 });
     }
 
+    if (origin) await addSourceNote(`${baseUrl}/${subscriberHash(email)}`, authHeader, origin.note);
+
     return NextResponse.json({
       message: 'Almost there! Please check your email to confirm your subscription.',
     });
   } catch (err) {
     console.error('Newsletter subscribe error:', err);
     return NextResponse.json({ error: 'Network error. Please try again.' }, { status: 500 });
+  }
+}
+
+/** The signup already succeeded: a note that cannot be saved is logged and never shown to the visitor. */
+async function addSourceNote(memberUrl: string, authHeader: string, note: string): Promise<void> {
+  try {
+    const res = await fetch(`${memberUrl}/notes`, {
+      method: 'POST',
+      headers: { Authorization: authHeader, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ note }),
+      signal: AbortSignal.timeout(NOTE_TIMEOUT_MS),
+    });
+    if (!res.ok) console.error('Newsletter source note not saved:', res.status);
+  } catch (err) {
+    console.error('Newsletter source note not saved:', err instanceof Error ? err.name : 'unknown');
   }
 }
 
