@@ -61,7 +61,7 @@ export default function SubscribePage() {
 
             {/* Form */}
             <div className="bg-white/5 border border-white/10 rounded-2xl p-8 backdrop-blur-sm max-w-md mx-auto">
-              <NewsletterSubscribeForm variant="footer" />
+              <NewsletterSubscribeForm variant="footer" form="subscribe_page" />
             </div>
 
             <p className="mt-4 text-gray-500 text-sm">

@@ -2,6 +2,9 @@
 
 import { useState } from 'react';
 import { trackNewsletterSubmit } from '@/lib/analytics/newsletter-tracking';
+import { captureSubmitAttribution } from '@/lib/analytics/first-touch';
+import type { NewsletterForm } from '@/lib/analytics/newsletter-source';
+import { getStoredUtmParams } from '@/lib/utils/utm-parser';
 
 interface Props {
   variant?: 'footer' | 'blog';
@@ -12,9 +15,11 @@ interface Props {
    * 'popup' only when the form is rendered inside NewsletterPopup.
    */
   trackingLocation?: 'popup' | 'footer';
+  /** Which form this is, saved on the subscriber. Worked out from the two props above when not given. */
+  form?: NewsletterForm;
 }
 
-export default function NewsletterSubscribeForm({ variant = 'footer', theme = 'dark', trackingLocation = 'footer' }: Props) {
+export default function NewsletterSubscribeForm({ variant = 'footer', theme = 'dark', trackingLocation = 'footer', form }: Props) {
   const [email, setEmail] = useState('');
   const [name, setName] = useState('');
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
@@ -25,11 +30,20 @@ export default function NewsletterSubscribeForm({ variant = 'footer', theme = 'd
     setStatus('loading');
     setMessage('');
 
+    const { gclid, fbclid } = getStoredUtmParams();
+    const signupForm: NewsletterForm = form ?? (trackingLocation === 'popup' ? 'popup' : variant);
+
     try {
       const res = await fetch('/api/newsletter/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, name }),
+        body: JSON.stringify({
+          email,
+          name,
+          form: signupForm,
+          attribution: captureSubmitAttribution(),
+          click_ids: { gclid, fbclid },
+        }),
       });
       const data = await res.json();
 
