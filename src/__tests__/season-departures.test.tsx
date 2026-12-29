@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { render, screen } from '@testing-library/react';
 import SeasonDepartureTable from '@/components/tours/SeasonDepartureTable';
-import { relatedToursForBlog } from '@/lib/data/blog-related-tours';
+import { relatedToursForArticle } from '@/lib/data/blog-related-tours';
 import { chinaToursDescription, chinaToursFromNzDescription, departureMonthsPhrase, seasonDepartures } from '@/lib/data/season-departures';
 import { tours as fallbackTours, type Tour } from '@/lib/data/tours';
 import { resolvePublishedTourCopyTokens } from '@/lib/data/tour-copy';
@@ -78,8 +78,19 @@ describe('SeasonDepartureTable', () => {
 });
 
 it('blog posts link only to tours that are on sale', () => {
-  expect(relatedToursForBlog('forbidden-city-insider-tips', all).map((t) => t.slug)).toEqual(['essentials']);
-  expect(relatedToursForBlog('forbidden-city-insider-tips', [{ ...best, soldOut: true }])).toEqual([]);
+  expect(relatedToursForArticle('forbidden-city-insider-tips', all).map((t) => t.slug)).toEqual(['essentials']);
+  expect(relatedToursForArticle('forbidden-city-insider-tips', [{ ...best, soldOut: true }])).toEqual([]);
+});
+
+it('Chongqing and Chengdu articles lead to the May tours that go there', () => {
+  const may = [
+    tour({ slug: 'china-unveiled' }),
+    tour({ tier: 'signature', slug: 'landscapes' }),
+    tour({ tier: 'signature', slug: 'imperial-heritage' }),
+  ];
+  const slugs = (article: string) => relatedToursForArticle(article, may).map((t) => t.slug);
+  expect(slugs('liziba-monorail-chongqing-guide')).toEqual(['china-unveiled', 'landscapes']);
+  expect(slugs('chengdu-panda-sanctuary')).toEqual(['landscapes', 'imperial-heritage']);
 });
 
 it('does not print "from" twice when the stored price already starts with From', () => {

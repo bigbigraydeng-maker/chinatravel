@@ -92,7 +92,7 @@ const GUIDE_CONFIG: Record<string, GuideConfig> = {
   'chengdu-travel-guide': {
     hubUrl: '/chengdu-tours', hubLabel: 'All Chengdu Tours',
     relatedTours: [
-
+      { name: 'Natural China (19 Days)', duration: '19 Days', price: 'From NZD $7,999', url: '/tours/china/signature/landscapes', image: `${TI}/zhangjiajie.jpg`, tier: 'signature' },
       { name: 'Chengdu Stopover (3 Days)', duration: '3 Days', price: 'From NZD $1,359', url: '/tours/china/stopover/chengdu', image: `${TI}/chengdu-pandas.jpg`, tier: 'stopover' },
       { name: 'China Panorama (27 Days)', duration: '27 Days', price: 'From NZD $10,899', url: '/tours/china/signature/grand-tour', image: `${TI}/great-wall-mist.jpg`, tier: 'signature' },
     ],
@@ -231,7 +231,7 @@ const GUIDE_CONFIG: Record<string, GuideConfig> = {
   'leshan-buddha-travel-guide': {
     hubUrl: '/chengdu-tours', hubLabel: 'All Chengdu Tours',
     relatedTours: [
-
+      { name: 'Natural China (19 Days)', duration: '19 Days', price: 'From NZD $7,999', url: '/tours/china/signature/landscapes', image: `${TI}/zhangjiajie.jpg`, tier: 'signature' },
       { name: 'Chengdu Stopover (3 Days)', duration: '3 Days', price: 'From NZD $1,359', url: '/tours/china/stopover/chengdu', image: `${TI}/chengdu-pandas.jpg`, tier: 'stopover' },
     ],
     relatedGuides: [
@@ -296,8 +296,8 @@ const GUIDE_CONFIG: Record<string, GuideConfig> = {
   'chongqing-travel-guide': {
     hubUrl: '/chongqing-tours', hubLabel: 'All Chongqing Tours',
     relatedTours: [
-
-      
+      { name: 'China Unveiled (14 Days)', duration: '14 Days', price: 'From NZD $4,999', url: '/tours/china/discovery/china-unveiled', image: `${TI}/zhangjiajie.jpg`, tier: 'discovery' },
+      { name: 'Natural China (19 Days)', duration: '19 Days', price: 'From NZD $7,999', url: '/tours/china/signature/landscapes', image: `${TI}/zhangjiajie.jpg`, tier: 'signature' },
       { name: 'China Panorama (27 Days)', duration: '27 Days', price: 'From NZD $10,899', url: '/tours/china/signature/grand-tour', image: `${TI}/great-wall-mist.jpg`, tier: 'signature' },
     ],
     relatedGuides: [

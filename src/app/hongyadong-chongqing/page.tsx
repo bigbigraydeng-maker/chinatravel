@@ -7,6 +7,11 @@ import TrustBar from '@/components/TrustBar';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import { generateWebPageSchema, generateBreadcrumbListSchema, generateFAQPageSchema } from '@/lib/schema-seo';
 import { hongyadongChongqingMeta } from '@/lib/data/seo-pages';
+import RelatedGroupTours from '@/components/tours/RelatedGroupTours';
+import { relatedToursForArticle } from '@/lib/data/blog-related-tours';
+import { getPublishedTours } from '@/lib/data/published-tour-catalog';
+
+export const revalidate = 15;
 
 const TOUR_IMG =
   'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images';
@@ -34,7 +39,8 @@ const visitInfo = [
   { label: 'Nearby', value: 'Jiefangbei (10 min walk), River cruise departures' },
 ];
 
-export default function HongyadongChongqingPage() {
+export default async function HongyadongChongqingPage() {
+  const relatedTours = relatedToursForArticle('hongyadong-chongqing', await getPublishedTours());
 
   const breadcrumbs = [
     { name: 'Home', url: '/' },
@@ -155,6 +161,8 @@ export default function HongyadongChongqingPage() {
                   ))}
                 </div>
               </section>
+
+              <RelatedGroupTours tours={relatedTours} />
 
               {/* All Tours Link */}
               <section className="text-center py-8 border-t border-gray-200">

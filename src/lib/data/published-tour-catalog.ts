@@ -81,6 +81,7 @@ export const PUBLISHED_TOUR_CATALOG_CONTRACT = {
     'src/app/campaigns/black-friday-2026/_lib/load-tours.ts', 'src/app/campaigns/chongqing/page.tsx', 'src/app/campaigns/fire-fuzz/page.tsx',
     'src/app/campaigns/october-2026/[slug]/page.tsx', 'src/app/campaigns/spotlight/page.tsx',
     'src/app/beijing-xian-discovery-guide/page.tsx', 'src/app/shanghai-surroundings-discovery-guide/page.tsx',
+    'src/app/chengdu-panda-sanctuary/page.tsx', 'src/app/hongyadong-chongqing/page.tsx',
     'src/app/chengdu-tours/page.tsx', 'src/app/china-eastern/page.tsx', 'src/app/farmlands/page.tsx', 'src/app/china-tours-from-auckland/page.tsx',
     'src/app/china-tours-from-new-zealand/page.tsx', 'src/app/china-tours-for-seniors/page.tsx',
     'src/app/china-travel-specialists-nz/page.tsx', 'src/app/china-tours/page.tsx', 'src/app/chongqing-tours/page.tsx',

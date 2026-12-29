@@ -13,10 +13,8 @@ import { Icon } from '@/components/ui/Icon';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import { getBlogInlineImages } from '@/lib/data/blog-inline-images';
 import { getPublishedTours } from '@/lib/data/published-tour-catalog';
-import { relatedToursForBlog } from '@/lib/data/blog-related-tours';
-import { shortTourName } from '@/lib/data/season-departures';
-import { upcomingDepartureLabels } from '@/lib/data/tour-dates';
-import { headlinePrice } from '@/lib/tour-price';
+import { relatedToursForArticle } from '@/lib/data/blog-related-tours';
+import RelatedGroupTours from '@/components/tours/RelatedGroupTours';
 
 interface BlogPostPageProps {
   params: {
@@ -99,7 +97,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   }
 
   const publishedTours = await getPublishedTours();
-  const relatedTours = relatedToursForBlog(post.slug, publishedTours);
+  const relatedTours = relatedToursForArticle(post.slug, publishedTours);
   const availableTourCount = publishedTours.filter((tour) => tour.isActive && !tour.soldOut).length;
 
   const siteUrl = getSiteUrl();
@@ -274,24 +272,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               />
             </div>
 
-            {relatedTours.length > 0 && (
-              <aside aria-label="Group tours on this route" className="mt-10 rounded-xl border border-warm-200 bg-warm-50 p-6">
-                <h2 className="font-serif text-2xl font-bold text-gray-900">See it on a group tour</h2>
-                <ul className="mt-4 space-y-4">
-                  {relatedTours.map((tour) => (
-                    <li key={tour.id}>
-                      <Link href={`/tours/${tour.destination}/${tour.tier}/${tour.slug}`} className="font-semibold text-primary hover:underline">
-                        {shortTourName(tour.name)}: {tour.duration} from Auckland
-                      </Link>
-                      <p className="text-gray-700">
-                        From {headlinePrice(tour.price)} per person
-                        {tour.departureDates?.length ? `. Departs ${upcomingDepartureLabels(tour.departureDates).join(', ')}` : ''}
-                      </p>
-                    </li>
-                  ))}
-                </ul>
-              </aside>
-            )}
+            <RelatedGroupTours tours={relatedTours} />
 
             {/* Tags */}
             <div className="mt-12 pt-8 border-t border-gray-200">

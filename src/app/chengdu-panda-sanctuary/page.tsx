@@ -7,6 +7,11 @@ import TrustBar from '@/components/TrustBar';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import { generateWebPageSchema, generateBreadcrumbListSchema, generateFAQPageSchema } from '@/lib/schema-seo';
 import { chengduPandaSanctuaryMeta } from '@/lib/data/seo-pages';
+import RelatedGroupTours from '@/components/tours/RelatedGroupTours';
+import { relatedToursForArticle } from '@/lib/data/blog-related-tours';
+import { getPublishedTours } from '@/lib/data/published-tour-catalog';
+
+export const revalidate = 15;
 
 const TOUR_IMG =
   'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images';
@@ -34,7 +39,8 @@ const visitInfo = [
   { label: 'What You\'ll See', value: 'Giant pandas, red pandas, panda cubs (seasonal)' },
 ];
 
-export default function ChengduPandaSanctuaryPage() {
+export default async function ChengduPandaSanctuaryPage() {
+  const relatedTours = relatedToursForArticle('chengdu-panda-sanctuary', await getPublishedTours());
 
   const breadcrumbs = [
     { name: 'Home', url: '/' },
@@ -117,6 +123,8 @@ export default function ChengduPandaSanctuaryPage() {
                   ))}
                 </div>
               </section>
+
+              <RelatedGroupTours tours={relatedTours} />
 
               {/* All Tours Link */}
               <section className="text-center py-8 border-t border-gray-200">
