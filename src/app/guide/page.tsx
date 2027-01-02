@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ImmersivePageHero from '@/components/ImmersivePageHero';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import GuideExplorer from '@/components/guides/GuideExplorer';
+import { toGuideSummary } from '@/components/guides/guide-hub';
 import { getAllGuides } from '@/lib/data/guides';
 import { getBlogPostBySlug } from '@/lib/data/blogs';
 import { getSiteUrl } from '@/lib/site';
@@ -222,7 +223,7 @@ export default function GuidePage() {
         </div>
       </section>
 
-      <GuideExplorer guides={guides} />
+      <GuideExplorer guides={guides.map(toGuideSummary)} />
 
       <section className="bg-accent py-16 text-white md:py-20">
         <div className="container">
