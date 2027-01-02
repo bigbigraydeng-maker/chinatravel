@@ -3,8 +3,10 @@
 import { useState, useMemo } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { DestinationGuide } from '@/lib/data/guides';
+import { GUIDE_CARD_LINES, GUIDE_REGIONS } from '@/lib/data/guide-map';
 import { Icon, type IconName } from '@/components/ui/Icon';
+import GuideMap from './GuideMap';
+import { trackGuideHub, type GuideSummary } from './guide-hub';
 
 type Category = 'all' | 'cities' | 'yunnan' | 'landmarks' | 'regions' | 'discovery';
 
@@ -50,125 +52,89 @@ const SLUG_CATEGORY: Record<string, Category> = {
   'shanghai-surroundings-discovery-guide':   'discovery',
 };
 
-const FEATURED_SLUGS = [
-  'zhangjiajie-travel-guide',
-  'chongqing-travel-guide',
-  'beijing-travel-guide',
-];
-
-function trackGuideHub(eventName: string, params: Record<string, string | number>) {
-  if (typeof window === 'undefined' || !window.gtag) return;
-  window.gtag('event', eventName, params);
+function trackGuideOpen(guide: GuideSummary, placement: 'library' | 'map', category: Category, searchTerm: string) {
+  trackGuideHub('guide_hub_guide_open', {
+    guide_slug: guide.slug,
+    guide_name: guide.destinationName,
+    guide_category: SLUG_CATEGORY[guide.slug] ?? 'other',
+    selected_filter: category,
+    search_term: searchTerm.trim().toLowerCase(),
+    placement,
+  });
 }
+
+/** Lets "xian" and both apostrophes find Xi'an. */
+const searchable = (text: string) => text.toLowerCase().replace(/['’]/g, '');
+
+const cardLine = (guide: GuideSummary) => GUIDE_CARD_LINES[guide.slug] ?? guide.heroSubtitle;
 
 function GuideCard({
   guide,
-  featured = false,
   category,
   searchTerm,
 }: {
-  guide: DestinationGuide;
-  featured?: boolean;
+  guide: GuideSummary;
   category: Category;
   searchTerm: string;
 }) {
-  const categoryLabel = CATEGORIES.find(c => c.id === SLUG_CATEGORY[guide.slug])?.label ?? 'Guide';
-
   return (
     <Link
       href={`/${guide.slug}`}
-      onClick={() =>
-        trackGuideHub('guide_hub_guide_open', {
-          guide_slug: guide.slug,
-          guide_name: guide.destinationName,
-          guide_category: SLUG_CATEGORY[guide.slug] ?? 'other',
-          selected_filter: category,
-          search_term: searchTerm.trim().toLowerCase(),
-          placement: featured ? 'featured' : 'library',
-        })
-      }
-      className="block group relative overflow-hidden rounded-2xl shadow-md bg-gray-900"
+      onClick={() => trackGuideOpen(guide, 'library', category, searchTerm)}
+      className="group flex items-center gap-3.5 rounded-xl border border-warm-200 bg-white p-2.5 transition-colors hover:border-primary"
     >
-      <div className={`relative w-full overflow-hidden ${featured ? 'aspect-[4/3]' : 'aspect-[3/2]'}`}>
+      <span className="relative h-[66px] w-[92px] shrink-0 overflow-hidden rounded-lg bg-warm-100">
         <Image
           src={guide.heroImage}
-          alt={guide.destinationName}
+          alt=""
           fill
-          sizes={
-            featured
-              ? '(max-width: 768px) 100vw, 33vw'
-              : '(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw'
-          }
-          className={`object-cover transition-transform duration-700 group-hover:scale-105 ${guide.heroImageClassName ?? ''}`}
+          sizes="92px"
+          className={`object-cover ${guide.heroImageClassName ?? ''}`}
           loading="lazy"
         />
-
-        {/* gradient overlay — always visible for text legibility */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
-
-        {/* category badge */}
-        <span className="absolute top-3 left-3 text-xs font-semibold text-white bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-full border border-white/20">
-          {categoryLabel}
+      </span>
+      <span className="min-w-0">
+        <span className="block font-semibold leading-snug text-accent group-hover:text-primary">
+          {guide.destinationName}
         </span>
-
-        {/* text overlay */}
-        <div className="absolute bottom-0 left-0 right-0 p-4">
-          <h3
-            className={`font-serif font-bold text-white leading-tight ${
-              featured ? 'text-xl md:text-2xl' : 'text-base md:text-lg'
-            }`}
-          >
-            {guide.destinationName}
-          </h3>
-          <p className="text-white/75 text-sm mt-0.5 line-clamp-1">
-            {guide.heroSubtitle}
-          </p>
-          <span className="inline-flex items-center gap-1 mt-2 text-amber-300 text-xs font-medium group-hover:gap-2 transition-all duration-200">
-            Explore guide <span>→</span>
-          </span>
-        </div>
-      </div>
+        <span className="mt-0.5 block text-sm leading-snug text-gray-600">{cardLine(guide)}</span>
+      </span>
     </Link>
   );
 }
 
+const CARD_GRID = 'grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3 lg:grid-cols-3 xl:grid-cols-4';
+
 interface Props {
-  guides: DestinationGuide[];
+  guides: GuideSummary[];
 }
 
 export default function GuideExplorer({ guides }: Props) {
   const [search, setSearch] = useState('');
   const [activeCategory, setActiveCategory] = useState<Category>('all');
+  // Phones start with one region open to keep the page short; wider screens always show every region.
+  const [openRegions, setOpenRegions] = useState<string[]>([GUIDE_REGIONS[0].id]);
 
-  const isDefault = search === '' && activeCategory === 'all';
+  const isDefault = search.trim() === '' && activeCategory === 'all';
 
   const filtered = useMemo(() => {
     return guides.filter(g => {
       const matchesCategory = activeCategory === 'all' || SLUG_CATEGORY[g.slug] === activeCategory;
-      const q = search.toLowerCase();
+      const q = searchable(search.trim());
       const matchesSearch =
         q === '' ||
-        g.destinationName.toLowerCase().includes(q) ||
-        g.heroSubtitle.toLowerCase().includes(q);
+        [g.destinationName, g.heroSubtitle, cardLine(g)].some(text => searchable(text).includes(q));
       return matchesCategory && matchesSearch;
     });
   }, [guides, search, activeCategory]);
 
-  const featured = useMemo(
-    () =>
-      FEATURED_SLUGS.map(slug => guides.find(g => g.slug === slug)).filter(
-        Boolean
-      ) as DestinationGuide[],
-    [guides]
-  );
-
-  // When showing default view, feature 3 up top and exclude them from the main grid
-  const gridGuides = isDefault
-    ? filtered.filter(g => !FEATURED_SLUGS.includes(g.slug))
-    : filtered;
+  const toggleRegion = (id: string) =>
+    setOpenRegions(open => (open.includes(id) ? open.filter(r => r !== id) : [...open, id]));
 
   return (
     <div>
+      <GuideMap guides={guides} onGuideOpen={guide => trackGuideOpen(guide, 'map', activeCategory, search)} />
+
       {/* ── Sticky search + filter bar ────────────────────────── */}
       <div className="sticky top-16 z-20 bg-white/95 backdrop-blur-md border-b border-warm-100 py-3">
         <div className="container">
@@ -198,7 +164,7 @@ export default function GuideExplorer({ guides }: Props) {
             </div>
 
             {/* Category tabs — horizontally scrollable on mobile */}
-            <div className="flex gap-2 overflow-x-auto pb-0.5 flex-1 min-w-0">
+            <div className="flex w-full gap-2 overflow-x-auto pb-0.5 sm:flex-1 min-w-0">
               {CATEGORIES.map(cat => (
                 <button
                   key={cat.id}
@@ -233,27 +199,6 @@ export default function GuideExplorer({ guides }: Props) {
 
       {/* ── Content ───────────────────────────────────────────── */}
       <div className="container py-12 pb-24">
-        {/* Featured — only on default (no search, no filter) */}
-        {isDefault && featured.length > 0 && (
-          <div className="mb-14">
-            <div className="flex items-baseline gap-3 mb-5">
-              <h2 className="text-2xl font-bold font-serif text-accent">Featured Destinations</h2>
-              <span className="text-sm text-gray-400">Most inspiring journeys</span>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {featured.map(g => (
-                <GuideCard
-                  key={g.id}
-                  guide={g}
-                  featured
-                  category={activeCategory}
-                  searchTerm={search}
-                />
-              ))}
-            </div>
-          </div>
-        )}
-
         {/* Results count when filtering */}
         {!isDefault && (
           <p className="text-sm text-gray-500 mb-6">
@@ -266,24 +211,49 @@ export default function GuideExplorer({ guides }: Props) {
           </p>
         )}
 
-        {/* Section heading for default view */}
-        {isDefault && (
-          <div className="flex items-baseline gap-3 mb-5">
-            <h2 className="text-2xl font-bold font-serif text-accent">Browse All {guides.length} Guides</h2>
-            <span className="text-sm text-gray-400">Complete library</span>
-          </div>
-        )}
-
-        {/* Guide grid */}
-        {gridGuides.length > 0 ? (
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-            {gridGuides.map(g => (
-              <GuideCard
-                key={g.id}
-                guide={g}
-                category={activeCategory}
-                searchTerm={search}
-              />
+        {isDefault ? (
+          <>
+            <h2 className="mb-4 font-serif text-2xl text-accent md:text-3xl">All {guides.length} guides by region</h2>
+            {GUIDE_REGIONS.map(region => {
+              const open = openRegions.includes(region.id);
+              const regionGuides = region.guideSlugs.flatMap(slug => guides.find(g => g.slug === slug) ?? []);
+              const count = `${regionGuides.length} guides`;
+              return (
+                <section key={region.id} className="border-t border-warm-200 py-1.5 md:py-6">
+                  <h3 className="font-serif text-xl text-accent">
+                    <button
+                      type="button"
+                      onClick={() => toggleRegion(region.id)}
+                      aria-expanded={open}
+                      aria-controls={`guides-${region.id}`}
+                      className="flex min-h-[52px] w-full items-center justify-between gap-3 text-left md:hidden"
+                    >
+                      {region.title}
+                      <span className="shrink-0 font-sans text-sm text-gray-600">
+                        {count} <span aria-hidden="true" className="ml-1 text-lg text-primary">{open ? '−' : '+'}</span>
+                      </span>
+                    </button>
+                    <span className="hidden items-baseline gap-3 md:flex">
+                      {region.title}
+                      <span className="font-sans text-sm text-gray-600">{count}</span>
+                    </span>
+                  </h3>
+                  <div
+                    id={`guides-${region.id}`}
+                    className={`${open ? 'grid' : 'hidden md:grid'} ${CARD_GRID} pb-4 pt-1 md:pb-0 md:pt-4`}
+                  >
+                    {regionGuides.map(g => (
+                      <GuideCard key={g.id} guide={g} category={activeCategory} searchTerm={search} />
+                    ))}
+                  </div>
+                </section>
+              );
+            })}
+          </>
+        ) : filtered.length > 0 ? (
+          <div className={`grid ${CARD_GRID}`}>
+            {filtered.map(g => (
+              <GuideCard key={g.id} guide={g} category={activeCategory} searchTerm={search} />
             ))}
           </div>
         ) : (
@@ -291,7 +261,7 @@ export default function GuideExplorer({ guides }: Props) {
             <Icon name="search" className="w-10 h-10 text-warm-300 mx-auto mb-4" />
             <p className="text-lg font-semibold text-accent mb-2">No guides found</p>
             <p className="text-gray-500 text-sm mb-4">
-              Try a different search term or browse all categories.
+              Try a different search term, choose a city on the map above or browse all categories.
             </p>
             <button
               onClick={() => { setSearch(''); setActiveCategory('all'); }}
