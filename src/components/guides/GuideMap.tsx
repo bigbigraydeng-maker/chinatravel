@@ -79,14 +79,23 @@ function MapCanvas({
   );
 }
 
-export default function GuideMap({ guides }: { guides: GuideSummary[] }) {
+export default function GuideMap({
+  guides,
+  onGuideOpen,
+}: {
+  guides: GuideSummary[];
+  onGuideOpen: (guide: GuideSummary) => void;
+}) {
   const [selectedId, setSelectedId] = useState(MAP_CITIES[0].id);
   const city = MAP_CITIES.find((c) => c.id === selectedId) ?? MAP_CITIES[0];
   const cityGuides = city.guideSlugs.flatMap((slug) => guides.find((g) => g.slug === slug) ?? []);
   const image = city.image ?? cityGuides[0]?.heroImage;
   const links = [
-    ...cityGuides.map((g) => ({ name: g.destinationName, href: `/${g.slug}` })),
-    ...(city.stays ?? []),
+    ...cityGuides.map((g) => ({ name: g.destinationName, href: `/${g.slug}`, onOpen: () => onGuideOpen(g) })),
+    ...(city.stays ?? []).map((stay) => ({
+      ...stay,
+      onOpen: () => trackGuideHub('guide_hub_stay_open', { city: city.id, link_url: stay.href }),
+    })),
   ];
   const heading =
     cityGuides.length > 0
@@ -104,7 +113,7 @@ export default function GuideMap({ guides }: { guides: GuideSummary[] }) {
       <h2 id="guide-map-heading" className="text-balance font-serif text-3xl leading-tight text-accent md:text-5xl">
         Where would you like to go?
       </h2>
-      <p className="mt-3 text-lg text-gray-600">Choose a city to see its guides and short stays.</p>
+      <p className="mt-3 text-lg text-gray-600">Choose a city to see what’s there.</p>
 
       <div className="mt-6 grid gap-4 lg:grid-cols-[minmax(640px,1.5fr)_minmax(0,1fr)] lg:gap-6">
         <div>
@@ -124,7 +133,8 @@ export default function GuideMap({ guides }: { guides: GuideSummary[] }) {
 
         <div
           aria-live="polite"
-          className="flex flex-col overflow-hidden rounded-2xl border border-warm-200 bg-white md:max-lg:flex-row"
+          // Photo last on phones: the name of the city just tapped has to show without scrolling.
+          className="flex flex-col-reverse overflow-hidden rounded-2xl border border-warm-200 bg-white md:max-lg:flex-row lg:flex-col"
         >
           {image && (
             <div className="relative h-40 shrink-0 bg-warm-100 md:max-lg:h-auto md:max-lg:w-2/5 lg:h-auto lg:min-h-[12rem] lg:flex-1">
@@ -134,7 +144,7 @@ export default function GuideMap({ guides }: { guides: GuideSummary[] }) {
                 alt=""
                 fill
                 sizes="(max-width: 767px) 100vw, 40vw"
-                className="object-cover"
+                className={`object-cover ${city.image ? '' : cityGuides[0]?.heroImageClassName ?? ''}`}
               />
             </div>
           )}
@@ -147,7 +157,7 @@ export default function GuideMap({ guides }: { guides: GuideSummary[] }) {
                 <li key={link.href} className="border-t border-warm-200">
                   <Link
                     href={link.href}
-                    onClick={() => trackGuideHub('guide_hub_map_link_open', { city: city.id, link_url: link.href })}
+                    onClick={link.onOpen}
                     className="flex min-h-[46px] items-center justify-between gap-4 font-semibold text-primary hover:underline"
                   >
                     {link.name}

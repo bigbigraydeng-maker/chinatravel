@@ -52,6 +52,20 @@ const SLUG_CATEGORY: Record<string, Category> = {
   'shanghai-surroundings-discovery-guide':   'discovery',
 };
 
+function trackGuideOpen(guide: GuideSummary, placement: 'library' | 'map', category: Category, searchTerm: string) {
+  trackGuideHub('guide_hub_guide_open', {
+    guide_slug: guide.slug,
+    guide_name: guide.destinationName,
+    guide_category: SLUG_CATEGORY[guide.slug] ?? 'other',
+    selected_filter: category,
+    search_term: searchTerm.trim().toLowerCase(),
+    placement,
+  });
+}
+
+/** Lets "xian" and both apostrophes find Xi'an. */
+const searchable = (text: string) => text.toLowerCase().replace(/['’]/g, '');
+
 const cardLine = (guide: GuideSummary) => GUIDE_CARD_LINES[guide.slug] ?? guide.heroSubtitle;
 
 function GuideCard({
@@ -66,16 +80,7 @@ function GuideCard({
   return (
     <Link
       href={`/${guide.slug}`}
-      onClick={() =>
-        trackGuideHub('guide_hub_guide_open', {
-          guide_slug: guide.slug,
-          guide_name: guide.destinationName,
-          guide_category: SLUG_CATEGORY[guide.slug] ?? 'other',
-          selected_filter: category,
-          search_term: searchTerm.trim().toLowerCase(),
-          placement: 'library',
-        })
-      }
+      onClick={() => trackGuideOpen(guide, 'library', category, searchTerm)}
       className="group flex items-center gap-3.5 rounded-xl border border-warm-200 bg-white p-2.5 transition-colors hover:border-primary"
     >
       <span className="relative h-[66px] w-[92px] shrink-0 overflow-hidden rounded-lg bg-warm-100">
@@ -92,7 +97,7 @@ function GuideCard({
         <span className="block font-semibold leading-snug text-accent group-hover:text-primary">
           {guide.destinationName}
         </span>
-        <span className="mt-0.5 line-clamp-2 block text-sm leading-snug text-gray-600">{cardLine(guide)}</span>
+        <span className="mt-0.5 line-clamp-2 text-sm leading-snug text-gray-600">{cardLine(guide)}</span>
       </span>
     </Link>
   );
@@ -115,12 +120,10 @@ export default function GuideExplorer({ guides }: Props) {
   const filtered = useMemo(() => {
     return guides.filter(g => {
       const matchesCategory = activeCategory === 'all' || SLUG_CATEGORY[g.slug] === activeCategory;
-      const q = search.toLowerCase();
+      const q = searchable(search.trim());
       const matchesSearch =
         q === '' ||
-        g.destinationName.toLowerCase().includes(q) ||
-        g.heroSubtitle.toLowerCase().includes(q) ||
-        cardLine(g).toLowerCase().includes(q);
+        [g.destinationName, g.heroSubtitle, cardLine(g)].some(text => searchable(text).includes(q));
       return matchesCategory && matchesSearch;
     });
   }, [guides, search, activeCategory]);
@@ -130,7 +133,7 @@ export default function GuideExplorer({ guides }: Props) {
 
   return (
     <div>
-      <GuideMap guides={guides} />
+      <GuideMap guides={guides} onGuideOpen={guide => trackGuideOpen(guide, 'map', activeCategory, search)} />
 
       {/* ── Sticky search + filter bar ────────────────────────── */}
       <div className="sticky top-16 z-20 bg-white/95 backdrop-blur-md border-b border-warm-100 py-3">
@@ -258,7 +261,7 @@ export default function GuideExplorer({ guides }: Props) {
             <Icon name="search" className="w-10 h-10 text-warm-300 mx-auto mb-4" />
             <p className="text-lg font-semibold text-accent mb-2">No guides found</p>
             <p className="text-gray-500 text-sm mb-4">
-              Try a different search term or browse all categories.
+              Try a different search term, choose a city on the map above or browse all categories.
             </p>
             <button
               onClick={() => { setSearch(''); setActiveCategory('all'); }}

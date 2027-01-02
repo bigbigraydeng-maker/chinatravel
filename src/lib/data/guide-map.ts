@@ -8,7 +8,7 @@
  * overlaps in a browser at 320, 390, 768, 1024 and 1280 px.
  *
  * Coordinates are [latitude, longitude]; Wikipedia and Wikidata agree on each
- * to within a few kilometres. lib/itinerary-map/city-geo-coordinates.ts is 9 to
+ * to within a few kilometres (Dali and Lijiang are the old towns). lib/itinerary-map/city-geo-coordinates.ts is 9 to
  * 19 km out for Xi'an, Chengdu, Kunming and Dali, so it is not reused here.
  */
 

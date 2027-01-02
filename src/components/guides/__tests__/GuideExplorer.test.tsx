@@ -85,6 +85,23 @@ describe('GuideExplorer', () => {
     expect(mapPanel().getByRole('link', { name: /Guangzhou, 3 days/ })).toHaveAttribute('href', '/tours/china/stopover/guangzhou');
   });
 
+  it('reports guides opened from the map in the same event as the list', () => {
+    const gtag = jest.fn();
+    window.gtag = gtag;
+    fireEvent.click(mapPanel().getByRole('link', { name: /Great Wall/ }));
+    expect(gtag).toHaveBeenCalledWith(
+      'event',
+      'guide_hub_guide_open',
+      expect.objectContaining({ guide_slug: 'great-wall-travel-guide', placement: 'map' }),
+    );
+  });
+
+  it.each(['xian', "xi'an", 'Xi’an '])('finds the Xi’an guides when someone types "%s"', (term) => {
+    fireEvent.change(screen.getByPlaceholderText('Search destinations…'), { target: { value: term } });
+    const results = Array.from(document.querySelectorAll('a')).map((a) => a.getAttribute('href'));
+    expect(results).toEqual(expect.arrayContaining(['/xian-travel-guide', '/xian-city-wall-travel-guide']));
+  });
+
   it('still searches and filters the whole library', () => {
     fireEvent.change(screen.getByPlaceholderText('Search destinations…'), { target: { value: 'west lake' } });
     expect(screen.getByText(/1 guide found/)).toBeInTheDocument();
