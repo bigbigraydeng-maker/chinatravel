@@ -14,6 +14,7 @@ import {
   parseIsoDate,
   passportExpiryProblem,
   toIsoDate,
+  unlistedDateProblem,
   passportStatus,
   type PassportStatus,
   type TourOption,
@@ -283,7 +284,9 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
   const groups = Array.from(new Set(tourOptions.map((t) => t.group)));
   const toursInGroup = tourOptions.filter((t) => t.group === tourGroup);
   const isUnlistedDate = departureDate === UNLISTED_DATE;
-  const departure = isUnlistedDate ? parseIsoDate(unlistedDate) : departureDate ? parseDepartureDate(departureDate) : null;
+  const departure = isUnlistedDate
+    ? (unlistedDateProblem(unlistedDate, new Date()) ? null : parseIsoDate(unlistedDate))
+    : departureDate ? parseDepartureDate(departureDate) : null;
   const submittedDepartureDate = isUnlistedDate ? (departure ? formatDepartureDate(departure) : '') : departureDate;
 
   const [emergencyName, setEmergencyName] = useState('');
@@ -421,6 +424,17 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
   };
 
   const findFirstMissing = (): { message: string; focus: () => void } | null => {
+    const departureIssue = isUnlistedDate ? unlistedDateProblem(unlistedDate, new Date()) : null;
+    if (departureIssue) {
+      return {
+        message: departureIssue,
+        focus: () => {
+          const el = document.getElementById('unlistedDate') as HTMLInputElement | null;
+          scrollIntoViewSafe(el);
+          el?.focus();
+        },
+      };
+    }
     if (!leadName.trim()) {
       return {
         message: 'Please fill in your name.',
@@ -662,7 +676,7 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
               <div>
                 <label htmlFor="tourGroup" className={labelClass}>Which tour did you book?</label>
                 <select id="tourGroup" value={tourGroup} className={inputClass}
-                  onChange={(e) => { setTourGroup(e.target.value); setTourSlug(''); setDepartureDate(''); }}>
+                  onChange={(e) => { setTourGroup(e.target.value); setTourSlug(''); setDepartureDate(''); setUnlistedDate(''); }}>
                   <option value="">Select tour type</option>
                   {groups.map((g) => (
                     <option key={g} value={g}>{g}</option>
@@ -674,7 +688,7 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
                 <div>
                   <label htmlFor="tourSlug" className={labelClass}>Tour</label>
                   <select id="tourSlug" value={tourSlug} className={inputClass}
-                    onChange={(e) => { setTourSlug(e.target.value); setDepartureDate(''); }}>
+                    onChange={(e) => { setTourSlug(e.target.value); setDepartureDate(''); setUnlistedDate(''); }}>
                     <option value="">Select your tour</option>
                     {toursInGroup.map((t) => (
                       <option key={t.key} value={t.key}>{t.shortName}</option>
@@ -705,7 +719,7 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
               {selectedTour && isUnlistedDate && (
                 <div>
                   <label htmlFor="unlistedDate" className={labelClass}>Your departure date</label>
-                  <input id="unlistedDate" type="date" value={unlistedDate}
+                  <input id="unlistedDate" type="date" value={unlistedDate} min={toIsoDate(new Date())}
                     onChange={(e) => setUnlistedDate(e.target.value)} className={inputClass} />
                 </div>
               )}

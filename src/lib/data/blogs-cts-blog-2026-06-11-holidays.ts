@@ -82,7 +82,7 @@ Best of China is the itinerary I put first when someone asks me what a sensible 
 
 Our 3 November 2026 and 11 March 2027 departures have **sold out**. The 13 May 2027 departure runs the same itinerary and returns 27 May 2027.
 
-Both are worth wanting in their own right: spring in China is one of the cleaner photographic months I work with, and it lines up with autumn at home. If you were hoping for a November window, the 12-day Golden China tour has no departure published right now — contact us for upcoming dates, or compare our current [China Discovery tours](/tours/china/discovery).
+Spring in China is one of the cleaner photographic seasons I work with, and it lines up with autumn at home. If you were hoping for a November window, the 12-day Golden China tour has no departure published right now — contact us for upcoming dates, or compare our current [China Discovery tours](/tours/china/discovery).
 
 ## What’s included in the lead-in price
 

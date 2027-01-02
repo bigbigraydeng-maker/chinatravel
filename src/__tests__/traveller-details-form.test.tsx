@@ -66,38 +66,51 @@ describe('tour and departure dropdowns', () => {
     const fetchMock = jest.fn().mockResolvedValue({ ok: true, json: async () => ({ success: true }) });
     const originalFetch = global.fetch;
     global.fetch = fetchMock as never;
+    // Passport: fine measured from today, too short measured from the departure, so only the typed date explains the hint.
+    const inMonths = (months: number) => {
+      const d = new Date();
+      return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + months, 11));
+    };
+    const departs = inMonths(5);
     try {
       setup();
       pickTour('China Discovery', 'china/discovery/best-of-china');
+      fireEvent.change(document.querySelector('#passportExpiry-0')!, { target: { value: inMonths(9).toISOString().slice(0, 10) } });
+      expect(screen.queryByText(/has under 6 months left/)).toBeNull();
       expect(screen.queryByLabelText('Your departure date')).toBeNull();
       fireEvent.change(screen.getByLabelText('Departure date'), { target: { value: '__unlisted__' } });
-      fireEvent.change(screen.getByLabelText('Your departure date'), { target: { value: '2027-03-11' } });
+      fireEvent.change(screen.getByLabelText('Your departure date'), { target: { value: departs.toISOString().slice(0, 10) } });
       fillRequiredFields();
       fillTraveller(0, 'Jane Smith');
-      fireEvent.change(document.querySelector('#passportExpiry-0')!, { target: { value: '2027-06-01' } });
-      // The passport hint must use the typed date: under 6 months after 11 March 2027.
       expect(screen.getByText(/has under 6 months left/)).toBeTruthy();
       fireEvent.submit(document.querySelector('form')!);
       await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(1));
-      expect(JSON.parse(fetchMock.mock.calls[0][1].body).departureDate).toBe('11 March 2027');
+      expect(JSON.parse(fetchMock.mock.calls[0][1].body).departureDate).toBe(
+        departs.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+      );
     } finally {
       global.fetch = originalFetch;
     }
   });
 
-  it('never sends the internal placeholder when the date is left blank', async () => {
-    const fetchMock = jest.fn().mockResolvedValue({ ok: true, json: async () => ({ success: true }) });
+  it.each([
+    ['left blank', '', 'Please enter your departure date.'],
+    ['in the past', '2020-03-11', 'Please check the year of your departure date.'],
+    ['typed with a two-digit year', '0027-03-11', 'Please check the year of your departure date.'],
+  ])('stops the form when the unlisted date is %s, so CTS never files a wrong or missing date', (_case, value, message) => {
+    const fetchMock = jest.fn();
     const originalFetch = global.fetch;
     global.fetch = fetchMock as never;
     try {
       setup();
       pickTour('China Discovery', 'china/discovery/best-of-china');
       fireEvent.change(screen.getByLabelText('Departure date'), { target: { value: '__unlisted__' } });
+      fireEvent.change(screen.getByLabelText('Your departure date'), { target: { value } });
       fillRequiredFields();
       fillTraveller(0, 'Jane Smith');
       fireEvent.submit(document.querySelector('form')!);
-      await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(1));
-      expect(JSON.parse(fetchMock.mock.calls[0][1].body).departureDate).toBe('');
+      expect(screen.getByText(message)).toBeTruthy();
+      expect(fetchMock).not.toHaveBeenCalled();
     } finally {
       global.fetch = originalFetch;
     }

@@ -209,7 +209,7 @@ A few next steps depending on where you are:
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "CTS Tours Best of China — Inclusive 15-Day Package (Airfare from Auckland)",
-  "description": "Fifteen-day inclusive group China tour departing Auckland: return international flights, transport within China, 4-star hotels (5-star at Puyuan), English-speaking guides and most meals. March and May 2027 departures.",
+  "description": "Fifteen-day inclusive group China tour departing Auckland: return international flights, transport within China, 4-star hotels (5-star at Puyuan), English-speaking guides and most meals. Next departure 13 May 2027.",
   "image": "https://www.ctstours.co.nz/blog/group-bullet-train-cts-sign.jpg",
   "brand": {
     "@type": "Organization",
