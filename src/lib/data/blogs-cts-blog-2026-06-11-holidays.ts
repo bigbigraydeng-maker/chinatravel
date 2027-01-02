@@ -132,8 +132,8 @@ For Kiwi travellers, I send the most groups in **April – May** and **September
 
 - **Spring (April – May)** — the Beijing cherry blossom window, the Hangzhou tea harvest, comfortable walking weather everywhere
 - **Autumn (September – October)** — my personal favourite. The afternoon light in Guilin is exceptional, and October is foliage season in the north
-- **November (when Best of China departs)** — still mild in Shanghai and Hangzhou; crisp and dry in Beijing and Xi’an. Lower domestic crowds, lower airfares from Auckland
-- **March (when the second Best of China departs)** — the early-spring shoulder, with thin crowds and rapidly improving weather as the trip moves south from Beijing into the Yangtze Delta
+- **November** — still mild in Shanghai and Hangzhou; crisp and dry in Beijing and Xi’an. Lower domestic crowds, lower airfares from Auckland
+- **March** — the early-spring shoulder, with thin crowds and rapidly improving weather as the trip moves south from Beijing into the Yangtze Delta
 
 I’d avoid mid-July and August (hot, humid, peak Chinese domestic travel) and the first week of October (the Golden Week public holiday spikes prices and crowds). Chinese New Year (late January or February) is spectacular but logistically tight — we run a small number of trips through it for travellers who specifically want the festival, but it is not a default recommendation for first-time visitors.
 

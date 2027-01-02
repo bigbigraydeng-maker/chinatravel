@@ -71,7 +71,7 @@ This is not a criticism of operators that sell land-only — it’s a legitimate
 | English-speaking local guides | included | included |
 | Entrance fees on the itinerary | included | included |
 | Meals as specified | included | included |
-| **Real-world total, 15-day trip, 2026 – 27 pricing** | **From NZD $4,080** (CTS Best of China, Mar 2027) | Land-only headline **plus** NZD $1,800 – $3,500 airfare you book yourself |
+| **Real-world total, 15-day trip, 2026 – 27 pricing** | **From NZD $4,080** (CTS Best of China, May 2027) | Land-only headline **plus** NZD $1,800 – $3,500 airfare you book yourself |
 | Single point of contact if something changes | One operator, one number | Operator + airline, two relationships |
 | Fare risk between deposit and departure | Operator absorbs | You absorb |
 
@@ -149,7 +149,7 @@ Three things sit behind every CTS Tours quote — CTS Tours NZ runs Kiwi-led Chi
 
 A few next steps depending on where you are:
 
-- **Decided on Best of China:** see the full itinerary, inclusions and the November 2026 / March 2027 departures on the [Best of China page](/tours/china/discovery/essentials). Submit the enquiry form there or call 0800 CTS 888 (0800 287 888).
+- **Decided on Best of China:** see the full itinerary, inclusions and current departures on the [Best of China page](/tours/china/discovery/essentials). Submit the enquiry form there or call 0800 CTS 888 (0800 287 888).
 - **Looking at other tour shapes:** browse all our 2026 – 27 inclusive packages on the [China tours from New Zealand hub](/china-tours-from-new-zealand).
 - **Considering tailor-made:** if you want a private trip on your dates rather than a group departure, our [tailor-made service](/tailor-made) builds it as an inclusive (with-airfare) or land-only quote at your choice.
 - **First time to China and still deciding shape:** start with my [holidays to China from New Zealand planning guide](/blog/holidays-to-china-from-new-zealand) and the [China holiday packages guide](/blog/china-holiday-packages-guide). Both cover the practical decisions before the booking.

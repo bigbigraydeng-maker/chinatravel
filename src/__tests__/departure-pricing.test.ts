@@ -40,7 +40,6 @@ const PRICE_TABLE_2027: Record<string, Array<[string, number]>> = {
     ['5 November 2027', 2899],
   ],
   essentials: [
-    ['11 March 2027', 4080],
     ['13 May 2027', 4080],
     ['9 September 2027', 4380],
     ['28 October 2027', 4380],
@@ -55,8 +54,10 @@ const PRICE_TABLE_2027: Record<string, Array<[string, number]>> = {
   ],
 };
 
+// Cancelled or sold out: must never come back as a bookable date.
 const CANCELLED_DEPARTURES: Record<string, string[]> = {
   landscapes: ['26 March 2027'],
+  essentials: ['11 March 2027'],
 };
 
 const tourBySlug = (slug: string) => {
@@ -74,7 +75,7 @@ beforeAll(() => {
 afterAll(() => jest.useRealTimers());
 
 describe('2027 departure prices follow the Product Owner price table', () => {
-  it('cancelled departures stay out of live and staged tour data', () => {
+  it('cancelled and sold-out departures stay out of live and staged tour data', () => {
     for (const [slug, dates] of Object.entries(CANCELLED_DEPARTURES)) {
       const tour = tourBySlug(slug);
       for (const date of dates) {

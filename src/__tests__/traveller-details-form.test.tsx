@@ -58,7 +58,49 @@ describe('tour and departure dropdowns', () => {
     expect(screen.queryByLabelText('Departure date')).toBeNull();
     pickTour('China Discovery', 'china/discovery/best-of-china');
     const dates = screen.getByLabelText('Departure date') as HTMLSelectElement;
-    expect(Array.from(dates.options).map((o) => o.value)).toEqual(['', '13 May 2027', '21 October 2027']);
+    expect(Array.from(dates.options).map((o) => o.value)).toEqual(['', '13 May 2027', '21 October 2027', '__unlisted__']);
+  });
+
+  // A full departure leaves the public catalogue, but the people booked on it still fill in this form.
+  it('lets a traveller on a full departure give their own date, and sends it to CTS in the usual format', async () => {
+    const fetchMock = jest.fn().mockResolvedValue({ ok: true, json: async () => ({ success: true }) });
+    const originalFetch = global.fetch;
+    global.fetch = fetchMock as never;
+    try {
+      setup();
+      pickTour('China Discovery', 'china/discovery/best-of-china');
+      expect(screen.queryByLabelText('Your departure date')).toBeNull();
+      fireEvent.change(screen.getByLabelText('Departure date'), { target: { value: '__unlisted__' } });
+      fireEvent.change(screen.getByLabelText('Your departure date'), { target: { value: '2027-03-11' } });
+      fillRequiredFields();
+      fillTraveller(0, 'Jane Smith');
+      fireEvent.change(document.querySelector('#passportExpiry-0')!, { target: { value: '2027-06-01' } });
+      // The passport hint must use the typed date: under 6 months after 11 March 2027.
+      expect(screen.getByText(/has under 6 months left/)).toBeTruthy();
+      fireEvent.submit(document.querySelector('form')!);
+      await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(1));
+      expect(JSON.parse(fetchMock.mock.calls[0][1].body).departureDate).toBe('11 March 2027');
+    } finally {
+      global.fetch = originalFetch;
+    }
+  });
+
+  it('never sends the internal placeholder when the date is left blank', async () => {
+    const fetchMock = jest.fn().mockResolvedValue({ ok: true, json: async () => ({ success: true }) });
+    const originalFetch = global.fetch;
+    global.fetch = fetchMock as never;
+    try {
+      setup();
+      pickTour('China Discovery', 'china/discovery/best-of-china');
+      fireEvent.change(screen.getByLabelText('Departure date'), { target: { value: '__unlisted__' } });
+      fillRequiredFields();
+      fillTraveller(0, 'Jane Smith');
+      fireEvent.submit(document.querySelector('form')!);
+      await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(1));
+      expect(JSON.parse(fetchMock.mock.calls[0][1].body).departureDate).toBe('');
+    } finally {
+      global.fetch = originalFetch;
+    }
   });
 
   it('first offers a short list of tour types, then only the tours in that type', () => {

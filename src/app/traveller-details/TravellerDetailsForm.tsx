@@ -9,7 +9,9 @@ import {
   EARLIEST_BIRTH_DATE,
   MAX_PASSPORT_YEARS_AHEAD,
   dobProblem,
+  formatDepartureDate,
   parseDepartureDate,
+  parseIsoDate,
   passportExpiryProblem,
   toIsoDate,
   passportStatus,
@@ -47,6 +49,7 @@ const cardClass =
 const legendClass = 'font-serif text-xl font-semibold text-dark';
 
 const OTHER_TOUR = '__other__';
+const UNLISTED_DATE = '__unlisted__';
 const NEW_ROOM = '__new__';
 
 const PASSPORT_MESSAGES: Record<Exclude<PassportStatus, 'unknown'>, { text: string; className: string }> = {
@@ -258,6 +261,8 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
   const [tourSlug, setTourSlug] = useState(matchedTour?.key ?? '');
   const [otherTourName, setOtherTourName] = useState(matchedTour ? '' : tourParam);
   const [departureDate, setDepartureDate] = useState('');
+  // Full departures leave the public catalogue, but the travellers already on them still need this form.
+  const [unlistedDate, setUnlistedDate] = useState('');
   const [leadName, setLeadName] = useState(params.get('name') ?? '');
   const [leadEmail, setLeadEmail] = useState(params.get('email') ?? '');
   const [leadPhone, setLeadPhone] = useState('');
@@ -277,7 +282,9 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
   const tourName = tourGroup === OTHER_TOUR ? otherTourName : selectedTour?.name ?? '';
   const groups = Array.from(new Set(tourOptions.map((t) => t.group)));
   const toursInGroup = tourOptions.filter((t) => t.group === tourGroup);
-  const departure = departureDate ? parseDepartureDate(departureDate) : null;
+  const isUnlistedDate = departureDate === UNLISTED_DATE;
+  const departure = isUnlistedDate ? parseIsoDate(unlistedDate) : departureDate ? parseDepartureDate(departureDate) : null;
+  const submittedDepartureDate = isUnlistedDate ? (departure ? formatDepartureDate(departure) : '') : departureDate;
 
   const [emergencyName, setEmergencyName] = useState('');
   const [emergencyRelationship, setEmergencyRelationship] = useState('');
@@ -521,7 +528,7 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
           leadEmail: leadEmail.trim(),
           leadPhone: leadPhone.trim(),
           tourName: tourName.trim(),
-          departureDate,
+          departureDate: submittedDepartureDate,
           rooms: rooms
             .filter((r) => r.travellerIndexes.length > 0)
             .map((r) => ({ bedType: r.bedType, travellerIndexes: [...r.travellerIndexes].sort() })),
@@ -691,7 +698,15 @@ export default function TravellerDetailsForm({ tourOptions }: { tourOptions: Tou
                     {selectedTour.dates.map((d) => (
                       <option key={d} value={d}>{d}</option>
                     ))}
+                    <option value={UNLISTED_DATE}>My date isn&apos;t listed</option>
                   </select>
+                </div>
+              )}
+              {selectedTour && isUnlistedDate && (
+                <div>
+                  <label htmlFor="unlistedDate" className={labelClass}>Your departure date</label>
+                  <input id="unlistedDate" type="date" value={unlistedDate}
+                    onChange={(e) => setUnlistedDate(e.target.value)} className={inputClass} />
                 </div>
               )}
               <div>

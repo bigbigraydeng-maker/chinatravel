@@ -44,6 +44,12 @@ export function parseIsoDate(value: string): Date | null {
   return date.getUTCMonth() === Number(match[2]) - 1 ? date : null;
 }
 
+/** "11 March 2027" for a Date, in UTC — the same format as the listed departures. */
+export function formatDepartureDate(date: Date): string {
+  const month = MONTHS[date.getUTCMonth()];
+  return `${date.getUTCDate()} ${month.charAt(0).toUpperCase()}${month.slice(1)} ${date.getUTCFullYear()}`;
+}
+
 /** yyyy-mm-dd for a Date, in UTC. */
 export function toIsoDate(date: Date): string {
   const year = String(date.getUTCFullYear()).padStart(4, '0');

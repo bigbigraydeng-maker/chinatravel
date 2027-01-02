@@ -31,7 +31,7 @@ export const STAGED_DEPARTURE_PRICES: Record<string, Record<string, string>> = {
   'shanghai-surroundings': {
     '25 May 2027': 'NZD $2,899',
   },
-  // Best of China: 11 March and 13 May 2027 stay NZD $4,080 (already live).
+  // Best of China: 13 May 2027 stays NZD $4,080 (already live). 11 March 2027 sold out.
   essentials: {
     '9 September 2027': 'NZD $4,380',
     '28 October 2027': 'NZD $4,380',
