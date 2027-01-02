@@ -21,7 +21,13 @@ describe('/tailor-made page', () => {
   it('states no price, multiple or percentage: the site publishes two conflicting private-tour figures', () => {
     const { container } = render(<TailorMadePage />);
     container.querySelectorAll('script:not([type="application/ld+json"])').forEach((s) => s.remove());
-    expect(container.textContent).not.toMatch(/\$\s?\d|NZD\s?\d|\d\s?%|\d(\.\d)?\s?(x|×|times)\b/i);
+    // Tags become spaces, so the last word of one cell does not run into the next.
+    const text = container.innerHTML.replace(/<[^>]+>/g, ' ');
+    // FAQ answers are collapsed, so they are only seen here through the JSON-LD.
+    expect(text).toContain('How much does a private China tour cost?');
+    expect(text).not.toMatch(
+      /\$\s?\d|NZD\s?\d|\d\s?NZD|\d\s?%|per\s?cent|\d(\.\d)?\s?(x|×|times)\b|\b(double|twice|triple|half)\b/i,
+    );
   });
 
   it('names both private and tailor-made China tours in the title and the main heading', async () => {

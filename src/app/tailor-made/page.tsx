@@ -20,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
     path: PAGE_PATH,
     ogImagePath:
       'https://qbturrydultenhlfmdcm.supabase.co/storage/v1/object/public/tour-images/forbidden-city-aerial.jpg',
-    ogImageAlt: 'Tailor-made China and Asia tours, CTS Tours',
+    ogImageAlt: 'The Forbidden City in Beijing from above',
     keywords: [
       'private China tours',
       'tailor made China tours',
@@ -50,19 +50,19 @@ const comparison = [
   { label: 'Dates', group: 'Set departure dates', priv: 'Your own dates' },
   { label: 'Pace', group: 'Set for the whole group', priv: 'As full or as relaxed as you like' },
   { label: 'Route', group: 'A published itinerary', priv: 'Built around your interests' },
-  { label: 'Getting around', group: 'With the group, by private coach', priv: 'Your own car, driver and guide' },
+  { label: 'Getting around each city', group: 'By coach, with the group', priv: 'By car, with your own driver and guide' },
   { label: 'Company', group: 'A small group of fellow travellers', priv: 'Only the people you choose' },
   { label: 'Price', group: 'Usually lower per person', priv: 'Quoted for your trip' },
 ];
 const travellers = [
-  { title: 'Couples', body: 'Travel on your own dates, at a pace that suits the two of you.' },
-  { title: 'Families', body: 'Tell us your children’s ages. We can plan earlier starts and free afternoons, or build in recovery days between busy ones.' },
+  { title: 'Couples', body: 'Plan an anniversary, a honeymoon or simply time away together, just the two of you.' },
+  { title: 'Families', body: 'Tell us your children’s ages. We can plan earlier starts and free afternoons, or build in rest days between busy ones.' },
   { title: 'Retired travellers', body: 'Ask for a gentler pace, longer rests at your hotel, a cable car at the Great Wall and touring by car.' },
   { title: 'Special interests', body: 'Food, history or photography: your interests decide where you go and how long you stay.' },
 ];
 const routes = [
-  { length: 'About 10 days', title: 'Beijing and Xi’an', body: 'The Great Wall, the Forbidden City and the Terracotta Warriors, linked by high-speed rail. A short, focused first look at China.', cta: 'See A Tale of Two Cities, 10 days', href: '/tours/china/discovery/beijing-xian', image: '/images/cts-upgrade/experience-wall.webp', alt: 'Stone steps leading to a watchtower on the Great Wall of China' },
-  { length: 'About 2 weeks', title: 'Beijing, Xi’an, Hangzhou and Shanghai', body: 'Imperial history first, then West Lake and Longjing tea in Hangzhou, finishing in Shanghai. Enough time for the classic cities and a quieter one.', cta: 'See Best of China, 15 days', href: '/tours/china/discovery/essentials', image: '/images/cts-upgrade/search-bund.webp', alt: 'Shanghai skyline and Waibaidu Bridge at dusk' },
+  { length: 'About 10 days', title: 'Beijing and Xi’an', body: 'The Great Wall and the Forbidden City in Beijing, then a high-speed train to Xi’an for the Terracotta Warriors. A short, focused first look at China.', cta: 'See A Tale of Two Cities, 10 days', href: '/tours/china/discovery/beijing-xian', image: '/images/cts-upgrade/experience-wall.webp', alt: 'Stone steps leading to a watchtower on the Great Wall of China' },
+  { length: 'About 2 weeks', title: 'Beijing, Xi’an, Hangzhou and Shanghai', body: 'Imperial history in Beijing and Xi’an, then West Lake and Longjing tea in Hangzhou, finishing in Shanghai.', cta: 'See Best of China, 15 days', href: '/tours/china/discovery/essentials', image: '/images/cts-upgrade/search-bund.webp', alt: 'Shanghai skyline and Waibaidu Bridge at dusk' },
   { length: 'About 3 weeks', title: 'Shanghai, the Yangtze, Chongqing, Chengdu and Zhangjiajie', body: 'The Three Gorges by river, the Leshan Giant Buddha and the sandstone peaks of Zhangjiajie. One for travellers who want landscapes as much as cities.', cta: 'See Natural China, 19 days', href: '/tours/china/signature/landscapes', image: '/images/tours/three-gorges-cruise-1600.jpg', alt: 'The Yangtze River in the Three Gorges' },
 ];
 const priceFactors = ['How many cities you visit', 'How many days you travel', 'The hotels you choose', 'How many people travel together', 'Whether international flights are included'];
@@ -70,7 +70,7 @@ const faqs: { question: string; answer: string; link?: { href: string; label: st
   {question:'How much does a private China tour cost?',answer:'It depends on the cities you visit, how many days you travel, the hotels you choose and how many of you there are. A private tour usually costs more per person than a small-group tour. Tell us your plans and our Auckland team will quote your trip in New Zealand dollars.'},
   {question:'How many days do I need for China?',answer:'Ten to fourteen days is a practical starting point for two or three regions. Three weeks gives you time to add places such as Yunnan, Sichuan, Guilin or Zhangjiajie without rushing.'},
   {question:'Should I choose a group tour or a private tour?',answer:'Choose a small-group tour if you would like everything organised on set dates and enjoy travelling with others. Choose a private tour if you want your own dates, your own pace or a route built around your interests.',link:{href:'/small-group-china-tours',label:'Compare our small-group China tours'}},
-  {question:'Will we have an English-speaking guide?',answer:'Yes. Private tours use the same network as our group tours, with English-speaking guides. AsiaScape Holidays, our ground partner in China, looks after guides, drivers and ground arrangements, and our Auckland team looks after your booking.'},
+  {question:'Will we have an English-speaking guide?',answer:'Yes. Like our group tours, private tours have English-speaking guides. AsiaScape Holidays, our ground partner in China, looks after guides, drivers and ground arrangements, and our Auckland team looks after your booking.'},
   {question:'Do New Zealanders need a visa for China?',answer:'For most holidays, no. New Zealand ordinary passport holders can usually enter China visa-free for up to 30 days, under the policy published to 31 December 2028. Please confirm the latest rules before you book.',link:{href:'/china-visa-guide-for-new-zealanders',label:'Read the China entry guide for New Zealanders'}},
   {question:'Do I need a finished itinerary before enquiring?',answer:'No. Share your interests, approximate timing and budget. Our team can help with destinations, routing and a suitable pace.'},
   {question:'Can I travel beyond China?',answer:'Yes. Tell us if you are considering Japan, Vietnam or a multi-country itinerary. Our Asia specialists will discuss a suitable route.'},
@@ -81,20 +81,20 @@ export default function TailorMadePage() {
  return <div className="bg-surface text-ink">
   <SchemaMarkup data={[generateWebPageSchema(PAGE_TITLE,PAGE_DESCRIPTION,PAGE_PATH),generateBreadcrumbListSchema([{name:'Home',url:'/'},{name:'Tailor Made',url:PAGE_PATH}])]} />
   <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 md:grid-cols-2 md:py-20">
-    <div><p className="mb-5 text-xs font-semibold uppercase tracking-[.22em] text-primary">A journey designed around you</p><h1 className="text-balance font-serif text-4xl leading-tight md:text-6xl">Private and <span className="whitespace-nowrap">tailor-made</span> China tours.<span className="block text-primary">Your kind of journey.</span></h1><p className="mt-6 max-w-lg text-lg leading-relaxed text-ink-muted">Your dates, your pace, your interests. Tell our Auckland specialists what you love, and we’ll plan a China holiday around you, with your own guide and driver when you get there.</p><a href="#enquiry-form" className="mt-8 inline-block rounded-lg bg-primary px-7 py-4 font-semibold text-white">Start planning my trip →</a><p className="mt-4 text-sm text-ink-muted">No obligation. A real specialist, from the first conversation.</p></div>
+    <div><p className="mb-5 text-xs font-semibold uppercase tracking-[.22em] text-primary">A journey designed around you</p><h1 className="text-balance font-serif text-4xl leading-tight md:text-6xl">Private and <span className="whitespace-nowrap">tailor-made</span> <span className="whitespace-nowrap">China tours.</span>{' '}<span className="block text-primary">Your kind of journey.</span></h1><p className="mt-6 max-w-lg text-lg leading-relaxed text-ink-muted">Your dates, your pace, your interests. Tell our Auckland specialists what you love, and we’ll plan a China holiday around you, with your own guide and driver when you get there.</p><a href="#enquiry-form" className="mt-8 inline-block rounded-lg bg-primary px-7 py-4 font-semibold text-white">Start planning my trip →</a><p className="mt-4 text-sm text-ink-muted">No obligation. A real specialist, from the first conversation.</p></div>
     <div className="relative aspect-[5/4] overflow-hidden rounded-t-[6rem] rounded-b-2xl"><Image unoptimized src="/images/cts-upgrade/planner-palace.webp" alt="Beijing palace rooftops, inspiration for a tailor-made China journey" fill priority sizes="(max-width:768px) 100vw, 50vw" className="object-cover"/></div>
   </section><TrustBar />
   <section className="bg-white py-14"><div className="mx-auto max-w-7xl px-4">
-    <h2 className="font-serif text-3xl">Group tour or private tour?</h2>
+    <h2 id="group-or-private" className="font-serif text-3xl">Group tour or private tour?</h2>
     <p className="mt-4 max-w-2xl text-ink-muted">Both work well. It comes down to how much you want to shape the trip yourself.</p>
-    <table className="mt-8 w-full border-collapse text-left">
+    <table aria-labelledby="group-or-private" className="mt-8 w-full border-collapse text-left">
       <thead><tr className="border-b border-warm-200"><td className="w-1/4 py-4 pr-3" /><th scope="col" className="px-3 py-4 align-bottom font-serif text-lg md:px-5 md:text-xl">Small-group tour</th><th scope="col" className="bg-surface px-3 py-4 align-bottom font-serif text-lg text-primary md:px-5 md:text-xl">Private tour</th></tr></thead>
       <tbody>{comparison.map(row=><tr key={row.label} className="border-b border-warm-200 align-top"><th scope="row" className="py-4 pr-3 font-semibold">{row.label}</th><td className="px-3 py-4 text-ink-muted md:px-5">{row.group}</td><td className="bg-surface px-3 py-4 md:px-5">{row.priv}</td></tr>)}</tbody>
     </table>
     <p className="mt-6"><Link href="/small-group-china-tours" className="font-semibold text-primary">See our small-group China tours&nbsp;→</Link></p>
   </div></section>
   <section className="mx-auto max-w-7xl px-4 py-16">
-    <h2 className="font-serif text-3xl">Who travels this way?</h2>
+    <h2 className="font-serif text-3xl">Who are private tours for?</h2>
     <p className="mt-4 max-w-2xl text-ink-muted">We plan private China tours for couples, families, retired travellers and people with a particular interest.</p>
     <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">{travellers.map(t=><div key={t.title} className="border-t border-secondary pt-5"><h3 className="font-serif text-xl">{t.title}</h3><p className="mt-3 text-ink-muted">{t.body}</p></div>)}</div>
   </section>
@@ -105,7 +105,7 @@ export default function TailorMadePage() {
     <p className="mt-8 text-ink-muted">Thinking of Japan or Vietnam as well? Tell us in the enquiry form and we’ll discuss a suitable route.</p>
   </div></section>
   <section className="mx-auto grid max-w-7xl gap-8 px-4 py-16 md:grid-cols-2 md:gap-14">
-    <div><h2 className="font-serif text-3xl">What shapes the price of a private tour?</h2><p className="mt-4 leading-relaxed text-ink-muted">Every private tour is quoted for your trip, in New Zealand dollars. You can review the itinerary, inclusions and price before you decide to book.</p><a href="#enquiry-form" className="mt-6 inline-block rounded-lg bg-primary px-7 py-4 font-semibold text-white">Ask for a quote →</a></div>
+    <div><h2 className="font-serif text-3xl">What affects the price of a private tour?</h2><p className="mt-4 leading-relaxed text-ink-muted">Every private tour is quoted for your trip, in New Zealand dollars. You can review the itinerary, inclusions and price before you decide to book.</p><p className="mt-4 leading-relaxed text-ink-muted">CTS Tours is a TAANZ member, and client funds are held in a TAANZ-bonded trust account.</p><a href="#enquiry-form" className="mt-6 inline-block rounded-lg bg-primary px-7 py-4 font-semibold text-white">Ask for a quote →</a></div>
     <ul className="divide-y divide-warm-200 border-y border-warm-200">{priceFactors.map(f=><li key={f} className="py-4">{f}</li>)}</ul>
   </section>
   <section className="mx-auto max-w-7xl px-4 py-16"><p className="text-xs font-semibold uppercase tracking-widest text-primary">A little inspiration</p><h2 className="mt-3 font-serif text-3xl">There’s more than one way to see China.</h2><p className="mt-4 text-ink-muted">Explore our China travel guides for ideas to shape your own journey.</p><div className="mt-8 grid gap-6 md:grid-cols-3">{ideas.map(i=><Link key={i.title} href={i.href} className="overflow-hidden rounded-2xl border border-warm-200 bg-white"><div className="relative aspect-[16/10]"><Image unoptimized src={'/images/cts-upgrade/'+i.image+'.webp'} alt={i.alt} fill sizes="(max-width:768px) 100vw, 33vw" className="object-cover"/></div><div className="p-6"><h3 className="font-serif text-xl">{i.title}</h3><p className="mt-3 text-sm leading-relaxed text-ink-muted">{i.body}</p><p className="mt-5 font-semibold text-primary">Read the guide →</p></div></Link>)}</div></section>
