@@ -975,7 +975,7 @@ const allTours: Tour[] = [
       'Any items not specifically mentioned as included in the itinerary',
     ],
     metaTitle: 'China Discovery — Best of China | 15 Days | CTS Tours',
-    metaDescription: 'Best of China — Beijing, Xi\'an Terracotta Warriors, Puyuan water town, West Lake Hangzhou, and Shanghai; 15 days from NZD $4,080. 11 March 2027 departure from Auckland. Book with CTS Tours.',
+    metaDescription: 'Best of China — Beijing, Xi\'an Terracotta Warriors, Puyuan water town, West Lake Hangzhou, and Shanghai; 15 days from NZD $4,080. 13 May 2027 departure from Auckland. Book with CTS Tours.',
     isActive: true,
     createdAt: '2024-01-01',
     updatedAt: '2026-10-13',
@@ -993,9 +993,9 @@ const allTours: Tour[] = [
       'water towns',
       'Puyuan',
     ],
-    departureDates: ['11 March 2027', '13 May 2027'],
+    // 11 March 2027 sold out (confirmed 3 January 2027).
+    departureDates: ['13 May 2027'],
     departurePricing: {
-      '11 March 2027': 'NZD $4,080',
       '13 May 2027': 'NZD $4,080',
     },
     singleSupplement: 'NZD $800',
@@ -1008,12 +1008,12 @@ const allTours: Tour[] = [
       { href: '/west-lake-travel-guide', label: 'West Lake guide' },
     ],
     quickAnswer:
-      'Best of China is a 15-day escorted group tour from Auckland through Beijing, Xi\'an, Hangzhou and Shanghai, with a night in the Puyuan water town, from NZD $4,080 per person twin share. Scheduled 2027 departures: 11 March (returning 25 March) and 13 May (returning 27 May). Highlights are the Forbidden City, Great Wall, Terracotta Warriors, West Lake and the Bund, with named hotels and an English-speaking guide. A private room adds NZD $800.',
+      'Best of China is a 15-day escorted group tour from Auckland through Beijing, Xi\'an, Hangzhou and Shanghai, with a night in the Puyuan water town, from NZD $4,080 per person twin share. The next scheduled departure is 13 May 2027 (returning 27 May); the 11 March 2027 departure has sold out. Highlights are the Forbidden City, Great Wall, Terracotta Warriors, West Lake and the Bund, with named hotels and an English-speaking guide. A private room adds NZD $800.',
     faqs: [
       {
         question: 'When can I depart on Best of China, and what does it cost?',
         answer:
-          'The scheduled 2027 departures from Auckland are 11 March (returning 25 March) and 13 May (returning 27 May), both priced from NZD $4,080 per person, twin share. If you want your own room, the single supplement is NZD $800.',
+          'The 11 March 2027 departure has sold out. The next scheduled departure from Auckland is 13 May 2027, returning 27 May 2027, priced from NZD $4,080 per person, twin share. If you want your own room, the single supplement is NZD $800.',
       },
       {
         question: 'What is included in the price?',
@@ -1054,7 +1054,7 @@ const allTours: Tour[] = [
       {
         question: 'How do I book?',
         answer:
-          'Send an enquiry using the form on this page, or call us on 0800 CTS 888 (0800 287 888). Tell us whether you want the 11 March or 13 May departure and whether you would like your own room (NZD $800 extra), and we will check seats and confirm your final quote. The NZD $1,000 per person deposit is due within 3 working days of reserving. Full terms are on our Terms & Conditions page.',
+          'Send an enquiry using the form on this page, or call us on 0800 CTS 888 (0800 287 888). Tell us which departure you want and whether you would like your own room (NZD $800 extra), and we will check seats and confirm your final quote. The NZD $1,000 per person deposit is due within 3 working days of reserving. Full terms are on our Terms & Conditions page.',
         link: { href: '/terms-and-conditions', label: 'Read the full booking terms' },
       },
     ],

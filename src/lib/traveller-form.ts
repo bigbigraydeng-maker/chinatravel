@@ -20,6 +20,7 @@ export const MIN_PASSPORT_VALIDITY_MONTHS = 6;
 export const EARLIEST_BIRTH_DATE = '1900-01-01';
 /** Passports last 10 years at most; allow a little slack for typos-versus-real check. */
 export const MAX_PASSPORT_YEARS_AHEAD = 11;
+export const MAX_DEPARTURE_YEARS_AHEAD = 3;
 
 const MONTHS = [
   'january', 'february', 'march', 'april', 'may', 'june',
@@ -42,6 +43,22 @@ export function parseIsoDate(value: string): Date | null {
   if (!match) return null;
   const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
   return date.getUTCMonth() === Number(match[2]) - 1 ? date : null;
+}
+
+/** "11 March 2027" for a Date, in UTC — the same format as the listed departures. */
+export function formatDepartureDate(date: Date): string {
+  const month = MONTHS[date.getUTCMonth()];
+  return `${date.getUTCDate()} ${month.charAt(0).toUpperCase()}${month.slice(1)} ${date.getUTCFullYear()}`;
+}
+
+/** Why a hand-typed departure date cannot be right, or null. Travellers file before they leave, and CTS sells about two years ahead. */
+export function unlistedDateProblem(value: string, today: Date): string | null {
+  const date = parseIsoDate(value);
+  if (!date) return 'Please enter your departure date.';
+  const todayUtc = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+  const latest = Date.UTC(today.getUTCFullYear() + MAX_DEPARTURE_YEARS_AHEAD, today.getUTCMonth(), today.getUTCDate());
+  if (date.getTime() < todayUtc || date.getTime() > latest) return 'Please check the year of your departure date.';
+  return null;
 }
 
 /** yyyy-mm-dd for a Date, in UTC. */

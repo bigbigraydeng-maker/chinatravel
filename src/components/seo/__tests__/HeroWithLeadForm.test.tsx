@@ -133,7 +133,7 @@ describe('HeroWithLeadForm', () => {
     const labels = Array.from(select.options).map((o) => o.value);
     expect(labels).toEqual(
       expect.arrayContaining([
-        'Best of China — 15 Days (11 Mar 2027)',
+        'Best of China — 15 Days (13 May 2027)',
         'Still deciding — show me all tours',
       ])
     );
@@ -142,6 +142,7 @@ describe('HeroWithLeadForm', () => {
     // "Still deciding" is the default choice, so a visitor is not tagged with one tour by accident.
     expect(select.value).toBe('Still deciding — show me all tours');
     expect(labels.join(' | ')).not.toMatch(/Golden China/);
+    expect(labels.join(' | ')).not.toMatch(/11 Mar/);
   });
 
   it('does not offer the sold-out November 2026 Best of China departure', () => {

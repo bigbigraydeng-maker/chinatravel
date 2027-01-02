@@ -10,6 +10,10 @@
 > had stopped being the source on 2026-10-29, when PR #284 swapped in the
 > 25-page v6 from the same pipeline (`brochure-source-v6/`).
 >
+> 2027-01-03: rebuilt from v11 with two differences only: the sold-out Best of China
+> 11 March 2027 departure removed, and the visa-free end date of 31 December 2028
+> (first changed on 2026-12-28). The Dropbox v11 source still has the old values.
+>
 > Everything below describes the 2026-09-22 build only. Do not re-run `build.py`
 > and commit its output over the live file: it still carries copy that has since
 > left the site (the 1928 / "25 years" company history, group-size limits, the

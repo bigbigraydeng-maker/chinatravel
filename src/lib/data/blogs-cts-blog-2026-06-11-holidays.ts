@@ -82,7 +82,7 @@ Best of China is the itinerary I put first when someone asks me what a sensible 
 
 Our 3 November 2026 and 11 March 2027 departures have **sold out**. The 13 May 2027 departure runs the same itinerary and returns 27 May 2027.
 
-Both are worth wanting in their own right: spring in China is one of the cleaner photographic months I work with, and it lines up with autumn at home. If you were hoping for a November window, the 12-day Golden China tour has no departure published right now — contact us for upcoming dates, or compare our current [China Discovery tours](/tours/china/discovery).
+Spring in China is one of the cleaner photographic seasons I work with, and it lines up with autumn at home. If you were hoping for a November window, the 12-day Golden China tour has no departure published right now — contact us for upcoming dates, or compare our current [China Discovery tours](/tours/china/discovery).
 
 ## What’s included in the lead-in price
 
@@ -132,8 +132,8 @@ For Kiwi travellers, I send the most groups in **April – May** and **September
 
 - **Spring (April – May)** — the Beijing cherry blossom window, the Hangzhou tea harvest, comfortable walking weather everywhere
 - **Autumn (September – October)** — my personal favourite. The afternoon light in Guilin is exceptional, and October is foliage season in the north
-- **November (when Best of China departs)** — still mild in Shanghai and Hangzhou; crisp and dry in Beijing and Xi’an. Lower domestic crowds, lower airfares from Auckland
-- **March (when the second Best of China departs)** — the early-spring shoulder, with thin crowds and rapidly improving weather as the trip moves south from Beijing into the Yangtze Delta
+- **November** — still mild in Shanghai and Hangzhou; crisp and dry in Beijing and Xi’an. Lower domestic crowds, lower airfares from Auckland
+- **March** — the early-spring shoulder, with thin crowds and rapidly improving weather as the trip moves south from Beijing into the Yangtze Delta
 
 I’d avoid mid-July and August (hot, humid, peak Chinese domestic travel) and the first week of October (the Golden Week public holiday spikes prices and crowds). Chinese New Year (late January or February) is spectacular but logistically tight — we run a small number of trips through it for travellers who specifically want the festival, but it is not a default recommendation for first-time visitors.
 

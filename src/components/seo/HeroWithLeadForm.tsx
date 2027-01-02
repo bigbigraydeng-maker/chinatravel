@@ -104,7 +104,7 @@ interface HeroWithLeadFormProps {
 // still need to express tour interest for the FDE to route the lead.
 const DEFAULT_TRAVEL_INTEREST_OPTIONS = [
   'Still deciding — show me all tours',
-  'Best of China — 15 Days (11 Mar 2027)',
+  'Best of China — 15 Days (13 May 2027)',
 ];
 
 const DEFAULT_BULLETS = [
