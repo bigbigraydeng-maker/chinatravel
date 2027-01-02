@@ -102,6 +102,11 @@ describe('GuideExplorer', () => {
     expect(results).toEqual(expect.arrayContaining(['/xian-travel-guide', '/xian-city-wall-travel-guide']));
   });
 
+  it('treats a search of only spaces as no search', () => {
+    fireEvent.change(screen.getByPlaceholderText('Search destinations…'), { target: { value: '   ' } });
+    expect(screen.getByRole('heading', { name: /All 30 guides by region/ })).toBeInTheDocument();
+  });
+
   it('still searches and filters the whole library', () => {
     fireEvent.change(screen.getByPlaceholderText('Search destinations…'), { target: { value: 'west lake' } });
     expect(screen.getByText(/1 guide found/)).toBeInTheDocument();

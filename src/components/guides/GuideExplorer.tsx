@@ -97,7 +97,7 @@ function GuideCard({
         <span className="block font-semibold leading-snug text-accent group-hover:text-primary">
           {guide.destinationName}
         </span>
-        <span className="mt-0.5 line-clamp-2 text-sm leading-snug text-gray-600">{cardLine(guide)}</span>
+        <span className="mt-0.5 block text-sm leading-snug text-gray-600">{cardLine(guide)}</span>
       </span>
     </Link>
   );
@@ -115,7 +115,7 @@ export default function GuideExplorer({ guides }: Props) {
   // Phones start with one region open to keep the page short; wider screens always show every region.
   const [openRegions, setOpenRegions] = useState<string[]>([GUIDE_REGIONS[0].id]);
 
-  const isDefault = search === '' && activeCategory === 'all';
+  const isDefault = search.trim() === '' && activeCategory === 'all';
 
   const filtered = useMemo(() => {
     return guides.filter(g => {
